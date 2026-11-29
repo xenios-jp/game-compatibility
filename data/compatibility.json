@@ -22049,15 +22049,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPad19,1",
+      "device": "iPhone 13 Pro Max",
       "platform": "ios",
-      "osVersion": "27.2",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-08",
-    "notes": "I can start the game, level loads crashed during playing",
+    "updatedAt": "2026-11-29",
+    "notes": "When in Serious thermal states. Sometimes the frames go from 15-45 fps",
     "reports": [
+      {
+        "device": "iPhone 13 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "ok",
+        "date": "2026-11-29",
+        "notes": "When in Serious thermal states. Sometimes the frames go from 15-45 fps",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPad19,1",
         "platform": "ios",
@@ -22087,52 +22104,52 @@
       "all": {
         "status": "ingame",
         "perf": "ok",
-        "notes": "I can start the game, level loads crashed during playing",
-        "updatedAt": "2026-11-08",
-        "reportCount": 1,
+        "notes": "When in Serious thermal states. Sometimes the frames go from 15-45 fps",
+        "updatedAt": "2026-11-29",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPad19,1",
+          "device": "iPhone 13 Pro Max",
           "platform": "ios",
-          "osVersion": "27.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "ok",
-          "date": "2026-11-08",
-          "notes": "I can start the game, level loads crashed during playing",
+          "date": "2026-11-29",
+          "notes": "When in Serious thermal states. Sometimes the frames go from 15-45 fps",
           "source": "app",
           "build": {
-            "appVersion": "2.3.1",
-            "buildNumber": "11662",
-            "commitShort": "cf7c7ee45"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPad19,1",
+          "device": "iPhone 13 Pro Max",
           "platform": "ios",
-          "osVersion": "27.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "ok",
-          "date": "2026-11-08",
-          "notes": "I can start the game, level loads crashed during playing",
+          "date": "2026-11-29",
+          "notes": "When in Serious thermal states. Sometimes the frames go from 15-45 fps",
           "source": "app",
           "build": {
-            "appVersion": "2.3.1",
-            "buildNumber": "11662",
-            "commitShort": "cf7c7ee45"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPad19,1",
+        "device": "iPhone 13 Pro Max",
         "platform": "ios",
-        "osVersion": "27.2",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.1",
-          "buildNumber": "11662",
-          "commitShort": "cf7c7ee45"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
