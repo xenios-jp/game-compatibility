@@ -25514,21 +25514,38 @@
     "title": "NFS: Most Wanted",
     "titleId": "45410961",
     "status": "playable",
-    "perf": "ok",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone19,2",
+      "device": "iPhone 16e",
       "platform": "ios",
-      "osVersion": "27.0.1",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-18",
-    "notes": "Runs well besides some artifacts",
+    "updatedAt": "2026-12-01",
+    "notes": "Minor graphical glitches",
     "reports": [
+      {
+        "device": "iPhone 16e",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-01",
+        "notes": "Minor graphical glitches",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone19,2",
         "platform": "ios",
@@ -25555,53 +25572,53 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "ok",
-        "notes": "Runs well besides some artifacts",
-        "updatedAt": "2026-11-18",
-        "reportCount": 1,
+        "perf": "great",
+        "notes": "Minor graphical glitches",
+        "updatedAt": "2026-12-01",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone19,2",
+          "device": "iPhone 16e",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-11-18",
-          "notes": "Runs well besides some artifacts",
+          "perf": "great",
+          "date": "2026-12-01",
+          "notes": "Minor graphical glitches",
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone19,2",
+          "device": "iPhone 16e",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-11-18",
-          "notes": "Runs well besides some artifacts",
+          "perf": "great",
+          "date": "2026-12-01",
+          "notes": "Minor graphical glitches",
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone19,2",
+        "device": "iPhone 16e",
         "platform": "ios",
-        "osVersion": "27.0.1",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.3",
-          "buildNumber": "11940",
-          "commitShort": "77cc1358b"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
