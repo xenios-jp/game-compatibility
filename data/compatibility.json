@@ -6798,22 +6798,39 @@
     "slug": "counter-strike-go",
     "title": "Counter-Strike: GO",
     "titleId": "5841125A",
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16",
+      "device": "iPad Pro 11-inch (M4)",
       "platform": "ios",
-      "osVersion": "18.3.1",
+      "osVersion": "27.0",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-07-15",
-    "notes": "o emulador fecha junto com o jogo",
+    "updatedAt": "2026-12-01",
+    "notes": "Locked at a stable 30 FPS. No errors, crashes, or graphical glitches. Runs smoothly.",
     "reports": [
+      {
+        "device": "iPad Pro 11-inch (M4)",
+        "platform": "ios",
+        "osVersion": "27.0",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-01",
+        "notes": "Locked at a stable 30 FPS. No errors, crashes, or graphical glitches. Runs smoothly.",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 16",
         "platform": "ios",
@@ -6832,59 +6849,61 @@
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/5841125A/1796122653333-1.jpg"
+    ],
     "issueNumber": 538,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/538",
     "summaries": {
       "all": {
-        "status": "nothing",
-        "perf": "n/a",
-        "notes": "o emulador fecha junto com o jogo",
-        "updatedAt": "2026-07-15",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "Locked at a stable 30 FPS. No errors, crashes, or graphical glitches. Runs smoothly.",
+        "updatedAt": "2026-12-01",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 16",
+          "device": "iPad Pro 11-inch (M4)",
           "platform": "ios",
-          "osVersion": "18.3.1",
+          "osVersion": "27.0",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-07-15",
-          "notes": "o emulador fecha junto com o jogo",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-01",
+          "notes": "Locked at a stable 30 FPS. No errors, crashes, or graphical glitches. Runs smoothly.",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 16",
+          "device": "iPad Pro 11-inch (M4)",
           "platform": "ios",
-          "osVersion": "18.3.1",
+          "osVersion": "27.0",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-07-15",
-          "notes": "o emulador fecha junto com o jogo",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-01",
+          "notes": "Locked at a stable 30 FPS. No errors, crashes, or graphical glitches. Runs smoothly.",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 16",
+        "device": "iPad Pro 11-inch (M4)",
         "platform": "ios",
-        "osVersion": "18.3.1",
+        "osVersion": "27.0",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
