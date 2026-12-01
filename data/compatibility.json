@@ -15080,22 +15080,39 @@
     "slug": "grand-theft-auto-v",
     "title": "Grand Theft Auto V",
     "titleId": "545408A7",
-    "status": "ingame",
-    "perf": "ok",
+    "status": "loads",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro Max",
+      "device": "iPad Pro 11-inch 3",
       "platform": "ios",
       "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-30",
-    "notes": "Lot of audio glitches and occasional black box graphics plus fps drops. Almost playable though",
+    "updatedAt": "2026-12-01",
+    "notes": "Loading game data",
     "reports": [
+      {
+        "device": "iPad Pro 11-inch 3",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "loads",
+        "perf": "great",
+        "date": "2026-12-01",
+        "notes": "Loading game data",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 16 Pro Max",
         "platform": "ios",
@@ -15159,24 +15176,24 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Lot of audio glitches and occasional black box graphics plus fps drops. Almost playable though",
-        "updatedAt": "2026-11-30",
-        "reportCount": 2,
+        "notes": "Loading game data",
+        "updatedAt": "2026-12-01",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPad Pro 11-inch 3",
           "platform": "ios",
           "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "ok",
-          "date": "2026-11-30",
-          "notes": "Lot of audio glitches and occasional black box graphics plus fps drops. Almost playable though",
+          "status": "loads",
+          "perf": "great",
+          "date": "2026-12-01",
+          "notes": "Loading game data",
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
