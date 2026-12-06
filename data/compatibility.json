@@ -26962,22 +26962,39 @@
     "slug": "pes-2013-we-2013",
     "title": "PES 2013/WE 2013",
     "titleId": "4B4E084C",
-    "status": "ingame",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16",
+      "device": "iPhone 15",
       "platform": "ios",
-      "osVersion": "18.6.2",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-04-06",
-    "notes": "Graphical glitches in cutscenes and the menu is ok but can't play a footbal' game",
+    "updatedAt": "2026-12-06",
+    "notes": "Stable 60+ fps im having fun playing it",
     "reports": [
+      {
+        "device": "iPhone 15",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-06",
+        "notes": "Stable 60+ fps im having fun playing it",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 16",
         "platform": "ios",
@@ -27018,54 +27035,54 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/148",
     "summaries": {
       "all": {
-        "status": "ingame",
-        "perf": "poor",
-        "notes": "Graphical glitches in cutscenes and the menu is ok but can't play a footbal' game",
-        "updatedAt": "2026-04-06",
-        "reportCount": 2,
+        "status": "playable",
+        "perf": "great",
+        "notes": "Stable 60+ fps im having fun playing it",
+        "updatedAt": "2026-12-06",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 16",
+          "device": "iPhone 15",
           "platform": "ios",
-          "osVersion": "18.6.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-04-06",
-          "notes": "Graphical glitches in cutscenes and the menu is ok but can't play a footbal' game",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-06",
+          "notes": "Stable 60+ fps im having fun playing it",
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 16",
+          "device": "iPhone 15",
           "platform": "ios",
-          "osVersion": "18.6.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-04-06",
-          "notes": "Graphical glitches in cutscenes and the menu is ok but can't play a footbal' game",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-06",
+          "notes": "Stable 60+ fps im having fun playing it",
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 16",
+        "device": "iPhone 15",
         "platform": "ios",
-        "osVersion": "18.6.2",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
