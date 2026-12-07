@@ -40031,5 +40031,98 @@
         }
       }
     }
+  },
+  {
+    "slug": "madden-nfl-11",
+    "title": "Madden NFL 11",
+    "titleId": "454108FE",
+    "status": "ingame",
+    "perf": "ok",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 13",
+      "platform": "ios",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-07",
+    "notes": "Crashes a few times on initial shader compilations, but running it a few times over and over eventually makes it work fairly well once shaders compile.",
+    "reports": [
+      {
+        "device": "iPhone 13",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "ok",
+        "date": "2026-12-07",
+        "notes": "Crashes a few times on initial shader compilations, but running it a few times over and over eventually makes it work fairly well once shaders compile.",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "ingame",
+        "perf": "ok",
+        "notes": "Crashes a few times on initial shader compilations, but running it a few times over and over eventually makes it work fairly well once shaders compile.",
+        "updatedAt": "2026-12-07",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 13",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "ingame",
+          "perf": "ok",
+          "date": "2026-12-07",
+          "notes": "Crashes a few times on initial shader compilations, but running it a few times over and over eventually makes it work fairly well once shaders compile.",
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 13",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "ingame",
+          "perf": "ok",
+          "date": "2026-12-07",
+          "notes": "Crashes a few times on initial shader compilations, but running it a few times over and over eventually makes it work fairly well once shaders compile.",
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "device": "iPhone 13",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    }
   }
 ]
