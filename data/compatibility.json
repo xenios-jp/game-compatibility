@@ -16924,22 +16924,39 @@
     "slug": "halo-3",
     "title": "Halo 3",
     "titleId": "4D5307E6",
-    "status": "ingame",
-    "perf": "great",
+    "status": "loads",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro",
+      "device": "iPhone 13",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.0.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-16",
-    "notes": "Only issue is the beginning cutscene loops over and over. it plays up until right before arbiter and just restarts",
+    "updatedAt": "2026-12-07",
+    "notes": "Crashes during shader compiling or a short while after loading into campaign",
     "reports": [
+      {
+        "device": "iPhone 13",
+        "platform": "ios",
+        "osVersion": "27.0.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "loads",
+        "perf": "ok",
+        "date": "2026-12-07",
+        "notes": "Crashes during shader compiling or a short while after loading into campaign",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 17 Pro",
         "platform": "ios",
@@ -17002,24 +17019,24 @@
       "all": {
         "status": "playable",
         "perf": "ok",
-        "notes": "Only issue is the beginning cutscene loops over and over. it plays up until right before arbiter and just restarts",
-        "updatedAt": "2026-11-16",
-        "reportCount": 3,
+        "notes": "Crashes during shader compiling or a short while after loading into campaign",
+        "updatedAt": "2026-12-07",
+        "reportCount": 4,
         "latestReport": {
-          "device": "iPhone 17 Pro",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.0.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "great",
-          "date": "2026-11-16",
-          "notes": "Only issue is the beginning cutscene loops over and over. it plays up until right before arbiter and just restarts",
+          "status": "loads",
+          "perf": "ok",
+          "date": "2026-12-07",
+          "notes": "Crashes during shader compiling or a short while after loading into campaign",
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
