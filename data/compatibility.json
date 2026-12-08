@@ -22879,22 +22879,39 @@
     "slug": "mortal-kombat-vs-dc-universe",
     "title": "Mortal Kombat vs. DC Universe",
     "titleId": "4D5707E9",
-    "status": "intro",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Plus",
+      "device": "iPhone 16 Pro",
       "platform": "ios",
-      "osVersion": "18.6",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-12",
-    "notes": "The game after the opening videos and after downloading the logos by pressing the start, loading and hanging on the dead.\n\nRandom couple of moments with loading into the game, menu and in combat training mode. Slightly after playing for 2-3 minutes, the game hung tightly.",
+    "updatedAt": "2026-12-08",
+    "notes": "No crashes and works well",
     "reports": [
+      {
+        "device": "iPhone 16 Pro",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-08",
+        "notes": "No crashes and works well",
+        "source": "app",
+        "build": {
+          "appVersion": "1.0",
+          "buildNumber": "6",
+          "commitShort": ":("
+        }
+      },
       {
         "device": "iPhone 16 Plus",
         "platform": "ios",
@@ -22918,54 +22935,54 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/226",
     "summaries": {
       "all": {
-        "status": "intro",
-        "perf": "poor",
-        "notes": "The game after the opening videos and after downloading the logos by pressing the start, loading and hanging on the dead.\n\nRandom couple of moments with loading into the game, menu and in combat training mode. Slightly after playing for 2-3 minutes, the game hung tightly.",
-        "updatedAt": "2026-03-12",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "No crashes and works well",
+        "updatedAt": "2026-12-08",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 16 Plus",
+          "device": "iPhone 16 Pro",
           "platform": "ios",
-          "osVersion": "18.6",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "intro",
-          "perf": "poor",
-          "date": "2026-03-12",
-          "notes": "The game after the opening videos and after downloading the logos by pressing the start, loading and hanging on the dead.\n\nRandom couple of moments with loading into the game, menu and in combat training mode. Slightly after playing for 2-3 minutes, the game hung tightly.",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-08",
+          "notes": "No crashes and works well",
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9299",
-            "commitShort": "d8c101905"
+            "appVersion": "1.0",
+            "buildNumber": "6",
+            "commitShort": ":("
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Plus",
+          "device": "iPhone 16 Pro",
           "platform": "ios",
-          "osVersion": "18.6",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "intro",
-          "perf": "poor",
-          "date": "2026-03-12",
-          "notes": "The game after the opening videos and after downloading the logos by pressing the start, loading and hanging on the dead.\n\nRandom couple of moments with loading into the game, menu and in combat training mode. Slightly after playing for 2-3 minutes, the game hung tightly.",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-08",
+          "notes": "No crashes and works well",
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9299",
-            "commitShort": "d8c101905"
+            "appVersion": "1.0",
+            "buildNumber": "6",
+            "commitShort": ":("
           }
         },
-        "device": "iPhone 16 Plus",
+        "device": "iPhone 16 Pro",
         "platform": "ios",
-        "osVersion": "18.6",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "9299",
-          "commitShort": "d8c101905"
+          "appVersion": "1.0",
+          "buildNumber": "6",
+          "commitShort": ":("
         }
       }
     }
