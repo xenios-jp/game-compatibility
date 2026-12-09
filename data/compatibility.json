@@ -21922,6 +21922,26 @@
           "buildNumber": "12326",
           "commitShort": "0761cac73"
         }
+      },
+      {
+        "device": "iPhone 15 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-09",
+        "notes": "Juuujioklkk",
+        "source": "app",
+        "build": {
+          "buildId": "ios-self-built-2.3.5-12326",
+          "channel": "self-built",
+          "official": false,
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
       }
     ],
     "screenshots": [
@@ -21956,7 +21976,7 @@
         "perf": "great",
         "notes": "Juuujioklkk",
         "updatedAt": "2026-12-09",
-        "reportCount": 2,
+        "reportCount": 3,
         "latestReport": {
           "device": "iPhone 15 Pro Max",
           "platform": "ios",
