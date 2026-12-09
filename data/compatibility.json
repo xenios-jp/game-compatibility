@@ -18511,22 +18511,39 @@
     "slug": "jet-set-radio",
     "title": "Jet Set Radio",
     "titleId": "58411247",
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 15 Pro",
+      "device": "iPhone 13",
       "platform": "ios",
-      "osVersion": "18.7.8",
+      "osVersion": "27.0.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-08-09",
-    "notes": "Crashed",
+    "updatedAt": "2026-12-09",
+    "notes": "Fully playable!",
     "reports": [
+      {
+        "device": "iPhone 13",
+        "platform": "ios",
+        "osVersion": "27.0.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-09",
+        "notes": "Fully playable!",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 15 Pro",
         "platform": "ios",
@@ -18550,54 +18567,54 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/639",
     "summaries": {
       "all": {
-        "status": "nothing",
-        "perf": "n/a",
-        "notes": "Crashed",
-        "updatedAt": "2026-08-09",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "Fully playable!",
+        "updatedAt": "2026-12-09",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 15 Pro",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "18.7.8",
+          "osVersion": "27.0.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-08-09",
-          "notes": "Crashed",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-09",
+          "notes": "Fully playable!",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 15 Pro",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "18.7.8",
+          "osVersion": "27.0.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-08-09",
-          "notes": "Crashed",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-09",
+          "notes": "Fully playable!",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 15 Pro",
+        "device": "iPhone 13",
         "platform": "ios",
-        "osVersion": "18.7.8",
+        "osVersion": "27.0.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
