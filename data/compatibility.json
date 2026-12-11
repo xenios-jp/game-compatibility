@@ -13580,15 +13580,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 15",
+      "device": "iPhone18,5",
       "platform": "ios",
-      "osVersion": "27.0",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-13",
-    "notes": "I loaded up no problems look smooth just gotta keep up with your phone being hot I’m using frozen meat lol",
+    "updatedAt": "2026-12-11",
+    "notes": "Perfect and it’s good",
     "reports": [
+      {
+        "device": "iPhone18,5",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-11",
+        "notes": "Perfect and it’s good",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 15",
         "platform": "ios",
@@ -13614,52 +13631,52 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "I loaded up no problems look smooth just gotta keep up with your phone being hot I’m using frozen meat lol",
-        "updatedAt": "2026-11-13",
-        "reportCount": 1,
+        "notes": "Perfect and it’s good",
+        "updatedAt": "2026-12-11",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 15",
+          "device": "iPhone18,5",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-11-13",
-          "notes": "I loaded up no problems look smooth just gotta keep up with your phone being hot I’m using frozen meat lol",
+          "date": "2026-12-11",
+          "notes": "Perfect and it’s good",
           "source": "app",
           "build": {
-            "appVersion": "2.3.2",
-            "buildNumber": "11934",
-            "commitShort": "5533fbfd1"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 15",
+          "device": "iPhone18,5",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-11-13",
-          "notes": "I loaded up no problems look smooth just gotta keep up with your phone being hot I’m using frozen meat lol",
+          "date": "2026-12-11",
+          "notes": "Perfect and it’s good",
           "source": "app",
           "build": {
-            "appVersion": "2.3.2",
-            "buildNumber": "11934",
-            "commitShort": "5533fbfd1"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 15",
+        "device": "iPhone18,5",
         "platform": "ios",
-        "osVersion": "27.0",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.2",
-          "buildNumber": "11934",
-          "commitShort": "5533fbfd1"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
