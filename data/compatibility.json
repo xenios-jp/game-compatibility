@@ -40570,5 +40570,98 @@
         }
       }
     }
+  },
+  {
+    "slug": "",
+    "title": "キャサリン",
+    "titleId": "415407D5",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 16 Pro Max",
+      "platform": "ios",
+      "osVersion": "27.2",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-12",
+    "notes": "Appears to be running flawlessly from what I’ve come across, though I have to admit, I didn’t get very far into the game primarily due to its language barrier.\n\nThe game’s title in English is called ‘Catherine’ by ATLUS just in case you were wondering.",
+    "reports": [
+      {
+        "device": "iPhone 16 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-12",
+        "notes": "Appears to be running flawlessly from what I’ve come across, though I have to admit, I didn’t get very far into the game primarily due to its language barrier.\n\nThe game’s title in English is called ‘Catherine’ by ATLUS just in case you were wondering.",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "playable",
+        "perf": "great",
+        "notes": "Appears to be running flawlessly from what I’ve come across, though I have to admit, I didn’t get very far into the game primarily due to its language barrier.\n\nThe game’s title in English is called ‘Catherine’ by ATLUS just in case you were wondering.",
+        "updatedAt": "2026-12-12",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 16 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-12",
+          "notes": "Appears to be running flawlessly from what I’ve come across, though I have to admit, I didn’t get very far into the game primarily due to its language barrier.\n\nThe game’s title in English is called ‘Catherine’ by ATLUS just in case you were wondering.",
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 16 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-12",
+          "notes": "Appears to be running flawlessly from what I’ve come across, though I have to admit, I didn’t get very far into the game primarily due to its language barrier.\n\nThe game’s title in English is called ‘Catherine’ by ATLUS just in case you were wondering.",
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "device": "iPhone 16 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    }
   }
 ]
