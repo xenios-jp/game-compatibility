@@ -15397,8 +15397,25 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-12",
-    "notes": "Slight frame drops when explosions or other intense things happen",
+    "notes": "Frame drops occur when explosions or other intense things happen",
     "reports": [
+      {
+        "device": "iPad Mini (A17 Pro)",
+        "platform": "ios",
+        "osVersion": "26.6.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-12",
+        "notes": "Frame drops occur when explosions or other intense things happen",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPad Mini (A17 Pro)",
         "platform": "ios",
@@ -15411,45 +15428,25 @@
         "notes": "Slight frame drops when explosions or other intense things happen",
         "source": "github",
         "build": {
-          "buildId": "ios-self-built-2.3.5-12326",
-          "channel": "self-built",
-          "official": false,
           "appVersion": "2.3.5",
           "buildNumber": "12326"
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/58411498/1797050701184-1.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/58411498/1797050701184-2.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/58411498/1797050701184-3.jpg"
+    ],
     "issueNumber": 889,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/889",
     "summaries": {
-      "release": {
-        "channel": "release",
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
-      },
-      "preview": {
-        "channel": "preview",
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
-      },
       "all": {
-        "channel": "all",
         "status": "playable",
         "perf": "ok",
-        "notes": "Slight frame drops when explosions or other intense things happen",
+        "notes": "Frame drops occur when explosions or other intense things happen",
         "updatedAt": "2026-12-12",
-        "reportCount": 1,
+        "reportCount": 2,
         "latestReport": {
           "device": "iPad Mini (A17 Pro)",
           "platform": "ios",
@@ -15459,14 +15456,12 @@
           "status": "playable",
           "perf": "ok",
           "date": "2026-12-12",
-          "notes": "Slight frame drops when explosions or other intense things happen",
-          "source": "github",
+          "notes": "Frame drops occur when explosions or other intense things happen",
+          "source": "app",
           "build": {
-            "buildId": "ios-self-built-2.3.5-12326",
-            "channel": "self-built",
-            "official": false,
             "appVersion": "2.3.5",
-            "buildNumber": "12326"
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
@@ -15478,15 +15473,23 @@
           "status": "playable",
           "perf": "ok",
           "date": "2026-12-12",
-          "notes": "Slight frame drops when explosions or other intense things happen",
-          "source": "github",
+          "notes": "Frame drops occur when explosions or other intense things happen",
+          "source": "app",
           "build": {
-            "buildId": "ios-self-built-2.3.5-12326",
-            "channel": "self-built",
-            "official": false,
             "appVersion": "2.3.5",
-            "buildNumber": "12326"
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
+        },
+        "device": "iPad Mini (A17 Pro)",
+        "platform": "ios",
+        "osVersion": "26.6.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
