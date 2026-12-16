@@ -32346,22 +32346,39 @@
     "slug": "skate-3",
     "title": "Skate 3",
     "titleId": "454108E6",
-    "status": "ingame",
-    "perf": "ok",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 13",
+      "device": "iPhone 15",
       "platform": "ios",
-      "osVersion": "26.6",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-05",
-    "notes": "Lags when pushing on board or doing flips. Stutters quite a bit.",
+    "updatedAt": "2026-12-16",
+    "notes": "Canplay",
     "reports": [
+      {
+        "device": "iPhone 15",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "Canplay",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 13",
         "platform": "ios",
@@ -32392,21 +32409,21 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/866",
     "summaries": {
       "all": {
-        "status": "ingame",
-        "perf": "ok",
-        "notes": "Lags when pushing on board or doing flips. Stutters quite a bit.",
-        "updatedAt": "2026-12-05",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "Canplay",
+        "updatedAt": "2026-12-16",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 13",
+          "device": "iPhone 15",
           "platform": "ios",
-          "osVersion": "26.6",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "ok",
-          "date": "2026-12-05",
-          "notes": "Lags when pushing on board or doing flips. Stutters quite a bit.",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "Canplay",
           "source": "app",
           "build": {
             "appVersion": "2.3.5",
@@ -32415,15 +32432,15 @@
           }
         },
         "bestReport": {
-          "device": "iPhone 13",
+          "device": "iPhone 15",
           "platform": "ios",
-          "osVersion": "26.6",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "ok",
-          "date": "2026-12-05",
-          "notes": "Lags when pushing on board or doing flips. Stutters quite a bit.",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "Canplay",
           "source": "app",
           "build": {
             "appVersion": "2.3.5",
@@ -32431,9 +32448,9 @@
             "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 13",
+        "device": "iPhone 15",
         "platform": "ios",
-        "osVersion": "26.6",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
