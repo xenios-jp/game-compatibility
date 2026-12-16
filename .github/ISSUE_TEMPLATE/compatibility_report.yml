@@ -9,7 +9,7 @@ body:
       value: |
         ## XeniOS Compatibility Report
 
-        Please fill out all fields below to submit a compatibility report. If you need help or have a support question, please use the [XeniOS Discord](https://discord.gg/xenios) instead.
+        Please fill out all fields below to submit a compatibility report. If you need help or have a support question, please use the [XeniOS Discord](https://discord.gg/QwcTtNKTGf) instead.
 
         **How to find the Title ID:** Open the game in XeniOS and check the title bar or log output for the 8-character hex ID (e.g. `4D5307E6`).
 
