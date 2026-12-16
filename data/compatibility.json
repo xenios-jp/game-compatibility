@@ -6567,15 +6567,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 15 Pro Max",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-08",
-    "notes": "Podría mejorar pero no hay muchos ajustes gráficos",
+    "updatedAt": "2026-12-16",
+    "notes": "60fps",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "60fps",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 15 Pro Max",
         "platform": "ios",
@@ -6635,19 +6652,19 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Podría mejorar pero no hay muchos ajustes gráficos",
-        "updatedAt": "2026-12-08",
-        "reportCount": 3,
+        "notes": "60fps",
+        "updatedAt": "2026-12-16",
+        "reportCount": 4,
         "latestReport": {
-          "device": "iPhone 15 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-08",
-          "notes": "Podría mejorar pero no hay muchos ajustes gráficos",
+          "date": "2026-12-16",
+          "notes": "60fps",
           "source": "app",
           "build": {
             "appVersion": "2.3.5",
@@ -6656,15 +6673,15 @@
           }
         },
         "bestReport": {
-          "device": "iPhone 15 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-08",
-          "notes": "Podría mejorar pero no hay muchos ajustes gráficos",
+          "date": "2026-12-16",
+          "notes": "60fps",
           "source": "app",
           "build": {
             "appVersion": "2.3.5",
@@ -6672,9 +6689,9 @@
             "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 15 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
