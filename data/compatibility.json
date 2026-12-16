@@ -2297,22 +2297,39 @@
     "slug": "asura-s-wrath",
     "title": "ASURA'S WRATH",
     "titleId": "43430817",
-    "status": "loads",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 14 Pro Max",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "27.0",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-19",
-    "notes": "Se queda la\nPantalla frezada no funciona no pasa del menú de inicio y el sonido sigue sonando",
+    "updatedAt": "2026-12-16",
+    "notes": "60 fps",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "60 fps",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 14 Pro Max",
         "platform": "ios",
@@ -2336,54 +2353,54 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/822",
     "summaries": {
       "all": {
-        "status": "loads",
-        "perf": "poor",
-        "notes": "Se queda la\nPantalla frezada no funciona no pasa del menú de inicio y el sonido sigue sonando",
-        "updatedAt": "2026-11-19",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "60 fps",
+        "updatedAt": "2026-12-16",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 14 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "poor",
-          "date": "2026-11-19",
-          "notes": "Se queda la\nPantalla frezada no funciona no pasa del menú de inicio y el sonido sigue sonando",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "60 fps",
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 14 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "poor",
-          "date": "2026-11-19",
-          "notes": "Se queda la\nPantalla frezada no funciona no pasa del menú de inicio y el sonido sigue sonando",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "60 fps",
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 14 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "27.0",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.3",
-          "buildNumber": "11940",
-          "commitShort": "77cc1358b"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
