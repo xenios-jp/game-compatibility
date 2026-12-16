@@ -32835,22 +32835,39 @@
     "slug": "sm2014finalstaticlib360-exe",
     "title": "SM2014FinalStaticLib360.exe",
     "titleId": "41560905",
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "26.3.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-12",
-    "notes": "The game does not launch and the app crashes",
+    "updatedAt": "2026-12-16",
+    "notes": "30fps on duo",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "30fps on duo",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 17",
         "platform": "ios",
@@ -32874,54 +32891,54 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/221",
     "summaries": {
       "all": {
-        "status": "nothing",
-        "perf": "n/a",
-        "notes": "The game does not launch and the app crashes",
-        "updatedAt": "2026-03-12",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "30fps on duo",
+        "updatedAt": "2026-12-16",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 17",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-03-12",
-          "notes": "The game does not launch and the app crashes",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "30fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9299",
-            "commitShort": "d8c101905"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 17",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-03-12",
-          "notes": "The game does not launch and the app crashes",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "30fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9299",
-            "commitShort": "d8c101905"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 17",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "26.3.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "9299",
-          "commitShort": "d8c101905"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
