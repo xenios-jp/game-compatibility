@@ -7535,15 +7535,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro Max",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "27.0.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-15",
-    "notes": "Outstanding Performance, extremely stable FPS with almost no drop. The image is also really great",
+    "updatedAt": "2026-12-16",
+    "notes": "60fps",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "60fps",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 16 Pro Max",
         "platform": "ios",
@@ -7569,52 +7586,52 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Outstanding Performance, extremely stable FPS with almost no drop. The image is also really great",
-        "updatedAt": "2026-11-15",
-        "reportCount": 1,
+        "notes": "60fps",
+        "updatedAt": "2026-12-16",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-11-15",
-          "notes": "Outstanding Performance, extremely stable FPS with almost no drop. The image is also really great",
+          "date": "2026-12-16",
+          "notes": "60fps",
           "source": "app",
           "build": {
-            "appVersion": "2.3.2",
-            "buildNumber": "11934",
-            "commitShort": "5533fbfd1"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-11-15",
-          "notes": "Outstanding Performance, extremely stable FPS with almost no drop. The image is also really great",
+          "date": "2026-12-16",
+          "notes": "60fps",
           "source": "app",
           "build": {
-            "appVersion": "2.3.2",
-            "buildNumber": "11934",
-            "commitShort": "5533fbfd1"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 16 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "27.0.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.2",
-          "buildNumber": "11934",
-          "commitShort": "5533fbfd1"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
