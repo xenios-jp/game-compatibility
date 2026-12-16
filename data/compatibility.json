@@ -11704,22 +11704,39 @@
     "slug": "fable-ii",
     "title": "Fable II",
     "titleId": "4D5307F1",
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 15 Pro Max",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "26.4",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-10-28",
-    "notes": "Black screen",
+    "updatedAt": "2026-12-16",
+    "notes": "40-60fps on duo",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-16",
+        "notes": "40-60fps on duo",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 15 Pro Max",
         "platform": "ios",
@@ -11743,54 +11760,54 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/724",
     "summaries": {
       "all": {
-        "status": "nothing",
-        "perf": "n/a",
-        "notes": "Black screen",
-        "updatedAt": "2026-10-28",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "40-60fps on duo",
+        "updatedAt": "2026-12-16",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 15 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.4",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-10-28",
-          "notes": "Black screen",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "40-60fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 15 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.4",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-10-28",
-          "notes": "Black screen",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-16",
+          "notes": "40-60fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 15 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "26.4",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
