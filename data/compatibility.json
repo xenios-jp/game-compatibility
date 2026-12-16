@@ -1960,21 +1960,38 @@
     "title": "Assassin's Creed II",
     "titleId": "5553083B",
     "status": "playable",
-    "perf": "great",
+    "perf": "poor",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro Max",
+      "device": "iPhone19,2",
       "platform": "ios",
-      "osVersion": "26.2",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-14",
-    "notes": "In the new updated version it’s very smooth it sometime has glitches like going black for a second then back to normal \n\nOcclusion query (strict) \n\nBut overall the gameplay in the new updated version is amazing",
+    "updatedAt": "2026-12-16",
+    "notes": "Game insane flickering",
     "reports": [
+      {
+        "device": "iPhone19,2",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "poor",
+        "date": "2026-12-16",
+        "notes": "Game insane flickering",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 16 Pro Max",
         "platform": "ios",
@@ -2033,53 +2050,53 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "great",
-        "notes": "In the new updated version it’s very smooth it sometime has glitches like going black for a second then back to normal \n\nOcclusion query (strict) \n\nBut overall the gameplay in the new updated version is amazing",
-        "updatedAt": "2026-11-14",
-        "reportCount": 3,
+        "perf": "poor",
+        "notes": "Game insane flickering",
+        "updatedAt": "2026-12-16",
+        "reportCount": 4,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone19,2",
           "platform": "ios",
-          "osVersion": "26.2",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-11-14",
-          "notes": "In the new updated version it’s very smooth it sometime has glitches like going black for a second then back to normal \n\nOcclusion query (strict) \n\nBut overall the gameplay in the new updated version is amazing",
+          "perf": "poor",
+          "date": "2026-12-16",
+          "notes": "Game insane flickering",
           "source": "app",
           "build": {
-            "appVersion": "2.3.2",
-            "buildNumber": "11934",
-            "commitShort": "5533fbfd1"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone19,2",
           "platform": "ios",
-          "osVersion": "26.2",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-11-14",
-          "notes": "In the new updated version it’s very smooth it sometime has glitches like going black for a second then back to normal \n\nOcclusion query (strict) \n\nBut overall the gameplay in the new updated version is amazing",
+          "perf": "poor",
+          "date": "2026-12-16",
+          "notes": "Game insane flickering",
           "source": "app",
           "build": {
-            "appVersion": "2.3.2",
-            "buildNumber": "11934",
-            "commitShort": "5533fbfd1"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 16 Pro Max",
+        "device": "iPhone19,2",
         "platform": "ios",
-        "osVersion": "26.2",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.2",
-          "buildNumber": "11934",
-          "commitShort": "5533fbfd1"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
