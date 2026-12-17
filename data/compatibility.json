@@ -4933,15 +4933,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "27.0.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-11",
-    "notes": "Works okay",
+    "updatedAt": "2026-12-17",
+    "notes": "60fps on duo",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-17",
+        "notes": "60fps on duo",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 17",
         "platform": "ios",
@@ -4969,52 +4986,52 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Works okay",
-        "updatedAt": "2026-11-11",
-        "reportCount": 1,
+        "notes": "60fps on duo",
+        "updatedAt": "2026-12-17",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 17",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-11-11",
-          "notes": "Works okay",
+          "date": "2026-12-17",
+          "notes": "60fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "2.3.1",
-            "buildNumber": "11662",
-            "commitShort": "cf7c7ee45"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 17",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-11-11",
-          "notes": "Works okay",
+          "date": "2026-12-17",
+          "notes": "60fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "2.3.1",
-            "buildNumber": "11662",
-            "commitShort": "cf7c7ee45"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 17",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "27.0.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.1",
-          "buildNumber": "11662",
-          "commitShort": "cf7c7ee45"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
