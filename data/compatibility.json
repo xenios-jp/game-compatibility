@@ -22429,22 +22429,39 @@
     "slug": "metal-gear-rising",
     "title": "METAL GEAR RISING",
     "titleId": "4B4E080A",
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPad Air 5",
+      "device": "iPhone19,7",
       "platform": "ios",
-      "osVersion": "26.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-06-29",
-    "notes": "Just black screen, or XeniOs just crashes completely",
+    "updatedAt": "2026-12-17",
+    "notes": "Plays very well",
     "reports": [
+      {
+        "device": "iPhone19,7",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-17",
+        "notes": "Plays very well",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
+        }
+      },
       {
         "device": "iPad Air 5",
         "platform": "ios",
@@ -22490,52 +22507,52 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Just black screen, or XeniOs just crashes completely",
-        "updatedAt": "2026-06-29",
-        "reportCount": 2,
+        "notes": "Plays very well",
+        "updatedAt": "2026-12-17",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPad Air 5",
+          "device": "iPhone19,7",
           "platform": "ios",
-          "osVersion": "26.1",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-06-29",
-          "notes": "Just black screen, or XeniOs just crashes completely",
-          "source": "app",
-          "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
-          }
-        },
-        "bestReport": {
-          "device": "iPad Pro 13-inch (M5)",
-          "platform": "ios",
-          "osVersion": "26.5",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-06-13",
-          "notes": "Runs pretty solid tbh, loading into a map makes everything black for a bit when the textures are loading in",
+          "date": "2026-12-17",
+          "notes": "Plays very well",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
           }
         },
-        "device": "iPad Pro 13-inch (M5)",
+        "bestReport": {
+          "device": "iPhone19,7",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-17",
+          "notes": "Plays very well",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
+          }
+        },
+        "device": "iPhone19,7",
         "platform": "ios",
-        "osVersion": "26.5",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
         }
       }
     }
