@@ -18170,15 +18170,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPad19,1",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "27.2",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-07",
-    "notes": "Play solid, sometimes shader loadi g",
+    "updatedAt": "2026-12-17",
+    "notes": "30fps on duo",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-17",
+        "notes": "30fps on duo",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPad19,1",
         "platform": "ios",
@@ -18207,52 +18224,52 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Play solid, sometimes shader loadi g",
-        "updatedAt": "2026-11-07",
-        "reportCount": 1,
+        "notes": "30fps on duo",
+        "updatedAt": "2026-12-17",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPad19,1",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-11-07",
-          "notes": "Play solid, sometimes shader loadi g",
+          "date": "2026-12-17",
+          "notes": "30fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "2.2.4",
-            "buildNumber": "11500",
-            "commitShort": "bef950648"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPad19,1",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-11-07",
-          "notes": "Play solid, sometimes shader loadi g",
+          "date": "2026-12-17",
+          "notes": "30fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "2.2.4",
-            "buildNumber": "11500",
-            "commitShort": "bef950648"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPad19,1",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "27.2",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.2.4",
-          "buildNumber": "11500",
-          "commitShort": "bef950648"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
