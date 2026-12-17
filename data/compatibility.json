@@ -38191,15 +38191,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPad Pro 12.9-inch 5",
+      "device": "iPhone 14 Pro Max",
       "platform": "ios",
-      "osVersion": "18.3.2",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-10-28",
-    "notes": "Вылетает",
+    "updatedAt": "2026-12-17",
+    "notes": "Crash , вылетает при попытке запустить",
     "reports": [
+      {
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "nothing",
+        "perf": "n/a",
+        "date": "2026-12-17",
+        "notes": "Crash , вылетает при попытке запустить",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
+        }
+      },
       {
         "device": "iPad Pro 12.9-inch 5",
         "platform": "ios",
@@ -38218,59 +38235,61 @@
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4E4D0855/1797528564532-1.jpg"
+    ],
     "issueNumber": 726,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/726",
     "summaries": {
       "all": {
         "status": "nothing",
         "perf": "n/a",
-        "notes": "Вылетает",
-        "updatedAt": "2026-10-28",
-        "reportCount": 1,
+        "notes": "Crash , вылетает при попытке запустить",
+        "updatedAt": "2026-12-17",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPad Pro 12.9-inch 5",
+          "device": "iPhone 14 Pro Max",
           "platform": "ios",
-          "osVersion": "18.3.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "nothing",
           "perf": "n/a",
-          "date": "2026-10-28",
-          "notes": "Вылетает",
+          "date": "2026-12-17",
+          "notes": "Crash , вылетает при попытке запустить",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
           }
         },
         "bestReport": {
-          "device": "iPad Pro 12.9-inch 5",
+          "device": "iPhone 14 Pro Max",
           "platform": "ios",
-          "osVersion": "18.3.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "nothing",
           "perf": "n/a",
-          "date": "2026-10-28",
-          "notes": "Вылетает",
+          "date": "2026-12-17",
+          "notes": "Crash , вылетает при попытке запустить",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
           }
         },
-        "device": "iPad Pro 12.9-inch 5",
+        "device": "iPhone 14 Pro Max",
         "platform": "ios",
-        "osVersion": "18.3.2",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
         }
       }
     }
