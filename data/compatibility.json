@@ -16168,21 +16168,38 @@
     "title": "GTA IV",
     "titleId": "545407F2",
     "status": "playable",
-    "perf": "ok",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16e",
+      "device": "iPhone 17",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.2",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-23",
-    "notes": "Only runs 30 fps and is laggy for the rest of the",
+    "updatedAt": "2026-12-17",
+    "notes": "Works well on iPhone 17 basic version I advise everyone",
     "reports": [
+      {
+        "device": "iPhone 17",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-17",
+        "notes": "Works well on iPhone 17 basic version I advise everyone",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 16e",
         "platform": "ios",
@@ -16251,53 +16268,53 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "ok",
-        "notes": "Only runs 30 fps and is laggy for the rest of the",
-        "updatedAt": "2026-11-23",
-        "reportCount": 3,
+        "perf": "great",
+        "notes": "Works well on iPhone 17 basic version I advise everyone",
+        "updatedAt": "2026-12-17",
+        "reportCount": 4,
         "latestReport": {
-          "device": "iPhone 16e",
+          "device": "iPhone 17",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-11-23",
-          "notes": "Only runs 30 fps and is laggy for the rest of the",
+          "perf": "great",
+          "date": "2026-12-17",
+          "notes": "Works well on iPhone 17 basic version I advise everyone",
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 16e",
+          "device": "iPhone 17",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-11-23",
-          "notes": "Only runs 30 fps and is laggy for the rest of the",
+          "perf": "great",
+          "date": "2026-12-17",
+          "notes": "Works well on iPhone 17 basic version I advise everyone",
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 16e",
+        "device": "iPhone 17",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.2",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.3",
-          "buildNumber": "11940",
-          "commitShort": "77cc1358b"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
