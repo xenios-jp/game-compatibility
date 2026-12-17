@@ -16097,21 +16097,38 @@
     "title": "Grand Theft Auto V",
     "titleId": "545408A7",
     "status": "playable",
-    "perf": "poor",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 13 Pro Max",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-17",
-    "notes": "I dont know what happened but the game just started eating 4gb of ram even in 720p.",
+    "notes": "Low power mode 20-30 fps on duo\n60fps full power",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-17",
+        "notes": "Low power mode 20-30 fps on duo\n60fps full power",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 13 Pro Max",
         "platform": "ios",
@@ -16259,53 +16276,53 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "poor",
-        "notes": "I dont know what happened but the game just started eating 4gb of ram even in 720p.",
+        "perf": "great",
+        "notes": "Low power mode 20-30 fps on duo\n60fps full power",
         "updatedAt": "2026-12-17",
-        "reportCount": 7,
+        "reportCount": 8,
         "latestReport": {
-          "device": "iPhone 13 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "poor",
+          "perf": "great",
           "date": "2026-12-17",
-          "notes": "I dont know what happened but the game just started eating 4gb of ram even in 720p.",
+          "notes": "Low power mode 20-30 fps on duo\n60fps full power",
           "source": "app",
           "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12434",
-            "commitShort": "4c75deaf7"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 13 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "poor",
+          "perf": "great",
           "date": "2026-12-17",
-          "notes": "I dont know what happened but the game just started eating 4gb of ram even in 720p.",
+          "notes": "Low power mode 20-30 fps on duo\n60fps full power",
           "source": "app",
           "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12434",
-            "commitShort": "4c75deaf7"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 13 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.0",
-          "buildNumber": "12434",
-          "commitShort": "4c75deaf7"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
