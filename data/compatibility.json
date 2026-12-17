@@ -6957,22 +6957,39 @@
     "slug": "cod-world-at-war",
     "title": "CoD: World at War",
     "titleId": "4156081C",
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone12,1",
+      "device": "iPhone 16 Pro Max",
       "platform": "ios",
-      "osVersion": "26.5.2",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-08-17",
-    "notes": "Crashes on startup",
+    "updatedAt": "2026-12-17",
+    "notes": "it works great except the camera with touch controls",
     "reports": [
+      {
+        "device": "iPhone 16 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-17",
+        "notes": "it works great except the camera with touch controls",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12351",
+          "commitShort": "3b47e1f94"
+        }
+      },
       {
         "device": "iPhone12,1",
         "platform": "ios",
@@ -7015,54 +7032,54 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/569",
     "summaries": {
       "all": {
-        "status": "ingame",
-        "perf": "poor",
-        "notes": "Crashes on startup",
-        "updatedAt": "2026-08-17",
-        "reportCount": 2,
+        "status": "playable",
+        "perf": "great",
+        "notes": "it works great except the camera with touch controls",
+        "updatedAt": "2026-12-17",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone12,1",
+          "device": "iPhone 16 Pro Max",
           "platform": "ios",
-          "osVersion": "26.5.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-08-17",
-          "notes": "Crashes on startup",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-17",
+          "notes": "it works great except the camera with touch controls",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12351",
+            "commitShort": "3b47e1f94"
           }
         },
         "bestReport": {
-          "device": "iPhone 17",
+          "device": "iPhone 16 Pro Max",
           "platform": "ios",
-          "osVersion": "26.5.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-07-01",
-          "notes": "Game just freezes after a while",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-17",
+          "notes": "it works great except the camera with touch controls",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.3.5",
+            "buildNumber": "12351",
+            "commitShort": "3b47e1f94"
           }
         },
-        "device": "iPhone 17",
+        "device": "iPhone 16 Pro Max",
         "platform": "ios",
-        "osVersion": "26.5.2",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.3.5",
+          "buildNumber": "12351",
+          "commitShort": "3b47e1f94"
         }
       }
     }
