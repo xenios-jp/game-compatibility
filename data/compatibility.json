@@ -41765,5 +41765,101 @@
         }
       }
     }
+  },
+  {
+    "slug": "f1-2013",
+    "title": "F1 2013",
+    "titleId": "434D084F",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPad (A16)",
+      "platform": "ios",
+      "osVersion": "27.2.1",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-17",
+    "notes": "30 FPS w occasional stutters",
+    "reports": [
+      {
+        "device": "iPad (A16)",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-17",
+        "notes": "30 FPS w occasional stutters",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12433",
+          "commitShort": "a32da28d9"
+        }
+      }
+    ],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/434D084F/1797526702549-1.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/434D084F/1797526702549-2.jpg"
+    ],
+    "summaries": {
+      "all": {
+        "status": "playable",
+        "perf": "great",
+        "notes": "30 FPS w occasional stutters",
+        "updatedAt": "2026-12-17",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPad (A16)",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-17",
+          "notes": "30 FPS w occasional stutters",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12433",
+            "commitShort": "a32da28d9"
+          }
+        },
+        "bestReport": {
+          "device": "iPad (A16)",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-17",
+          "notes": "30 FPS w occasional stutters",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12433",
+            "commitShort": "a32da28d9"
+          }
+        },
+        "device": "iPad (A16)",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12433",
+          "commitShort": "a32da28d9"
+        }
+      }
+    }
   }
 ]
