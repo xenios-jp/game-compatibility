@@ -14167,15 +14167,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone18,5",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-11",
-    "notes": "Perfect and it’s good",
+    "updatedAt": "2026-12-17",
+    "notes": "60fps on duo",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-17",
+        "notes": "60fps on duo",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone18,5",
         "platform": "ios",
@@ -14218,19 +14235,19 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Perfect and it’s good",
-        "updatedAt": "2026-12-11",
-        "reportCount": 2,
+        "notes": "60fps on duo",
+        "updatedAt": "2026-12-17",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone18,5",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-11",
-          "notes": "Perfect and it’s good",
+          "date": "2026-12-17",
+          "notes": "60fps on duo",
           "source": "app",
           "build": {
             "appVersion": "2.3.5",
@@ -14239,15 +14256,15 @@
           }
         },
         "bestReport": {
-          "device": "iPhone18,5",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-11",
-          "notes": "Perfect and it’s good",
+          "date": "2026-12-17",
+          "notes": "60fps on duo",
           "source": "app",
           "build": {
             "appVersion": "2.3.5",
@@ -14255,9 +14272,9 @@
             "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone18,5",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
