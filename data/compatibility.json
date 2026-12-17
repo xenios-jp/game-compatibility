@@ -17937,21 +17937,38 @@
     "title": "Halo 3",
     "titleId": "4D5307E6",
     "status": "playable",
-    "perf": "great",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro",
+      "device": "iPhone19,7",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-14",
-    "notes": "occasional lag and stutter but overall great",
+    "updatedAt": "2026-12-17",
+    "notes": "A few stutters and fps drops but playable",
     "reports": [
+      {
+        "device": "iPhone19,7",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-17",
+        "notes": "A few stutters and fps drops but playable",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
+        }
+      },
       {
         "device": "iPhone 17 Pro",
         "platform": "ios",
@@ -17996,53 +18013,53 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "great",
-        "notes": "occasional lag and stutter but overall great",
-        "updatedAt": "2026-12-14",
-        "reportCount": 2,
+        "perf": "ok",
+        "notes": "A few stutters and fps drops but playable",
+        "updatedAt": "2026-12-17",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 17 Pro",
+          "device": "iPhone19,7",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-14",
-          "notes": "occasional lag and stutter but overall great",
+          "perf": "ok",
+          "date": "2026-12-17",
+          "notes": "A few stutters and fps drops but playable",
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro",
+          "device": "iPhone19,7",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-14",
-          "notes": "occasional lag and stutter but overall great",
+          "perf": "ok",
+          "date": "2026-12-17",
+          "notes": "A few stutters and fps drops but playable",
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
           }
         },
-        "device": "iPhone 17 Pro",
+        "device": "iPhone19,7",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
         }
       }
     }
