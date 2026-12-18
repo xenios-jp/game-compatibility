@@ -11296,22 +11296,39 @@
     "slug": "dtr-retribution",
     "title": "DTR: Retribution",
     "titleId": "4E4D07F5",
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPad Pro 13-inch (M5)",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "27.0",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-07-24",
-    "notes": "Does nothing",
+    "updatedAt": "2026-12-18",
+    "notes": "30fps on duo",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-18",
+        "notes": "30fps on duo",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPad Pro 13-inch (M5)",
         "platform": "ios",
@@ -11335,54 +11352,54 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/615",
     "summaries": {
       "all": {
-        "status": "nothing",
-        "perf": "n/a",
-        "notes": "Does nothing",
-        "updatedAt": "2026-07-24",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "30fps on duo",
+        "updatedAt": "2026-12-18",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPad Pro 13-inch (M5)",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-07-24",
-          "notes": "Does nothing",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "30fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPad Pro 13-inch (M5)",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-07-24",
-          "notes": "Does nothing",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "30fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
-        "device": "iPad Pro 13-inch (M5)",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "27.0",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }
