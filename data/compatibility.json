@@ -19282,9 +19282,6 @@
         "notes": "Runs well, are times where shaders will compile mid race but does not pose a issue to your run. Its surprisingly smooth. haven't tested local multiplayer nor multiplayer",
         "source": "github",
         "build": {
-          "buildId": "macos-self-built-2.4.1-12502",
-          "channel": "self-built",
-          "official": false,
           "appVersion": "2.4.1",
           "buildNumber": "12502"
         }
@@ -19294,28 +19291,7 @@
     "issueNumber": 925,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/925",
     "summaries": {
-      "release": {
-        "channel": "release",
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
-      },
-      "preview": {
-        "channel": "preview",
-        "status": "untested",
-        "perf": null,
-        "notes": "",
-        "updatedAt": null,
-        "reportCount": 0,
-        "latestReport": null,
-        "bestReport": null
-      },
       "all": {
-        "channel": "all",
         "status": "playable",
         "perf": "great",
         "notes": "Runs well, are times where shaders will compile mid race but does not pose a issue to your run. Its surprisingly smooth. haven't tested local multiplayer nor multiplayer",
@@ -19333,9 +19309,6 @@
           "notes": "Runs well, are times where shaders will compile mid race but does not pose a issue to your run. Its surprisingly smooth. haven't tested local multiplayer nor multiplayer",
           "source": "github",
           "build": {
-            "buildId": "macos-self-built-2.4.1-12502",
-            "channel": "self-built",
-            "official": false,
             "appVersion": "2.4.1",
             "buildNumber": "12502"
           }
@@ -19352,12 +19325,18 @@
           "notes": "Runs well, are times where shaders will compile mid race but does not pose a issue to your run. Its surprisingly smooth. haven't tested local multiplayer nor multiplayer",
           "source": "github",
           "build": {
-            "buildId": "macos-self-built-2.4.1-12502",
-            "channel": "self-built",
-            "official": false,
             "appVersion": "2.4.1",
             "buildNumber": "12502"
           }
+        },
+        "device": "Mac Air M3 8gb",
+        "platform": "macos",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msc",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502"
         }
       }
     }
@@ -42568,6 +42547,99 @@
           "appVersion": "2.3.5",
           "buildNumber": "12326",
           "commitShort": "0761cac73"
+        }
+      }
+    }
+  },
+  {
+    "slug": "race-pro",
+    "title": "Race Pro",
+    "titleId": "494707E4",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPad (A16)",
+      "platform": "ios",
+      "osVersion": "27.2.1",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-18",
+    "notes": "30 FPS no stutters",
+    "reports": [
+      {
+        "device": "iPad (A16)",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-18",
+        "notes": "30 FPS no stutters",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12433",
+          "commitShort": "a32da28d9"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "playable",
+        "perf": "great",
+        "notes": "30 FPS no stutters",
+        "updatedAt": "2026-12-18",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPad (A16)",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "30 FPS no stutters",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12433",
+            "commitShort": "a32da28d9"
+          }
+        },
+        "bestReport": {
+          "device": "iPad (A16)",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "30 FPS no stutters",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12433",
+            "commitShort": "a32da28d9"
+          }
+        },
+        "device": "iPad (A16)",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12433",
+          "commitShort": "a32da28d9"
         }
       }
     }
