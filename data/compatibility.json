@@ -42354,5 +42354,98 @@
         }
       }
     }
+  },
+  {
+    "slug": "tony-hawks-pro-skater-5",
+    "title": "Tony Hawks Pro Skater 5",
+    "titleId": "4156091B",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 15",
+      "platform": "ios",
+      "osVersion": "27.2.1",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-18",
+    "notes": "Kkk",
+    "reports": [
+      {
+        "device": "iPhone 15",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-18",
+        "notes": "Kkk",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "playable",
+        "perf": "great",
+        "notes": "Kkk",
+        "updatedAt": "2026-12-18",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 15",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "Kkk",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 15",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "Kkk",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
+          }
+        },
+        "device": "iPhone 15",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
+        }
+      }
+    }
   }
 ]
