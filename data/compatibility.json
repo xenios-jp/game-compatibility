@@ -33575,21 +33575,38 @@
     "title": "Skyrim",
     "titleId": "425307E6",
     "status": "ingame",
-    "perf": "poor",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 13",
+      "device": "iPhone 13 Pro Max",
       "platform": "ios",
-      "osVersion": "27.0.1",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-10",
-    "notes": "Frequently crashes on iphone 13",
+    "updatedAt": "2026-12-18",
+    "notes": "30 fps some stutter when compiling shaders\nBut froze after duing in beginning",
     "reports": [
+      {
+        "device": "iPhone 13 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "great",
+        "date": "2026-12-18",
+        "notes": "30 fps some stutter when compiling shaders\nBut froze after duing in beginning",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone 13",
         "platform": "ios",
@@ -33620,53 +33637,53 @@
     "summaries": {
       "all": {
         "status": "ingame",
-        "perf": "poor",
-        "notes": "Frequently crashes on iphone 13",
-        "updatedAt": "2026-12-10",
-        "reportCount": 1,
+        "perf": "great",
+        "notes": "30 fps some stutter when compiling shaders\nBut froze after duing in beginning",
+        "updatedAt": "2026-12-18",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 13",
+          "device": "iPhone 13 Pro Max",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "ingame",
-          "perf": "poor",
-          "date": "2026-12-10",
-          "notes": "Frequently crashes on iphone 13",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "30 fps some stutter when compiling shaders\nBut froze after duing in beginning",
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone 13",
+          "device": "iPhone 13 Pro Max",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "ingame",
-          "perf": "poor",
-          "date": "2026-12-10",
-          "notes": "Frequently crashes on iphone 13",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "30 fps some stutter when compiling shaders\nBut froze after duing in beginning",
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone 13",
+        "device": "iPhone 13 Pro Max",
         "platform": "ios",
-        "osVersion": "27.0.1",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }
