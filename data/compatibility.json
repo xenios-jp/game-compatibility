@@ -42511,5 +42511,98 @@
         }
       }
     }
+  },
+  {
+    "slug": "viva-pi-ata-tip",
+    "title": "Viva Piñata TIP",
+    "titleId": "4D53085F",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone19,7",
+      "platform": "ios",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-18",
+    "notes": "Runs great",
+    "reports": [
+      {
+        "device": "iPhone19,7",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-18",
+        "notes": "Runs great",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "playable",
+        "perf": "great",
+        "notes": "Runs great",
+        "updatedAt": "2026-12-18",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone19,7",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "Runs great",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone19,7",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "Runs great",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
+          }
+        },
+        "device": "iPhone19,7",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
+        }
+      }
+    }
   }
 ]
