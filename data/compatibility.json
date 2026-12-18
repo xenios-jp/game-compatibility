@@ -2355,6 +2355,101 @@
     }
   },
   {
+    "slug": "assassins-creed-brotherhood",
+    "title": "Assassins Creed Brotherhood",
+    "titleId": "5553085D",
+    "status": "ingame",
+    "perf": "poor",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 13 Pro Max",
+      "platform": "ios",
+      "osVersion": "27.2",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-17",
+    "notes": "glitch",
+    "reports": [
+      {
+        "device": "iPhone 13 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "poor",
+        "date": "2026-12-17",
+        "notes": "glitch",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12433",
+          "commitShort": "a32da28d9"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "ingame",
+        "perf": "poor",
+        "notes": "glitch",
+        "updatedAt": "2026-12-17",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 13 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "ingame",
+          "perf": "poor",
+          "date": "2026-12-17",
+          "notes": "glitch",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12433",
+            "commitShort": "a32da28d9"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 13 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "ingame",
+          "perf": "poor",
+          "date": "2026-12-17",
+          "notes": "glitch",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12433",
+            "commitShort": "a32da28d9"
+          }
+        },
+        "device": "iPhone 13 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12433",
+          "commitShort": "a32da28d9"
+        }
+      }
+    },
+    "issueNumber": 921,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/921"
+  },
+  {
     "slug": "asura-s-wrath",
     "title": "ASURA'S WRATH",
     "titleId": "43430817",
@@ -4980,8 +5075,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/41560845/1773962391027-1.jpg"
     ],
-    "issueNumber": 778,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/778",
+    "issueNumber": 920,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/920",
     "summaries": {
       "all": {
         "status": "playable",
@@ -11891,6 +11986,104 @@
     }
   },
   {
+    "slug": "f1-2013",
+    "title": "F1 2013",
+    "titleId": "434D084F",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPad (A16)",
+      "platform": "ios",
+      "osVersion": "27.2.1",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-17",
+    "notes": "30 FPS w occasional stutters",
+    "reports": [
+      {
+        "device": "iPad (A16)",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-17",
+        "notes": "30 FPS w occasional stutters",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12433",
+          "commitShort": "a32da28d9"
+        }
+      }
+    ],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/434D084F/1797526702549-1.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/434D084F/1797526702549-2.jpg"
+    ],
+    "summaries": {
+      "all": {
+        "status": "playable",
+        "perf": "great",
+        "notes": "30 FPS w occasional stutters",
+        "updatedAt": "2026-12-17",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPad (A16)",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-17",
+          "notes": "30 FPS w occasional stutters",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12433",
+            "commitShort": "a32da28d9"
+          }
+        },
+        "bestReport": {
+          "device": "iPad (A16)",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-17",
+          "notes": "30 FPS w occasional stutters",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12433",
+            "commitShort": "a32da28d9"
+          }
+        },
+        "device": "iPad (A16)",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12433",
+          "commitShort": "a32da28d9"
+        }
+      }
+    },
+    "issueNumber": 914,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/914"
+  },
+  {
     "slug": "fable-anniversary",
     "title": "Fable Anniversary",
     "titleId": "4D530A87",
@@ -14246,8 +14439,8 @@
       }
     ],
     "screenshots": [],
-    "issueNumber": 793,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/793",
+    "issueNumber": 919,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/919",
     "summaries": {
       "all": {
         "status": "playable",
@@ -16020,6 +16213,101 @@
         }
       }
     }
+  },
+  {
+    "slug": "golden-axe-beast-rider",
+    "title": "Golden Axe:Beast Rider",
+    "titleId": "534507E5",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone19,4",
+      "platform": "ios",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-17",
+    "notes": "60fps on duo",
+    "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-17",
+        "notes": "60fps on duo",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "playable",
+        "perf": "great",
+        "notes": "60fps on duo",
+        "updatedAt": "2026-12-17",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone19,4",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-17",
+          "notes": "60fps on duo",
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone19,4",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-17",
+          "notes": "60fps on duo",
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    },
+    "issueNumber": 917,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/917"
   },
   {
     "slug": "grand-theft-auto-iv",
@@ -18218,8 +18506,8 @@
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530919/1773170910839-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530919/1773170910839-2.jpg"
     ],
-    "issueNumber": 747,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/747",
+    "issueNumber": 923,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/923",
     "summaries": {
       "all": {
         "status": "playable",
@@ -18958,6 +19246,118 @@
           "appVersion": "1.0.0",
           "buildNumber": "9299",
           "commitShort": "d8c101905"
+        }
+      }
+    }
+  },
+  {
+    "slug": "hydro-thunder-hurricane",
+    "title": "Hydro Thunder Hurricane",
+    "titleId": "5841096A",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "macos"
+    ],
+    "lastReport": {
+      "device": "Mac Air M3 8gb",
+      "platform": "macos",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msc"
+    },
+    "updatedAt": "2026-12-18",
+    "notes": "Runs well, are times where shaders will compile mid race but does not pose a issue to your run. Its surprisingly smooth. haven't tested local multiplayer nor multiplayer",
+    "reports": [
+      {
+        "device": "Mac Air M3 8gb",
+        "platform": "macos",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msc",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-18",
+        "notes": "Runs well, are times where shaders will compile mid race but does not pose a issue to your run. Its surprisingly smooth. haven't tested local multiplayer nor multiplayer",
+        "source": "github",
+        "build": {
+          "buildId": "macos-self-built-2.4.1-12502",
+          "channel": "self-built",
+          "official": false,
+          "appVersion": "2.4.1",
+          "buildNumber": "12502"
+        }
+      }
+    ],
+    "screenshots": [],
+    "issueNumber": 925,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/925",
+    "summaries": {
+      "release": {
+        "channel": "release",
+        "status": "untested",
+        "perf": null,
+        "notes": "",
+        "updatedAt": null,
+        "reportCount": 0,
+        "latestReport": null,
+        "bestReport": null
+      },
+      "preview": {
+        "channel": "preview",
+        "status": "untested",
+        "perf": null,
+        "notes": "",
+        "updatedAt": null,
+        "reportCount": 0,
+        "latestReport": null,
+        "bestReport": null
+      },
+      "all": {
+        "channel": "all",
+        "status": "playable",
+        "perf": "great",
+        "notes": "Runs well, are times where shaders will compile mid race but does not pose a issue to your run. Its surprisingly smooth. haven't tested local multiplayer nor multiplayer",
+        "updatedAt": "2026-12-18",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "Mac Air M3 8gb",
+          "platform": "macos",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msc",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "Runs well, are times where shaders will compile mid race but does not pose a issue to your run. Its surprisingly smooth. haven't tested local multiplayer nor multiplayer",
+          "source": "github",
+          "build": {
+            "buildId": "macos-self-built-2.4.1-12502",
+            "channel": "self-built",
+            "official": false,
+            "appVersion": "2.4.1",
+            "buildNumber": "12502"
+          }
+        },
+        "bestReport": {
+          "device": "Mac Air M3 8gb",
+          "platform": "macos",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msc",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "Runs well, are times where shaders will compile mid race but does not pose a issue to your run. Its surprisingly smooth. haven't tested local multiplayer nor multiplayer",
+          "source": "github",
+          "build": {
+            "buildId": "macos-self-built-2.4.1-12502",
+            "channel": "self-built",
+            "official": false,
+            "appVersion": "2.4.1",
+            "buildNumber": "12502"
+          }
         }
       }
     }
@@ -22518,8 +22918,8 @@
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4B4E080A/1773177160507-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4B4E080A/1773014677621-1.jpg"
     ],
-    "issueNumber": 302,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/302",
+    "issueNumber": 922,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/922",
     "summaries": {
       "all": {
         "status": "playable",
@@ -32582,6 +32982,101 @@
     }
   },
   {
+    "slug": "shadows-of-the-damned",
+    "title": "Shadows of the Damned™",
+    "titleId": "4541092A",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone19,4",
+      "platform": "ios",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-17",
+    "notes": "60fps on duo",
+    "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-17",
+        "notes": "60fps on duo",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "playable",
+        "perf": "great",
+        "notes": "60fps on duo",
+        "updatedAt": "2026-12-17",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone19,4",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-17",
+          "notes": "60fps on duo",
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone19,4",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-17",
+          "notes": "60fps on duo",
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    },
+    "issueNumber": 918,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/918"
+  },
+  {
     "slug": "silent-hill-downpour",
     "title": "Silent Hill Downpour",
     "titleId": "4B4E0823",
@@ -32846,8 +33341,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4541087F/1773347153006-1.jpg"
     ],
-    "issueNumber": 230,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/230",
+    "issueNumber": 913,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/913",
     "summaries": {
       "all": {
         "status": "playable",
@@ -35646,6 +36141,101 @@
     }
   },
   {
+    "slug": "stranglehold",
+    "title": "Stranglehold",
+    "titleId": "4D5707D2",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone19,4",
+      "platform": "ios",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-17",
+    "notes": "30fps on duo",
+    "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-17",
+        "notes": "30fps on duo",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "playable",
+        "perf": "great",
+        "notes": "30fps on duo",
+        "updatedAt": "2026-12-17",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone19,4",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-17",
+          "notes": "30fps on duo",
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone19,4",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-17",
+          "notes": "30fps on duo",
+          "source": "app",
+          "build": {
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
+          }
+        },
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      }
+    },
+    "issueNumber": 916,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/916"
+  },
+  {
     "slug": "streetfighter-iv",
     "title": "StreetFighter IV",
     "titleId": "434307FC",
@@ -38340,8 +38930,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4E4D0855/1797528564532-1.jpg"
     ],
-    "issueNumber": 726,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/726",
+    "issueNumber": 915,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/915",
     "summaries": {
       "all": {
         "status": "nothing",
@@ -39212,6 +39802,101 @@
         }
       }
     }
+  },
+  {
+    "slug": "tony-hawks-pro-skater-5",
+    "title": "Tony Hawks Pro Skater 5",
+    "titleId": "4156091B",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 15",
+      "platform": "ios",
+      "osVersion": "27.2.1",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-18",
+    "notes": "Kkk",
+    "reports": [
+      {
+        "device": "iPhone 15",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-18",
+        "notes": "Kkk",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "playable",
+        "perf": "great",
+        "notes": "Kkk",
+        "updatedAt": "2026-12-18",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 15",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "Kkk",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 15",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-18",
+          "notes": "Kkk",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
+          }
+        },
+        "device": "iPhone 15",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
+        }
+      }
+    },
+    "issueNumber": 924,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/924"
   },
   {
     "slug": "top-spin-3",
@@ -41883,567 +42568,6 @@
           "appVersion": "2.3.5",
           "buildNumber": "12326",
           "commitShort": "0761cac73"
-        }
-      }
-    }
-  },
-  {
-    "slug": "f1-2013",
-    "title": "F1 2013",
-    "titleId": "434D084F",
-    "status": "playable",
-    "perf": "great",
-    "tags": [],
-    "platforms": [
-      "ios"
-    ],
-    "lastReport": {
-      "device": "iPad (A16)",
-      "platform": "ios",
-      "osVersion": "27.2.1",
-      "arch": "arm64",
-      "gpuBackend": "msl"
-    },
-    "updatedAt": "2026-12-17",
-    "notes": "30 FPS w occasional stutters",
-    "reports": [
-      {
-        "device": "iPad (A16)",
-        "platform": "ios",
-        "osVersion": "27.2.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-12-17",
-        "notes": "30 FPS w occasional stutters",
-        "source": "app",
-        "build": {
-          "appVersion": "2.4.0",
-          "buildNumber": "12433",
-          "commitShort": "a32da28d9"
-        }
-      }
-    ],
-    "screenshots": [
-      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/434D084F/1797526702549-1.jpg",
-      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/434D084F/1797526702549-2.jpg"
-    ],
-    "summaries": {
-      "all": {
-        "status": "playable",
-        "perf": "great",
-        "notes": "30 FPS w occasional stutters",
-        "updatedAt": "2026-12-17",
-        "reportCount": 1,
-        "latestReport": {
-          "device": "iPad (A16)",
-          "platform": "ios",
-          "osVersion": "27.2.1",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-12-17",
-          "notes": "30 FPS w occasional stutters",
-          "source": "app",
-          "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12433",
-            "commitShort": "a32da28d9"
-          }
-        },
-        "bestReport": {
-          "device": "iPad (A16)",
-          "platform": "ios",
-          "osVersion": "27.2.1",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-12-17",
-          "notes": "30 FPS w occasional stutters",
-          "source": "app",
-          "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12433",
-            "commitShort": "a32da28d9"
-          }
-        },
-        "device": "iPad (A16)",
-        "platform": "ios",
-        "osVersion": "27.2.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "build": {
-          "appVersion": "2.4.0",
-          "buildNumber": "12433",
-          "commitShort": "a32da28d9"
-        }
-      }
-    }
-  },
-  {
-    "slug": "stranglehold",
-    "title": "Stranglehold",
-    "titleId": "4D5707D2",
-    "status": "playable",
-    "perf": "great",
-    "tags": [],
-    "platforms": [
-      "ios"
-    ],
-    "lastReport": {
-      "device": "iPhone19,4",
-      "platform": "ios",
-      "osVersion": "27.3",
-      "arch": "arm64",
-      "gpuBackend": "msl"
-    },
-    "updatedAt": "2026-12-17",
-    "notes": "30fps on duo",
-    "reports": [
-      {
-        "device": "iPhone19,4",
-        "platform": "ios",
-        "osVersion": "27.3",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-12-17",
-        "notes": "30fps on duo",
-        "source": "app",
-        "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
-        }
-      }
-    ],
-    "screenshots": [],
-    "summaries": {
-      "all": {
-        "status": "playable",
-        "perf": "great",
-        "notes": "30fps on duo",
-        "updatedAt": "2026-12-17",
-        "reportCount": 1,
-        "latestReport": {
-          "device": "iPhone19,4",
-          "platform": "ios",
-          "osVersion": "27.3",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-12-17",
-          "notes": "30fps on duo",
-          "source": "app",
-          "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
-          }
-        },
-        "bestReport": {
-          "device": "iPhone19,4",
-          "platform": "ios",
-          "osVersion": "27.3",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-12-17",
-          "notes": "30fps on duo",
-          "source": "app",
-          "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
-          }
-        },
-        "device": "iPhone19,4",
-        "platform": "ios",
-        "osVersion": "27.3",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
-        }
-      }
-    }
-  },
-  {
-    "slug": "golden-axe-beast-rider",
-    "title": "Golden Axe:Beast Rider",
-    "titleId": "534507E5",
-    "status": "playable",
-    "perf": "great",
-    "tags": [],
-    "platforms": [
-      "ios"
-    ],
-    "lastReport": {
-      "device": "iPhone19,4",
-      "platform": "ios",
-      "osVersion": "27.3",
-      "arch": "arm64",
-      "gpuBackend": "msl"
-    },
-    "updatedAt": "2026-12-17",
-    "notes": "60fps on duo",
-    "reports": [
-      {
-        "device": "iPhone19,4",
-        "platform": "ios",
-        "osVersion": "27.3",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-12-17",
-        "notes": "60fps on duo",
-        "source": "app",
-        "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
-        }
-      }
-    ],
-    "screenshots": [],
-    "summaries": {
-      "all": {
-        "status": "playable",
-        "perf": "great",
-        "notes": "60fps on duo",
-        "updatedAt": "2026-12-17",
-        "reportCount": 1,
-        "latestReport": {
-          "device": "iPhone19,4",
-          "platform": "ios",
-          "osVersion": "27.3",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-12-17",
-          "notes": "60fps on duo",
-          "source": "app",
-          "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
-          }
-        },
-        "bestReport": {
-          "device": "iPhone19,4",
-          "platform": "ios",
-          "osVersion": "27.3",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-12-17",
-          "notes": "60fps on duo",
-          "source": "app",
-          "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
-          }
-        },
-        "device": "iPhone19,4",
-        "platform": "ios",
-        "osVersion": "27.3",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
-        }
-      }
-    }
-  },
-  {
-    "slug": "shadows-of-the-damned",
-    "title": "Shadows of the Damned™",
-    "titleId": "4541092A",
-    "status": "playable",
-    "perf": "great",
-    "tags": [],
-    "platforms": [
-      "ios"
-    ],
-    "lastReport": {
-      "device": "iPhone19,4",
-      "platform": "ios",
-      "osVersion": "27.3",
-      "arch": "arm64",
-      "gpuBackend": "msl"
-    },
-    "updatedAt": "2026-12-17",
-    "notes": "60fps on duo",
-    "reports": [
-      {
-        "device": "iPhone19,4",
-        "platform": "ios",
-        "osVersion": "27.3",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-12-17",
-        "notes": "60fps on duo",
-        "source": "app",
-        "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
-        }
-      }
-    ],
-    "screenshots": [],
-    "summaries": {
-      "all": {
-        "status": "playable",
-        "perf": "great",
-        "notes": "60fps on duo",
-        "updatedAt": "2026-12-17",
-        "reportCount": 1,
-        "latestReport": {
-          "device": "iPhone19,4",
-          "platform": "ios",
-          "osVersion": "27.3",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-12-17",
-          "notes": "60fps on duo",
-          "source": "app",
-          "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
-          }
-        },
-        "bestReport": {
-          "device": "iPhone19,4",
-          "platform": "ios",
-          "osVersion": "27.3",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-12-17",
-          "notes": "60fps on duo",
-          "source": "app",
-          "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
-          }
-        },
-        "device": "iPhone19,4",
-        "platform": "ios",
-        "osVersion": "27.3",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
-        }
-      }
-    }
-  },
-  {
-    "slug": "assassins-creed-brotherhood",
-    "title": "Assassins Creed Brotherhood",
-    "titleId": "5553085D",
-    "status": "ingame",
-    "perf": "poor",
-    "tags": [],
-    "platforms": [
-      "ios"
-    ],
-    "lastReport": {
-      "device": "iPhone 13 Pro Max",
-      "platform": "ios",
-      "osVersion": "27.2",
-      "arch": "arm64",
-      "gpuBackend": "msl"
-    },
-    "updatedAt": "2026-12-17",
-    "notes": "glitch",
-    "reports": [
-      {
-        "device": "iPhone 13 Pro Max",
-        "platform": "ios",
-        "osVersion": "27.2",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "ingame",
-        "perf": "poor",
-        "date": "2026-12-17",
-        "notes": "glitch",
-        "source": "app",
-        "build": {
-          "appVersion": "2.4.0",
-          "buildNumber": "12433",
-          "commitShort": "a32da28d9"
-        }
-      }
-    ],
-    "screenshots": [],
-    "summaries": {
-      "all": {
-        "status": "ingame",
-        "perf": "poor",
-        "notes": "glitch",
-        "updatedAt": "2026-12-17",
-        "reportCount": 1,
-        "latestReport": {
-          "device": "iPhone 13 Pro Max",
-          "platform": "ios",
-          "osVersion": "27.2",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-12-17",
-          "notes": "glitch",
-          "source": "app",
-          "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12433",
-            "commitShort": "a32da28d9"
-          }
-        },
-        "bestReport": {
-          "device": "iPhone 13 Pro Max",
-          "platform": "ios",
-          "osVersion": "27.2",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-12-17",
-          "notes": "glitch",
-          "source": "app",
-          "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12433",
-            "commitShort": "a32da28d9"
-          }
-        },
-        "device": "iPhone 13 Pro Max",
-        "platform": "ios",
-        "osVersion": "27.2",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "build": {
-          "appVersion": "2.4.0",
-          "buildNumber": "12433",
-          "commitShort": "a32da28d9"
-        }
-      }
-    }
-  },
-  {
-    "slug": "tony-hawks-pro-skater-5",
-    "title": "Tony Hawks Pro Skater 5",
-    "titleId": "4156091B",
-    "status": "playable",
-    "perf": "great",
-    "tags": [],
-    "platforms": [
-      "ios"
-    ],
-    "lastReport": {
-      "device": "iPhone 15",
-      "platform": "ios",
-      "osVersion": "27.2.1",
-      "arch": "arm64",
-      "gpuBackend": "msl"
-    },
-    "updatedAt": "2026-12-18",
-    "notes": "Kkk",
-    "reports": [
-      {
-        "device": "iPhone 15",
-        "platform": "ios",
-        "osVersion": "27.2.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-12-18",
-        "notes": "Kkk",
-        "source": "app",
-        "build": {
-          "appVersion": "2.4.0",
-          "buildNumber": "12434",
-          "commitShort": "4c75deaf7"
-        }
-      }
-    ],
-    "screenshots": [],
-    "summaries": {
-      "all": {
-        "status": "playable",
-        "perf": "great",
-        "notes": "Kkk",
-        "updatedAt": "2026-12-18",
-        "reportCount": 1,
-        "latestReport": {
-          "device": "iPhone 15",
-          "platform": "ios",
-          "osVersion": "27.2.1",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-12-18",
-          "notes": "Kkk",
-          "source": "app",
-          "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12434",
-            "commitShort": "4c75deaf7"
-          }
-        },
-        "bestReport": {
-          "device": "iPhone 15",
-          "platform": "ios",
-          "osVersion": "27.2.1",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-12-18",
-          "notes": "Kkk",
-          "source": "app",
-          "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12434",
-            "commitShort": "4c75deaf7"
-          }
-        },
-        "device": "iPhone 15",
-        "platform": "ios",
-        "osVersion": "27.2.1",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "build": {
-          "appVersion": "2.4.0",
-          "buildNumber": "12434",
-          "commitShort": "4c75deaf7"
         }
       }
     }
