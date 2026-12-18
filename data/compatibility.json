@@ -7137,15 +7137,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro Max",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-17",
-    "notes": "it works great except the camera with touch controls",
+    "updatedAt": "2026-12-18",
+    "notes": "60fps on duo",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-18",
+        "notes": "60fps on duo",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone 16 Pro Max",
         "platform": "ios",
@@ -7173,52 +7190,52 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "it works great except the camera with touch controls",
-        "updatedAt": "2026-12-17",
-        "reportCount": 1,
+        "notes": "60fps on duo",
+        "updatedAt": "2026-12-18",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-17",
-          "notes": "it works great except the camera with touch controls",
+          "date": "2026-12-18",
+          "notes": "60fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12351",
-            "commitShort": "3b47e1f94"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-17",
-          "notes": "it works great except the camera with touch controls",
+          "date": "2026-12-18",
+          "notes": "60fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12351",
-            "commitShort": "3b47e1f94"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone 16 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12351",
-          "commitShort": "3b47e1f94"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }
