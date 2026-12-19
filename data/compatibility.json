@@ -7107,15 +7107,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro",
+      "device": "iPad Air 13-inch (M3)",
       "platform": "ios",
-      "osVersion": "26.4.2",
+      "osVersion": "27.4",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-19",
-    "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
+    "notes": "60 FPS, No Audio Glitches, & Works Great. Definitely you gotta play this!!!",
     "reports": [
+      {
+        "device": "iPad Air 13-inch (M3)",
+        "platform": "ios",
+        "osVersion": "27.4",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-19",
+        "notes": "60 FPS, No Audio Glitches, & Works Great. Definitely you gotta play this!!!",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 17 Pro",
         "platform": "ios",
@@ -7209,52 +7226,52 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
+        "notes": "60 FPS, No Audio Glitches, & Works Great. Definitely you gotta play this!!!",
         "updatedAt": "2026-12-19",
-        "reportCount": 5,
+        "reportCount": 6,
         "latestReport": {
-          "device": "iPhone 17 Pro",
+          "device": "iPad Air 13-inch (M3)",
           "platform": "ios",
-          "osVersion": "26.4.2",
+          "osVersion": "27.4",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
           "date": "2026-12-19",
-          "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
+          "notes": "60 FPS, No Audio Glitches, & Works Great. Definitely you gotta play this!!!",
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro",
+          "device": "iPad Air 13-inch (M3)",
           "platform": "ios",
-          "osVersion": "26.4.2",
+          "osVersion": "27.4",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
           "date": "2026-12-19",
-          "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
+          "notes": "60 FPS, No Audio Glitches, & Works Great. Definitely you gotta play this!!!",
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.3.5",
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 17 Pro",
+        "device": "iPad Air 13-inch (M3)",
         "platform": "ios",
-        "osVersion": "26.4.2",
+        "osVersion": "27.4",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.1",
-          "buildNumber": "12502",
-          "commitShort": "c60adae7b"
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
