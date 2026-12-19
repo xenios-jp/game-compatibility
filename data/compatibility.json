@@ -39240,15 +39240,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro Max",
+      "device": "iPhone 16e",
       "platform": "ios",
-      "osVersion": "27.0.1",
+      "osVersion": "27.0",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-06",
-    "notes": "The game graphic is too glitchy and cant load contents properly, even the game loads completely",
+    "updatedAt": "2026-12-19",
+    "notes": "the game loaded but there were glitches all over the screen when the the game started",
     "reports": [
+      {
+        "device": "iPhone 16e",
+        "platform": "ios",
+        "osVersion": "27.0",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "loads",
+        "perf": "poor",
+        "date": "2026-12-19",
+        "notes": "the game loaded but there were glitches all over the screen when the the game started",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone 16 Pro Max",
         "platform": "ios",
@@ -39274,52 +39291,52 @@
       "all": {
         "status": "loads",
         "perf": "poor",
-        "notes": "The game graphic is too glitchy and cant load contents properly, even the game loads completely",
-        "updatedAt": "2026-11-06",
-        "reportCount": 1,
+        "notes": "the game loaded but there were glitches all over the screen when the the game started",
+        "updatedAt": "2026-12-19",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone 16e",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.0",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "loads",
           "perf": "poor",
-          "date": "2026-11-06",
-          "notes": "The game graphic is too glitchy and cant load contents properly, even the game loads completely",
+          "date": "2026-12-19",
+          "notes": "the game loaded but there were glitches all over the screen when the the game started",
           "source": "app",
           "build": {
-            "appVersion": "2.2.4",
-            "buildNumber": "11500",
-            "commitShort": "bef950648"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro Max",
+          "device": "iPhone 16e",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.0",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "loads",
           "perf": "poor",
-          "date": "2026-11-06",
-          "notes": "The game graphic is too glitchy and cant load contents properly, even the game loads completely",
+          "date": "2026-12-19",
+          "notes": "the game loaded but there were glitches all over the screen when the the game started",
           "source": "app",
           "build": {
-            "appVersion": "2.2.4",
-            "buildNumber": "11500",
-            "commitShort": "bef950648"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone 16 Pro Max",
+        "device": "iPhone 16e",
         "platform": "ios",
-        "osVersion": "27.0.1",
+        "osVersion": "27.0",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.2.4",
-          "buildNumber": "11500",
-          "commitShort": "bef950648"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }
