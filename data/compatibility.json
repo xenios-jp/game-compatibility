@@ -7090,15 +7090,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone19,4",
+      "device": "iPhone 17 Pro",
       "platform": "ios",
-      "osVersion": "27.3",
+      "osVersion": "26.4.2",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-16",
-    "notes": "60fps",
+    "updatedAt": "2026-12-19",
+    "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
     "reports": [
+      {
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "26.4.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-19",
+        "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone19,4",
         "platform": "ios",
@@ -7175,52 +7192,52 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "60fps",
-        "updatedAt": "2026-12-16",
-        "reportCount": 4,
+        "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
+        "updatedAt": "2026-12-19",
+        "reportCount": 5,
         "latestReport": {
-          "device": "iPhone19,4",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "26.4.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-16",
-          "notes": "60fps",
+          "date": "2026-12-19",
+          "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone19,4",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "26.4.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-16",
-          "notes": "60fps",
+          "date": "2026-12-19",
+          "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone19,4",
+        "device": "iPhone 17 Pro",
         "platform": "ios",
-        "osVersion": "27.3",
+        "osVersion": "26.4.2",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }
