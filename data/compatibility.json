@@ -43971,8 +43971,8 @@
     "slug": "devil-may-cry-hd-collection",
     "title": "Devil May Cry HD Collection",
     "titleId": "4343081E",
-    "status": "intro",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
@@ -43985,8 +43985,25 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-19",
-    "notes": "I loads the menu up, but doesn’t boot any of the 3 games.",
+    "notes": "DMC1, and 2 work flawless, slight frame rates when phone is warm. \n\nDMC3 doesn’t boot up past the DMCHD Menu",
     "reports": [
+      {
+        "device": "iPhone19,2",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-19",
+        "notes": "DMC1, and 2 work flawless, slight frame rates when phone is warm. \n\nDMC3 doesn’t boot up past the DMCHD Menu",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone19,2",
         "platform": "ios",
@@ -44008,21 +44025,21 @@
     "screenshots": [],
     "summaries": {
       "all": {
-        "status": "intro",
-        "perf": "poor",
-        "notes": "I loads the menu up, but doesn’t boot any of the 3 games.",
+        "status": "playable",
+        "perf": "ok",
+        "notes": "DMC1, and 2 work flawless, slight frame rates when phone is warm. \n\nDMC3 doesn’t boot up past the DMCHD Menu",
         "updatedAt": "2026-12-19",
-        "reportCount": 1,
+        "reportCount": 2,
         "latestReport": {
           "device": "iPhone19,2",
           "platform": "ios",
           "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "intro",
-          "perf": "poor",
+          "status": "playable",
+          "perf": "ok",
           "date": "2026-12-19",
-          "notes": "I loads the menu up, but doesn’t boot any of the 3 games.",
+          "notes": "DMC1, and 2 work flawless, slight frame rates when phone is warm. \n\nDMC3 doesn’t boot up past the DMCHD Menu",
           "source": "app",
           "build": {
             "appVersion": "2.4.1",
@@ -44036,10 +44053,10 @@
           "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "intro",
-          "perf": "poor",
+          "status": "playable",
+          "perf": "ok",
           "date": "2026-12-19",
-          "notes": "I loads the menu up, but doesn’t boot any of the 3 games.",
+          "notes": "DMC1, and 2 work flawless, slight frame rates when phone is warm. \n\nDMC3 doesn’t boot up past the DMCHD Menu",
           "source": "app",
           "build": {
             "appVersion": "2.4.1",
