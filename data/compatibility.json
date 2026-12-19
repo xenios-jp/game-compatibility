@@ -31104,22 +31104,39 @@
     "slug": "remember-me",
     "title": "Remember Me",
     "titleId": "4343082F",
-    "status": "ingame",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 15 Pro",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "26.4.2",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-06-11",
-    "notes": "It’s possible to complete first level only. Lack of sound during gameplay and graphical bugs",
+    "updatedAt": "2026-12-19",
+    "notes": "30-60fps on duo",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-19",
+        "notes": "30-60fps on duo",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone 15 Pro",
         "platform": "ios",
@@ -31143,54 +31160,54 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/497",
     "summaries": {
       "all": {
-        "status": "ingame",
-        "perf": "poor",
-        "notes": "It’s possible to complete first level only. Lack of sound during gameplay and graphical bugs",
-        "updatedAt": "2026-06-11",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "30-60fps on duo",
+        "updatedAt": "2026-12-19",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 15 Pro",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.4.2",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-06-11",
-          "notes": "It’s possible to complete first level only. Lack of sound during gameplay and graphical bugs",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-19",
+          "notes": "30-60fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone 15 Pro",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.4.2",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-06-11",
-          "notes": "It’s possible to complete first level only. Lack of sound during gameplay and graphical bugs",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-19",
+          "notes": "30-60fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone 15 Pro",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "26.4.2",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }
