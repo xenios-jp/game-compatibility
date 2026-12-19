@@ -6689,15 +6689,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16",
+      "device": "iPhone 17 Pro",
       "platform": "ios",
-      "osVersion": "18.3.1",
+      "osVersion": "26.4.2",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-07-15",
-    "notes": "Totalmente jogável, experiencia incrível 🤩",
+    "updatedAt": "2026-12-19",
+    "notes": "No bugs that I have seen",
     "reports": [
+      {
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "26.4.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-19",
+        "notes": "No bugs that I have seen",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone 16",
         "platform": "ios",
@@ -6725,52 +6742,52 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Totalmente jogável, experiencia incrível 🤩",
-        "updatedAt": "2026-07-15",
-        "reportCount": 1,
+        "notes": "No bugs that I have seen",
+        "updatedAt": "2026-12-19",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 16",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "18.3.1",
+          "osVersion": "26.4.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-07-15",
-          "notes": "Totalmente jogável, experiencia incrível 🤩",
+          "date": "2026-12-19",
+          "notes": "No bugs that I have seen",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone 16",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "18.3.1",
+          "osVersion": "26.4.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-07-15",
-          "notes": "Totalmente jogável, experiencia incrível 🤩",
+          "date": "2026-12-19",
+          "notes": "No bugs that I have seen",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone 16",
+        "device": "iPhone 17 Pro",
         "platform": "ios",
-        "osVersion": "18.3.1",
+        "osVersion": "26.4.2",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }
