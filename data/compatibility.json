@@ -3765,22 +3765,39 @@
     "slug": "bayonetta",
     "title": "Bayonetta",
     "titleId": "53450813",
-    "status": "ingame",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "26.3",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-08",
-    "notes": "Developer pre-release test report",
+    "updatedAt": "2026-12-19",
+    "notes": "30fps on duo",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-19",
+        "notes": "30fps on duo",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone 17",
         "platform": "ios",
@@ -3817,54 +3834,54 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/38",
     "summaries": {
       "all": {
-        "status": "ingame",
-        "perf": "poor",
-        "notes": "Developer pre-release test report",
-        "updatedAt": "2026-03-08",
-        "reportCount": 2,
+        "status": "playable",
+        "perf": "great",
+        "notes": "30fps on duo",
+        "updatedAt": "2026-12-19",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 17",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.3",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-03-08",
-          "notes": "Developer pre-release test report",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-19",
+          "notes": "30fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "1.0",
-            "buildNumber": "1",
-            "commitShort": "21f106d09e"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone 17",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.3",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-03-08",
-          "notes": "Developer pre-release test report",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-19",
+          "notes": "30fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "1.0",
-            "buildNumber": "1",
-            "commitShort": "21f106d09e"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone 17",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "26.3",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0",
-          "buildNumber": "1",
-          "commitShort": "21f106d09e"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }
