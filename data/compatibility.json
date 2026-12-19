@@ -25671,15 +25671,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 14 Pro Max",
+      "device": "iPhone 17 Pro",
       "platform": "ios",
-      "osVersion": "16.5",
+      "osVersion": "26.4.2",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-25",
-    "notes": "No visible issues",
+    "updatedAt": "2026-12-19",
+    "notes": "I didn't see any issues",
     "reports": [
+      {
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "26.4.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-19",
+        "notes": "I didn't see any issues",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone 14 Pro Max",
         "platform": "ios",
@@ -25705,52 +25722,52 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "No visible issues",
-        "updatedAt": "2026-03-25",
-        "reportCount": 1,
+        "notes": "I didn't see any issues",
+        "updatedAt": "2026-12-19",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 14 Pro Max",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "16.5",
+          "osVersion": "26.4.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-03-25",
-          "notes": "No visible issues",
+          "date": "2026-12-19",
+          "notes": "I didn't see any issues",
           "source": "app",
           "build": {
-            "appVersion": "0.9.2",
-            "buildNumber": "9321",
-            "commitShort": "6228dab43"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone 14 Pro Max",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "16.5",
+          "osVersion": "26.4.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-03-25",
-          "notes": "No visible issues",
+          "date": "2026-12-19",
+          "notes": "I didn't see any issues",
           "source": "app",
           "build": {
-            "appVersion": "0.9.2",
-            "buildNumber": "9321",
-            "commitShort": "6228dab43"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone 14 Pro Max",
+        "device": "iPhone 17 Pro",
         "platform": "ios",
-        "osVersion": "16.5",
+        "osVersion": "26.4.2",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "0.9.2",
-          "buildNumber": "9321",
-          "commitShort": "6228dab43"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }
