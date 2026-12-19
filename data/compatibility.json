@@ -13696,22 +13696,39 @@
     "slug": "fifa-07",
     "title": "FIFA 07",
     "titleId": "454107EF",
-    "status": "ingame",
+    "status": "playable",
     "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 13 Pro Max",
+      "device": "iPad Air 13-inch (M3)",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.4",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-26",
-    "notes": "you can play it but it frequently flickers",
+    "updatedAt": "2026-12-19",
+    "notes": "Works very well, but some flicks sometimes but it works great!",
     "reports": [
+      {
+        "device": "iPad Air 13-inch (M3)",
+        "platform": "ios",
+        "osVersion": "27.4",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-19",
+        "notes": "Works very well, but some flicks sometimes but it works great!",
+        "source": "app",
+        "build": {
+          "appVersion": "2.3.5",
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
+        }
+      },
       {
         "device": "iPhone 13 Pro Max",
         "platform": "ios",
@@ -13735,54 +13752,54 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/844",
     "summaries": {
       "all": {
-        "status": "ingame",
+        "status": "playable",
         "perf": "ok",
-        "notes": "you can play it but it frequently flickers",
-        "updatedAt": "2026-11-26",
-        "reportCount": 1,
+        "notes": "Works very well, but some flicks sometimes but it works great!",
+        "updatedAt": "2026-12-19",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 13 Pro Max",
+          "device": "iPad Air 13-inch (M3)",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.4",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
+          "status": "playable",
           "perf": "ok",
-          "date": "2026-11-26",
-          "notes": "you can play it but it frequently flickers",
+          "date": "2026-12-19",
+          "notes": "Works very well, but some flicks sometimes but it works great!",
           "source": "app",
           "build": {
             "appVersion": "2.3.5",
-            "buildNumber": "12324",
-            "commitShort": "0c5630661"
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
         "bestReport": {
-          "device": "iPhone 13 Pro Max",
+          "device": "iPad Air 13-inch (M3)",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.4",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
+          "status": "playable",
           "perf": "ok",
-          "date": "2026-11-26",
-          "notes": "you can play it but it frequently flickers",
+          "date": "2026-12-19",
+          "notes": "Works very well, but some flicks sometimes but it works great!",
           "source": "app",
           "build": {
             "appVersion": "2.3.5",
-            "buildNumber": "12324",
-            "commitShort": "0c5630661"
+            "buildNumber": "12326",
+            "commitShort": "0761cac73"
           }
         },
-        "device": "iPhone 13 Pro Max",
+        "device": "iPad Air 13-inch (M3)",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.4",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
           "appVersion": "2.3.5",
-          "buildNumber": "12324",
-          "commitShort": "0c5630661"
+          "buildNumber": "12326",
+          "commitShort": "0761cac73"
         }
       }
     }
