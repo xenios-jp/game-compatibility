@@ -44174,5 +44174,98 @@
         }
       }
     }
+  },
+  {
+    "slug": "trials-hd",
+    "title": "Trials HD",
+    "titleId": "5841095A",
+    "status": "ingame",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 17 Pro",
+      "platform": "ios",
+      "osVersion": "26.4.2",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-19",
+    "notes": "It works good the only issue that I have seen is that the game will randomly slow down and then randomly just go back to normal speed.",
+    "reports": [
+      {
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "26.4.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "great",
+        "date": "2026-12-19",
+        "notes": "It works good the only issue that I have seen is that the game will randomly slow down and then randomly just go back to normal speed.",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "ingame",
+        "perf": "great",
+        "notes": "It works good the only issue that I have seen is that the game will randomly slow down and then randomly just go back to normal speed.",
+        "updatedAt": "2026-12-19",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 17 Pro",
+          "platform": "ios",
+          "osVersion": "26.4.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "ingame",
+          "perf": "great",
+          "date": "2026-12-19",
+          "notes": "It works good the only issue that I have seen is that the game will randomly slow down and then randomly just go back to normal speed.",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 17 Pro",
+          "platform": "ios",
+          "osVersion": "26.4.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "ingame",
+          "perf": "great",
+          "date": "2026-12-19",
+          "notes": "It works good the only issue that I have seen is that the game will randomly slow down and then randomly just go back to normal speed.",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
+          }
+        },
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "26.4.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      }
+    }
   }
 ]
