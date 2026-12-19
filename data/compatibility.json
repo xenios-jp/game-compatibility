@@ -16845,22 +16845,39 @@
     "slug": "gta-san-andreas",
     "title": "GTA: San Andreas",
     "titleId": "545408B8",
-    "status": "loads",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 15 Pro Max",
+      "device": "iPhone19,4",
       "platform": "ios",
-      "osVersion": "26.3.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-04-23",
-    "notes": "Takes eternity to load (10min minimum) and is constantly stuck on this screen no matter how much time I give it.",
+    "updatedAt": "2026-12-19",
+    "notes": "30fps on duo",
     "reports": [
+      {
+        "device": "iPhone19,4",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-19",
+        "notes": "30fps on duo",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone 15 Pro Max",
         "platform": "ios",
@@ -16893,54 +16910,54 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/424",
     "summaries": {
       "all": {
-        "status": "loads",
-        "perf": "poor",
-        "notes": "Takes eternity to load (10min minimum) and is constantly stuck on this screen no matter how much time I give it.",
-        "updatedAt": "2026-04-23",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "30fps on duo",
+        "updatedAt": "2026-12-19",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 15 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "poor",
-          "date": "2026-04-23",
-          "notes": "Takes eternity to load (10min minimum) and is constantly stuck on this screen no matter how much time I give it.",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-19",
+          "notes": "30fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone 15 Pro Max",
+          "device": "iPhone19,4",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "poor",
-          "date": "2026-04-23",
-          "notes": "Takes eternity to load (10min minimum) and is constantly stuck on this screen no matter how much time I give it.",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-19",
+          "notes": "30fps on duo",
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone 15 Pro Max",
+        "device": "iPhone19,4",
         "platform": "ios",
-        "osVersion": "26.3.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }
