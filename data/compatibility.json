@@ -15570,15 +15570,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro Max",
+      "device": "iPad (A16)",
       "platform": "ios",
-      "osVersion": "26.3.1",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-17",
-    "notes": "Some minor stutters, overall very smooth, and slight visual errors",
+    "updatedAt": "2026-12-19",
+    "notes": "25-30 FPS w some audio stuttering",
     "reports": [
+      {
+        "device": "iPad (A16)",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-19",
+        "notes": "25-30 FPS w some audio stuttering",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone 17 Pro Max",
         "platform": "ios",
@@ -15607,52 +15624,52 @@
       "all": {
         "status": "playable",
         "perf": "ok",
-        "notes": "Some minor stutters, overall very smooth, and slight visual errors",
-        "updatedAt": "2026-03-17",
-        "reportCount": 1,
+        "notes": "25-30 FPS w some audio stuttering",
+        "updatedAt": "2026-12-19",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPad (A16)",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "ok",
-          "date": "2026-03-17",
-          "notes": "Some minor stutters, overall very smooth, and slight visual errors",
+          "date": "2026-12-19",
+          "notes": "25-30 FPS w some audio stuttering",
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPad (A16)",
           "platform": "ios",
-          "osVersion": "26.3.1",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "ok",
-          "date": "2026-03-17",
-          "notes": "Some minor stutters, overall very smooth, and slight visual errors",
+          "date": "2026-12-19",
+          "notes": "25-30 FPS w some audio stuttering",
           "source": "app",
           "build": {
-            "appVersion": "1.0.1",
-            "buildNumber": "9288",
-            "commitShort": "056d2f64d"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone 17 Pro Max",
+        "device": "iPad (A16)",
         "platform": "ios",
-        "osVersion": "26.3.1",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.1",
-          "buildNumber": "9288",
-          "commitShort": "056d2f64d"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }
