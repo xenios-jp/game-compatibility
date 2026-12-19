@@ -21587,7 +21587,7 @@
     "slug": "lost-odyssey",
     "title": "Lost Odyssey",
     "titleId": "4D5307FA",
-    "status": "ingame",
+    "status": "playable",
     "perf": "great",
     "tags": [],
     "platforms": [
@@ -21595,15 +21595,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "Mac mini (M2)",
-      "platform": "macos",
-      "osVersion": "15.7",
+      "device": "arm64",
+      "platform": "ios",
+      "osVersion": "27.2",
       "arch": "arm64",
-      "gpuBackend": "msc"
+      "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-11",
-    "notes": "",
+    "updatedAt": "2026-12-19",
+    "notes": "Only about 50 minutes in, but the game runs perfectly so far.",
     "reports": [
+      {
+        "device": "arm64",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-19",
+        "notes": "Only about 50 minutes in, but the game runs perfectly so far.",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "Mac mini (M2)",
         "platform": "macos",
@@ -21633,38 +21650,55 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/24",
     "summaries": {
       "all": {
-        "status": "ingame",
+        "status": "playable",
         "perf": "great",
-        "notes": "",
-        "updatedAt": "2026-03-11",
-        "reportCount": 2,
+        "notes": "Only about 50 minutes in, but the game runs perfectly so far.",
+        "updatedAt": "2026-12-19",
+        "reportCount": 3,
         "latestReport": {
-          "device": "Mac mini (M2)",
-          "platform": "macos",
-          "osVersion": "15.7",
+          "device": "arm64",
+          "platform": "ios",
+          "osVersion": "27.2",
           "arch": "arm64",
-          "gpuBackend": "msc",
-          "status": "ingame",
+          "gpuBackend": "msl",
+          "status": "playable",
           "perf": "great",
-          "date": "2026-03-11",
-          "notes": ""
+          "date": "2026-12-19",
+          "notes": "Only about 50 minutes in, but the game runs perfectly so far.",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
+          }
         },
         "bestReport": {
-          "device": "Mac mini (M2)",
-          "platform": "macos",
-          "osVersion": "15.7",
+          "device": "arm64",
+          "platform": "ios",
+          "osVersion": "27.2",
           "arch": "arm64",
-          "gpuBackend": "msc",
-          "status": "ingame",
+          "gpuBackend": "msl",
+          "status": "playable",
           "perf": "great",
-          "date": "2026-03-11",
-          "notes": ""
+          "date": "2026-12-19",
+          "notes": "Only about 50 minutes in, but the game runs perfectly so far.",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
+          }
         },
-        "device": "Mac mini (M2)",
-        "platform": "macos",
-        "osVersion": "15.7",
+        "device": "arm64",
+        "platform": "ios",
+        "osVersion": "27.2",
         "arch": "arm64",
-        "gpuBackend": "msc"
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
       }
     }
   },
