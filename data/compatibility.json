@@ -41965,7 +41965,7 @@
     "title": "Trials HD",
     "titleId": "5841095A",
     "status": "ingame",
-    "perf": "great",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
@@ -41977,9 +41977,26 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-19",
-    "notes": "It works good the only issue that I have seen is that the game will randomly slow down and then randomly just go back to normal speed.",
+    "updatedAt": "2026-12-20",
+    "notes": "Causes xenios to crash after 30 seconds of loading into a level after I updated to v2.4.1 when it worked on v2.3.5",
     "reports": [
+      {
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "26.4.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "ok",
+        "date": "2026-12-20",
+        "notes": "Causes xenios to crash after 30 seconds of loading into a level after I updated to v2.4.1 when it worked on v2.3.5",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone 17 Pro",
         "platform": "ios",
@@ -42004,10 +42021,10 @@
     "summaries": {
       "all": {
         "status": "ingame",
-        "perf": "great",
-        "notes": "It works good the only issue that I have seen is that the game will randomly slow down and then randomly just go back to normal speed.",
-        "updatedAt": "2026-12-19",
-        "reportCount": 1,
+        "perf": "ok",
+        "notes": "Causes xenios to crash after 30 seconds of loading into a level after I updated to v2.4.1 when it worked on v2.3.5",
+        "updatedAt": "2026-12-20",
+        "reportCount": 2,
         "latestReport": {
           "device": "iPhone 17 Pro",
           "platform": "ios",
@@ -42015,9 +42032,9 @@
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "ingame",
-          "perf": "great",
-          "date": "2026-12-19",
-          "notes": "It works good the only issue that I have seen is that the game will randomly slow down and then randomly just go back to normal speed.",
+          "perf": "ok",
+          "date": "2026-12-20",
+          "notes": "Causes xenios to crash after 30 seconds of loading into a level after I updated to v2.4.1 when it worked on v2.3.5",
           "source": "app",
           "build": {
             "appVersion": "2.4.1",
@@ -42032,9 +42049,9 @@
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "ingame",
-          "perf": "great",
-          "date": "2026-12-19",
-          "notes": "It works good the only issue that I have seen is that the game will randomly slow down and then randomly just go back to normal speed.",
+          "perf": "ok",
+          "date": "2026-12-20",
+          "notes": "Causes xenios to crash after 30 seconds of loading into a level after I updated to v2.4.1 when it worked on v2.3.5",
           "source": "app",
           "build": {
             "appVersion": "2.4.1",
