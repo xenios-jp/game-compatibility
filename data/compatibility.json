@@ -15318,15 +15318,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 14",
+      "device": "iPhone19,7",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-12",
-    "notes": "Good",
+    "updatedAt": "2026-12-20",
+    "notes": "Solid locked 30fps",
     "reports": [
+      {
+        "device": "iPhone19,7",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-20",
+        "notes": "Solid locked 30fps",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.2",
+          "buildNumber": "12542",
+          "commitShort": "744149324"
+        }
+      },
       {
         "device": "iPhone 14",
         "platform": "ios",
@@ -15374,52 +15391,52 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Good",
-        "updatedAt": "2026-12-12",
-        "reportCount": 2,
+        "notes": "Solid locked 30fps",
+        "updatedAt": "2026-12-20",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 14",
+          "device": "iPhone19,7",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-12",
-          "notes": "Good",
+          "date": "2026-12-20",
+          "notes": "Solid locked 30fps",
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.2",
+            "buildNumber": "12542",
+            "commitShort": "744149324"
           }
         },
         "bestReport": {
-          "device": "iPhone 14",
+          "device": "iPhone19,7",
           "platform": "ios",
-          "osVersion": "27.2.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-12",
-          "notes": "Good",
+          "date": "2026-12-20",
+          "notes": "Solid locked 30fps",
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.2",
+            "buildNumber": "12542",
+            "commitShort": "744149324"
           }
         },
-        "device": "iPhone 14",
+        "device": "iPhone19,7",
         "platform": "ios",
-        "osVersion": "27.2.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
+          "appVersion": "2.4.2",
+          "buildNumber": "12542",
+          "commitShort": "744149324"
         }
       }
     }
