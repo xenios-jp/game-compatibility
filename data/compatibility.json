@@ -5587,21 +5587,38 @@
     "title": "Borderlands 2",
     "titleId": "5454087C",
     "status": "playable",
-    "perf": "great",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone19,4",
+      "device": "iPhone 17 Pro",
       "platform": "ios",
-      "osVersion": "27.3",
+      "osVersion": "26.4.2",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-16",
-    "notes": "30-60fps on duo",
+    "updatedAt": "2026-12-20",
+    "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
     "reports": [
+      {
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "26.4.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-20",
+        "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone19,4",
         "platform": "ios",
@@ -5626,53 +5643,53 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "great",
-        "notes": "30-60fps on duo",
-        "updatedAt": "2026-12-16",
-        "reportCount": 1,
+        "perf": "ok",
+        "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
+        "updatedAt": "2026-12-20",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone19,4",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "26.4.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-16",
-          "notes": "30-60fps on duo",
+          "perf": "ok",
+          "date": "2026-12-20",
+          "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone19,4",
+          "device": "iPhone 17 Pro",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "26.4.2",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-16",
-          "notes": "30-60fps on duo",
+          "perf": "ok",
+          "date": "2026-12-20",
+          "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.1",
+            "buildNumber": "12502",
+            "commitShort": "c60adae7b"
           }
         },
-        "device": "iPhone19,4",
+        "device": "iPhone 17 Pro",
         "platform": "ios",
-        "osVersion": "27.3",
+        "osVersion": "26.4.2",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
+          "appVersion": "2.4.1",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
         }
       }
     }
