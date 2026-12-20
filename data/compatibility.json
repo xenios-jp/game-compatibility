@@ -17028,15 +17028,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPad Pro 11-inch (M5)",
+      "device": "iPhone 17 Pro Max",
       "platform": "ios",
-      "osVersion": "27.3",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-20",
-    "notes": "stable 30 fps throughout city and all. 60 fps fluctuates for a bit but is also usable and enjoyable. didn't much test 120 as it is excessive and unnecessary stress. the few times i used it though it did have some dips but was usable.",
+    "notes": "Runs fantastic",
     "reports": [
+      {
+        "device": "iPhone 17 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-20",
+        "notes": "Runs fantastic",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.2",
+          "buildNumber": "12542",
+          "commitShort": "744149324"
+        }
+      },
       {
         "device": "iPad Pro 11-inch (M5)",
         "platform": "ios",
@@ -17056,6 +17073,7 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1797791513414-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1797515126431-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796928418162-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796582200860-1.jpg",
@@ -17074,8 +17092,7 @@
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1776600642715-4.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1775270340275-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-1.jpg",
-      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-2.jpg",
-      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-3.jpg"
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-2.jpg"
     ],
     "issueNumber": 967,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/967",
@@ -17083,52 +17100,52 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "stable 30 fps throughout city and all. 60 fps fluctuates for a bit but is also usable and enjoyable. didn't much test 120 as it is excessive and unnecessary stress. the few times i used it though it did have some dips but was usable.",
+        "notes": "Runs fantastic",
         "updatedAt": "2026-12-20",
-        "reportCount": 1,
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPad Pro 11-inch (M5)",
+          "device": "iPhone 17 Pro Max",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
           "date": "2026-12-20",
-          "notes": "stable 30 fps throughout city and all. 60 fps fluctuates for a bit but is also usable and enjoyable. didn't much test 120 as it is excessive and unnecessary stress. the few times i used it though it did have some dips but was usable.",
+          "notes": "Runs fantastic",
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.2",
+            "buildNumber": "12542",
+            "commitShort": "744149324"
           }
         },
         "bestReport": {
-          "device": "iPad Pro 11-inch (M5)",
+          "device": "iPhone 17 Pro Max",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
           "date": "2026-12-20",
-          "notes": "stable 30 fps throughout city and all. 60 fps fluctuates for a bit but is also usable and enjoyable. didn't much test 120 as it is excessive and unnecessary stress. the few times i used it though it did have some dips but was usable.",
+          "notes": "Runs fantastic",
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.2",
+            "buildNumber": "12542",
+            "commitShort": "744149324"
           }
         },
-        "device": "iPad Pro 11-inch (M5)",
+        "device": "iPhone 17 Pro Max",
         "platform": "ios",
-        "osVersion": "27.3",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.1",
-          "buildNumber": "12502",
-          "commitShort": "c60adae7b"
+          "appVersion": "2.4.2",
+          "buildNumber": "12542",
+          "commitShort": "744149324"
         }
       }
     }
