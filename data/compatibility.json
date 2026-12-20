@@ -6412,7 +6412,7 @@
   },
   {
     "slug": "call-of-duty-black-ops-ii",
-    "title": "Call of Duty Black Ops II",
+    "title": "Call of Duty Black Ops lI",
     "titleId": "415608C3",
     "status": "playable",
     "perf": "great",
@@ -6421,15 +6421,35 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro",
+      "device": "iPhone 13",
       "platform": "ios",
-      "osVersion": "26.4.2",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-19",
-    "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
+    "updatedAt": "2026-12-20",
+    "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
     "reports": [
+      {
+        "device": "iPhone 13",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-20",
+        "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
+        "source": "github",
+        "build": {
+          "buildId": "ios-self-built-2.4.4-12502",
+          "channel": "self-built",
+          "official": false,
+          "appVersion": "2.4.4",
+          "buildNumber": "12502",
+          "commitShort": "c60adae7b"
+        }
+      },
       {
         "device": "iPhone 17 Pro",
         "platform": "ios",
@@ -6466,58 +6486,75 @@
       }
     ],
     "screenshots": [],
-    "issueNumber": 960,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/960",
+    "issueNumber": 66,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/66",
     "summaries": {
+      "release": {
+        "channel": "release",
+        "status": "untested",
+        "perf": null,
+        "notes": "",
+        "updatedAt": null,
+        "reportCount": 0,
+        "latestReport": null,
+        "bestReport": null
+      },
+      "preview": {
+        "channel": "preview",
+        "status": "untested",
+        "perf": null,
+        "notes": "",
+        "updatedAt": null,
+        "reportCount": 0,
+        "latestReport": null,
+        "bestReport": null
+      },
       "all": {
+        "channel": "all",
         "status": "playable",
         "perf": "great",
-        "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
-        "updatedAt": "2026-12-19",
-        "reportCount": 2,
+        "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
+        "updatedAt": "2026-12-20",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 17 Pro",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "26.4.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-19",
-          "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
-          "source": "app",
+          "date": "2026-12-20",
+          "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
+          "source": "github",
           "build": {
-            "appVersion": "2.4.1",
+            "buildId": "ios-self-built-2.4.4-12502",
+            "channel": "self-built",
+            "official": false,
+            "appVersion": "2.4.4",
             "buildNumber": "12502",
             "commitShort": "c60adae7b"
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "26.4.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-19",
-          "notes": "Plays great but the shaders makes it slow and has FPS drops but it works great",
-          "source": "app",
+          "date": "2026-12-20",
+          "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
+          "source": "github",
           "build": {
-            "appVersion": "2.4.1",
+            "buildId": "ios-self-built-2.4.4-12502",
+            "channel": "self-built",
+            "official": false,
+            "appVersion": "2.4.4",
             "buildNumber": "12502",
             "commitShort": "c60adae7b"
           }
-        },
-        "device": "iPhone 17 Pro",
-        "platform": "ios",
-        "osVersion": "26.4.2",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "build": {
-          "appVersion": "2.4.1",
-          "buildNumber": "12502",
-          "commitShort": "c60adae7b"
         }
       }
     }
@@ -6770,8 +6807,8 @@
     "screenshots": [
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/41560855/1797763358027-1.jpg"
     ],
-    "issueNumber": 811,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/811",
+    "issueNumber": 971,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/971",
     "summaries": {
       "all": {
         "status": "playable",
@@ -35333,6 +35370,101 @@
     }
   },
   {
+    "slug": "sniper-ghost-warrior-2",
+    "title": "Sniper Ghost Warrior 2",
+    "titleId": "435907D4",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 14 Pro Max",
+      "platform": "ios",
+      "osVersion": "27.2",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-20",
+    "notes": "I got 29 fps 14 pro max",
+    "reports": [
+      {
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-20",
+        "notes": "I got 29 fps 14 pro max",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "playable",
+        "perf": "great",
+        "notes": "I got 29 fps 14 pro max",
+        "updatedAt": "2026-12-20",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 14 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "I got 29 fps 14 pro max",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 14 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "I got 29 fps 14 pro max",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.0",
+            "buildNumber": "12434",
+            "commitShort": "4c75deaf7"
+          }
+        },
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.0",
+          "buildNumber": "12434",
+          "commitShort": "4c75deaf7"
+        }
+      }
+    },
+    "issueNumber": 970,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/970"
+  },
+  {
     "slug": "sonic-4-episode-ii",
     "title": "Sonic 4 Episode II",
     "titleId": "584111F2",
@@ -38185,8 +38317,8 @@
       }
     ],
     "screenshots": [],
-    "issueNumber": 763,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/763",
+    "issueNumber": 622,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/622",
     "summaries": {
       "all": {
         "status": "playable",
@@ -44565,99 +44697,6 @@
           "appVersion": "2.3.5",
           "buildNumber": "12326",
           "commitShort": "0761cac73"
-        }
-      }
-    }
-  },
-  {
-    "slug": "sniper-ghost-warrior-2",
-    "title": "Sniper Ghost Warrior 2",
-    "titleId": "435907D4",
-    "status": "playable",
-    "perf": "great",
-    "tags": [],
-    "platforms": [
-      "ios"
-    ],
-    "lastReport": {
-      "device": "iPhone 14 Pro Max",
-      "platform": "ios",
-      "osVersion": "27.2",
-      "arch": "arm64",
-      "gpuBackend": "msl"
-    },
-    "updatedAt": "2026-12-20",
-    "notes": "I got 29 fps 14 pro max",
-    "reports": [
-      {
-        "device": "iPhone 14 Pro Max",
-        "platform": "ios",
-        "osVersion": "27.2",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "status": "playable",
-        "perf": "great",
-        "date": "2026-12-20",
-        "notes": "I got 29 fps 14 pro max",
-        "source": "app",
-        "build": {
-          "appVersion": "2.4.0",
-          "buildNumber": "12434",
-          "commitShort": "4c75deaf7"
-        }
-      }
-    ],
-    "screenshots": [],
-    "summaries": {
-      "all": {
-        "status": "playable",
-        "perf": "great",
-        "notes": "I got 29 fps 14 pro max",
-        "updatedAt": "2026-12-20",
-        "reportCount": 1,
-        "latestReport": {
-          "device": "iPhone 14 Pro Max",
-          "platform": "ios",
-          "osVersion": "27.2",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-12-20",
-          "notes": "I got 29 fps 14 pro max",
-          "source": "app",
-          "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12434",
-            "commitShort": "4c75deaf7"
-          }
-        },
-        "bestReport": {
-          "device": "iPhone 14 Pro Max",
-          "platform": "ios",
-          "osVersion": "27.2",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-12-20",
-          "notes": "I got 29 fps 14 pro max",
-          "source": "app",
-          "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12434",
-            "commitShort": "4c75deaf7"
-          }
-        },
-        "device": "iPhone 14 Pro Max",
-        "platform": "ios",
-        "osVersion": "27.2",
-        "arch": "arm64",
-        "gpuBackend": "msl",
-        "build": {
-          "appVersion": "2.4.0",
-          "buildNumber": "12434",
-          "commitShort": "4c75deaf7"
         }
       }
     }
