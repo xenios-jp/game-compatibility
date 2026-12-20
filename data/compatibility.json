@@ -6717,21 +6717,38 @@
     "title": "Call of Duty: Black Ops",
     "titleId": "41560855",
     "status": "playable",
-    "perf": "ok",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro Max",
+      "device": "iPhone 14 Pro Max",
       "platform": "ios",
-      "osVersion": "27.3",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-16",
-    "notes": "It’s playable just some graphical glitches here and there.",
+    "updatedAt": "2026-12-20",
+    "notes": "14 pro max , game normal",
     "reports": [
+      {
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-20",
+        "notes": "14 pro max , game normal",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.4",
+          "buildNumber": "12561",
+          "commitShort": "268863e64"
+        }
+      },
       {
         "device": "iPhone 17 Pro Max",
         "platform": "ios",
@@ -6750,59 +6767,61 @@
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/41560855/1797763358027-1.jpg"
+    ],
     "issueNumber": 811,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/811",
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "ok",
-        "notes": "It’s playable just some graphical glitches here and there.",
-        "updatedAt": "2026-11-16",
-        "reportCount": 1,
+        "perf": "great",
+        "notes": "14 pro max , game normal",
+        "updatedAt": "2026-12-20",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone 14 Pro Max",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-11-16",
-          "notes": "It’s playable just some graphical glitches here and there.",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "14 pro max , game normal",
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.4.4",
+            "buildNumber": "12561",
+            "commitShort": "268863e64"
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro Max",
+          "device": "iPhone 14 Pro Max",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-11-16",
-          "notes": "It’s playable just some graphical glitches here and there.",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "14 pro max , game normal",
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.4.4",
+            "buildNumber": "12561",
+            "commitShort": "268863e64"
           }
         },
-        "device": "iPhone 17 Pro Max",
+        "device": "iPhone 14 Pro Max",
         "platform": "ios",
-        "osVersion": "27.3",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.3",
-          "buildNumber": "11940",
-          "commitShort": "77cc1358b"
+          "appVersion": "2.4.4",
+          "buildNumber": "12561",
+          "commitShort": "268863e64"
         }
       }
     }
