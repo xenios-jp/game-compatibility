@@ -16711,21 +16711,38 @@
     "title": "Grand Theft Auto IV",
     "titleId": "545407F2",
     "status": "playable",
-    "perf": "poor",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 13 Pro Max",
+      "device": "iPad Pro 11-inch (M4)",
       "platform": "ios",
       "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-19",
-    "notes": "It runs poorly but the game is playable without major glitches",
+    "updatedAt": "2026-12-20",
+    "notes": "Run smoothly, 40-60 fps",
     "reports": [
+      {
+        "device": "iPad Pro 11-inch (M4)",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-20",
+        "notes": "Run smoothly, 40-60 fps",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.5",
+          "buildNumber": "12570",
+          "commitShort": "ab7a8608f"
+        }
+      },
       {
         "device": "iPhone 13 Pro Max",
         "platform": "ios",
@@ -16794,53 +16811,53 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "poor",
-        "notes": "It runs poorly but the game is playable without major glitches",
-        "updatedAt": "2026-12-19",
-        "reportCount": 3,
+        "perf": "great",
+        "notes": "Run smoothly, 40-60 fps",
+        "updatedAt": "2026-12-20",
+        "reportCount": 4,
         "latestReport": {
-          "device": "iPhone 13 Pro Max",
+          "device": "iPad Pro 11-inch (M4)",
           "platform": "ios",
           "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "poor",
-          "date": "2026-12-19",
-          "notes": "It runs poorly but the game is playable without major glitches",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "Run smoothly, 40-60 fps",
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.5",
+            "buildNumber": "12570",
+            "commitShort": "ab7a8608f"
           }
         },
         "bestReport": {
-          "device": "iPhone 13 Pro Max",
+          "device": "iPad Pro 11-inch (M4)",
           "platform": "ios",
           "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "poor",
-          "date": "2026-12-19",
-          "notes": "It runs poorly but the game is playable without major glitches",
+          "perf": "great",
+          "date": "2026-12-20",
+          "notes": "Run smoothly, 40-60 fps",
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.5",
+            "buildNumber": "12570",
+            "commitShort": "ab7a8608f"
           }
         },
-        "device": "iPhone 13 Pro Max",
+        "device": "iPad Pro 11-inch (M4)",
         "platform": "ios",
         "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.1",
-          "buildNumber": "12502",
-          "commitShort": "c60adae7b"
+          "appVersion": "2.4.5",
+          "buildNumber": "12570",
+          "commitShort": "ab7a8608f"
         }
       }
     }
