@@ -18898,8 +18898,8 @@
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/53510806/1797834600061-3.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/53510806/1797834600061-4.jpg"
     ],
-    "issueNumber": 391,
-    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/391",
+    "issueNumber": 975,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/975",
     "summaries": {
       "all": {
         "status": "ingame",
@@ -40575,6 +40575,118 @@
           "appVersion": "2.0.1",
           "buildNumber": "9849",
           "commitShort": "acfa287"
+        }
+      }
+    }
+  },
+  {
+    "slug": "prince-of-persia-2008",
+    "title": "Prince of Persia 2008",
+    "titleId": "5553080C",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "macos"
+    ],
+    "lastReport": {
+      "device": "MacBook Air",
+      "platform": "macos",
+      "osVersion": "26.6.2",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-21",
+    "notes": "Works perfectly with few stutters and 45 frames and possibly up",
+    "reports": [
+      {
+        "device": "MacBook Air",
+        "platform": "macos",
+        "osVersion": "26.6.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-21",
+        "notes": "Works perfectly with few stutters and 45 frames and possibly up",
+        "source": "github",
+        "build": {
+          "buildId": "macos-self-built-2.4.5-45",
+          "channel": "self-built",
+          "official": false,
+          "appVersion": "2.4.5",
+          "buildNumber": "45"
+        }
+      }
+    ],
+    "screenshots": [],
+    "issueNumber": 976,
+    "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/976",
+    "summaries": {
+      "release": {
+        "channel": "release",
+        "status": "untested",
+        "perf": null,
+        "notes": "",
+        "updatedAt": null,
+        "reportCount": 0,
+        "latestReport": null,
+        "bestReport": null
+      },
+      "preview": {
+        "channel": "preview",
+        "status": "untested",
+        "perf": null,
+        "notes": "",
+        "updatedAt": null,
+        "reportCount": 0,
+        "latestReport": null,
+        "bestReport": null
+      },
+      "all": {
+        "channel": "all",
+        "status": "playable",
+        "perf": "great",
+        "notes": "Works perfectly with few stutters and 45 frames and possibly up",
+        "updatedAt": "2026-12-21",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "MacBook Air",
+          "platform": "macos",
+          "osVersion": "26.6.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-21",
+          "notes": "Works perfectly with few stutters and 45 frames and possibly up",
+          "source": "github",
+          "build": {
+            "buildId": "macos-self-built-2.4.5-45",
+            "channel": "self-built",
+            "official": false,
+            "appVersion": "2.4.5",
+            "buildNumber": "45"
+          }
+        },
+        "bestReport": {
+          "device": "MacBook Air",
+          "platform": "macos",
+          "osVersion": "26.6.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-21",
+          "notes": "Works perfectly with few stutters and 45 frames and possibly up",
+          "source": "github",
+          "build": {
+            "buildId": "macos-self-built-2.4.5-45",
+            "channel": "self-built",
+            "official": false,
+            "appVersion": "2.4.5",
+            "buildNumber": "45"
+          }
         }
       }
     }
