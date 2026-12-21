@@ -7,7 +7,8 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const repoRoot = path.resolve(__dirname, "..");
 const require = createRequire(import.meta.url);
-const DEVICE_NAMES = require("../data/device-names.json");
+const { canonicalizeDeviceName } = require("./compat-data.cjs");
+const { holdIssue, cleanGames, identity } = require("./rebuild.cjs");
 
 const COMPAT_PATH = path.join(repoRoot, "data", "compatibility.json");
 const DISCUSSIONS_PATH = path.join(repoRoot, "data", "discussions.json");
@@ -25,33 +26,6 @@ const repo =
   process.env.GITHUB_REPOSITORY?.split("/")[1] ||
   DEFAULT_REPO;
 const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || "";
-const NORMALIZED_DEVICE_NAMES = new Map();
-
-function normalizeDeviceLookupKey(value) {
-  return String(value || "")
-    .trim()
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "");
-}
-
-for (const [input, output] of Object.entries(DEVICE_NAMES)) {
-  NORMALIZED_DEVICE_NAMES.set(normalizeDeviceLookupKey(input), output);
-  NORMALIZED_DEVICE_NAMES.set(normalizeDeviceLookupKey(output), output);
-}
-
-function canonicalizeDeviceName(raw) {
-  const trimmed = String(raw || "").trim();
-  if (!trimmed) {
-    return trimmed;
-  }
-
-  return (
-    DEVICE_NAMES[trimmed] ||
-    NORMALIZED_DEVICE_NAMES.get(normalizeDeviceLookupKey(trimmed)) ||
-    trimmed
-  );
-}
-
 function githubHeaders() {
   const headers = {
     Accept: "application/vnd.github+json",
@@ -156,17 +130,6 @@ async function listComments(issueNumber) {
   }
 
   return comments;
-}
-
-function parseIssueTitle(title) {
-  const match = title.match(/^\[?([A-Fa-f0-9]{8})\]?\s*[—–-]\s*(.+?)$/);
-  if (!match) {
-    return null;
-  }
-  return {
-    titleId: match[1].toUpperCase(),
-    title: match[2].trim(),
-  };
 }
 
 function formatIsoDate(dateString) {
@@ -368,11 +331,11 @@ async function writeJson(filePath, payload) {
 
 async function main() {
   const compatibility = JSON.parse(await fs.readFile(COMPAT_PATH, "utf8"));
-  const issues = await listIssues();
+  const issues = (await listIssues()).filter(issue => !holdIssue(issue.number));
   const groupedIssues = new Map();
 
   for (const issue of issues) {
-    const parsedTitle = parseIssueTitle(issue.title ?? "");
+    const parsedTitle = identity(issue);
     if (!parsedTitle) {
       continue;
     }
@@ -385,6 +348,7 @@ async function main() {
 
   const commentsByIssueNumber = new Map();
   for (const issue of issues) {
+    if (issue.comments === 0) continue;
     commentsByIssueNumber.set(issue.number, await listComments(issue.number));
   }
 
@@ -396,7 +360,7 @@ async function main() {
     }
   }
 
-  const enrichedCompatibility = enrichCompatibilityData(compatibility, discussions);
+  const enrichedCompatibility = cleanGames(enrichCompatibilityData(compatibility, discussions));
   const snapshot = {
     generatedAt: new Date().toISOString(),
     source: {

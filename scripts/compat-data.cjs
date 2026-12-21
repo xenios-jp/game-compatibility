@@ -23,31 +23,70 @@ const SOURCE_FOOTERS = {
   discord: "*Submitted via Discord /report*",
   github: "*Submitted via GitHub issue*",
 };
-const NORMALIZED_DEVICE_NAMES = new Map();
+// Only reviewed aliases belong in the model picker. Never infer a missing
+// screen size or choose a chip from an ambiguous report.
+const aliases = {
+  "Macbook Pro M1 2021 (16GB RAM)": "MacBook Pro (M1)",
+  "m5 pro": "Mac (M5 Pro)",
+  "MacBook M2 16GB": "MacBook (M2)",
+  "MacBook Air 1": "MacBook Air",
+  "Mac Studio M4 Max": "Mac Studio (M4 Max)",
+  "iPad Pro 11 inch 4th Gen": "iPad Pro 11-inch (4th generation)",
+  "iPad Pro 11-inch 3": "iPad Pro 11-inch (3rd generation)",
+  "iPad Air 4": "iPad Air (4th generation)",
+  "2020 MacBook Pro M1 16GB": "MacBook Pro (M1)",
+  "MacBook Air M1": "MacBook Air (M1)",
+  "Mac Air M3 8gb": "MacBook Air (M3)",
+  "M1 Max Studio 32G RAM": "Mac Studio (M1 Max)",
+  "iPad Pro M4": "iPad Pro (M4)",
+  "16 Pro Max": "iPhone 16 Pro Max",
+  "17 Pro": "iPhone 17 Pro",
+  "iPad 9": "iPad (9th generation)",
+  "iPad 10": "iPad (10th generation)",
+  "iPad Mini (A17 Pro)": "iPad mini (A17 Pro)",
+  "iPad Air 5": "iPad Air (5th generation)",
+  "iPad Air gen 6 (M2)": "iPad Air (M2)",
+  "iPad Air(13 inch)": "iPad Air 13-inch",
+  "iPad Pro M2": "iPad Pro (M2)",
+  "iPad Pro M5": "iPad Pro (M5)",
+  "iPad Pro 11 inch 5th Gen": "iPad Pro 11-inch (5th generation)",
+  "iPad Pro 12.9-inch 4": "iPad Pro 12.9-inch (4th generation)",
+  "iPad Pro 12.9-inch 5": "iPad Pro 12.9-inch (5th generation)",
+  "M1 iMac (2021)": "iMac (M1)",
+  "M2 Mac mini": "Mac mini (M2)",
+  "Mac Mini (M1) (Base Model)": "Mac mini (M1)",
+  "Mac mini m4 16 256": "Mac mini (M4)",
+  "MacBoo Pro M4": "MacBook Pro (M4)",
+  "Macbook Air M2 2022": "MacBook Air (M2)",
+  "MacBook Air M5": "MacBook Air (M5)",
+  "MacBook Neo 8/512": "MacBook Neo",
+  "Macbook Neo A18 Pro": "MacBook Neo",
+  "MacBook Pro M1": "MacBook Pro (M1)",
+  "MacBook Pro M1 Pro (32 GB)": "MacBook Pro (M1 Pro)",
+  "MacBook Pro M4 Pro/Max": "MacBook Pro (M4 Pro/Max)",
+  "MacBook Pro M5": "MacBook Pro (M5)",
+};
 
-function normalizeDeviceLookupKey(value) {
-  return String(value || "")
-    .trim()
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "");
+// Keep machine IDs in their own namespace. iPhone1,2 and iPhone 12
+// otherwise collapse to the same key. Preserve decimal screen sizes too.
+function key(value) {
+  const lower = value.trim().toLowerCase();
+  if (/^[a-z]+\d+\s*,\s*\d+$/.test(lower)) return lower.replace(/\s/g, "");
+  return lower.replace(/[^a-z0-9.]+/g, "");
 }
 
-for (const [input, output] of Object.entries(DEVICE_NAMES)) {
-  NORMALIZED_DEVICE_NAMES.set(normalizeDeviceLookupKey(input), output);
-  NORMALIZED_DEVICE_NAMES.set(normalizeDeviceLookupKey(output), output);
+const lookup = new Map();
+for (const [input, label] of [...Object.entries(DEVICE_NAMES), ...Object.entries(aliases)]) {
+  const canonical = Object.hasOwn(aliases, label) ? aliases[label] : label;
+  lookup.set(key(input), canonical);
+  lookup.set(key(label), canonical);
+  lookup.set(key(canonical), canonical);
 }
 
 function canonicalizeDeviceName(raw) {
-  const trimmed = String(raw || "").trim();
-  if (!trimmed) {
-    return trimmed;
-  }
-
-  return (
-    DEVICE_NAMES[trimmed] ||
-    NORMALIZED_DEVICE_NAMES.get(normalizeDeviceLookupKey(trimmed)) ||
-    trimmed
-  );
+  const value = String(raw || "").trim();
+  if (/^(arm64|x86_64)$/i.test(value)) return "Unknown model";
+  return lookup.get(key(value)) ?? value;
 }
 
 function slugify(title) {
@@ -213,6 +252,9 @@ function normalizeWorkerBuildMetadata(build, platform) {
     return null;
   }
 
+  if (build.channel === "self-built" && !build.official) {
+    return coerceUnverifiedBuild(build, platform);
+  }
   const channel = VALID_CHANNELS.includes(build.channel) ? build.channel : null;
   const appVersion = String(build.appVersion || "").trim();
   const buildNumber = String(build.buildNumber || "").trim();
@@ -240,19 +282,34 @@ function normalizeWorkerBuildMetadata(build, platform) {
   };
 }
 
+// Keep only supported version components. Never promote typed metadata to
+// official or infer a build number when two supplied numbers conflict.
+function cleanVersionFields(version, number) {
+  const raw = String(version || "").trim();
+  const field = String(number || "").trim();
+  const pattern = /^(?:preview\s+)?(\d+(?:\.\d+){0,3})(?:[- (]+(\d+)\)?)?(?:\s+(?:preview|silicon))?$/i;
+  const versionParts = raw.match(pattern);
+  const combined = field.match(/^(\d+(?:\.\d+)+)-(\d+)$/);
+  const appVersion = versionParts?.[1] || combined?.[1];
+  const embedded = versionParts?.[2];
+  const separate = /^\d+$/.test(field) ? field : combined?.[2];
+  const conflict = (separate && embedded && separate !== embedded) ||
+    (combined && combined[1] !== appVersion);
+  return { appVersion, buildNumber: conflict ? undefined : separate || embedded };
+}
+
 function coerceUnverifiedBuild(build, platform) {
   if (!build) {
     return null;
   }
 
-  const appVersion = String(build.appVersion || "").trim();
-  const buildNumber = String(build.buildNumber || "").trim();
+  const { appVersion, buildNumber } = cleanVersionFields(build.appVersion, build.buildNumber);
   const stage = normalizeStage(build.stage);
-  const commitShort = String(build.commitShort || "").trim();
+  const commit = String(build.commitShort || "").trim();
+  const commitShort = /^[0-9a-f]{6,40}$/i.test(commit) ? commit : undefined;
   const publishedAt = String(build.publishedAt || "").trim();
   const buildId =
     makeBuildId(platform, "self-built", appVersion, buildNumber) ||
-    String(build.buildId || "").trim() ||
     null;
 
   return {
@@ -630,7 +687,12 @@ function validateNormalizedReport(report) {
   if (!VALID_PLATFORMS.includes(report.platform)) {
     errors.push(`Platform must be one of: ${VALID_PLATFORMS.join(", ")}.`);
   }
-  if (!report.device) errors.push("Device is required.");
+  if (!report.device || report.device === "Unknown model") errors.push("Enter a device model, not its CPU architecture.");
+  if (report.titleId === "00000000") errors.push("Enter a nonzero title ID.");
+  if ((report.platform === "ios" && /^(?:Mac|iMac)/i.test(report.device)) ||
+      (report.platform === "macos" && /^iP(?:hone|ad)/i.test(report.device))) {
+    errors.push("Device and platform must match.");
+  }
   if (!report.osVersion) errors.push("OS version is required.");
   if (!VALID_ARCHS.includes(report.arch)) {
     errors.push(`Architecture must be one of: ${VALID_ARCHS.join(", ")}.`);
@@ -700,6 +762,8 @@ function normalizeIssueFormReport(issue, sections) {
 }
 
 module.exports = {
+  canonicalizeDeviceName,
+  cleanVersionFields,
   STATUS_RANK,
   VALID_CHANNELS,
   buildLabelsForReport,

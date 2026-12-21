@@ -32,22 +32,8 @@ jobs:
           retries: 3
           script: |
             const fs = require("fs");
-            const helpers = require("./scripts/compat-data.cjs");
-
+            const { identity, holdIssue, rebuild } = require("./scripts/rebuild.cjs");
             const existingGames = JSON.parse(fs.readFileSync("data/compatibility.json", "utf8"));
-            const trustedAuthorAssociations = new Set(["OWNER", "MEMBER", "COLLABORATOR"]);
-            function trustWorkerMetadataFor(item) {
-              const association = String(item?.author_association || "").toUpperCase();
-              return trustedAuthorAssociations.has(association) || item?.user?.type === "Bot";
-            }
-            const carryForward = new Map();
-            for (const game of existingGames) {
-              carryForward.set(String(game.titleId || "").toUpperCase(), {
-                tags: Array.isArray(game.tags) ? game.tags : [],
-                screenshots: Array.isArray(game.screenshots) ? game.screenshots : [],
-              });
-            }
-
             const releaseManifestUrl =
               "https://raw.githubusercontent.com/xenios-jp/xenios.jp/main/data/release-builds.json";
             let releaseBuilds = null;
@@ -69,83 +55,14 @@ jobs:
               per_page: 100,
             });
 
-            const games = [];
-            const seenTitleIds = new Set();
-
-            for (const issue of issues.filter((item) => !item.pull_request)) {
-              const titleInfo = helpers.parseIssueTitle(issue.title || "");
-              if (!titleInfo) {
-                core.info(`Skipping issue #${issue.number}: invalid title format`);
-                continue;
-              }
-
-              if (seenTitleIds.has(titleInfo.titleId)) {
-                core.info(`Skipping issue #${issue.number}: duplicate canonical title ID ${titleInfo.titleId}`);
-                continue;
-              }
-              seenTitleIds.add(titleInfo.titleId);
-
-              const reports = [];
-              if (issue.body) {
-                const bodyReport = helpers.parseReportFromMarkdown(issue.body, issue.created_at, {
-                  trustWorkerMetadata: trustWorkerMetadataFor(issue),
-                });
-                if (bodyReport) {
-                  reports.push(bodyReport);
-                }
-              }
-
-              const comments = await github.paginate(github.rest.issues.listComments, {
-                ...context.repo,
-                issue_number: issue.number,
-                per_page: 100,
-              });
-
-              for (const comment of comments) {
-                const parsed = helpers.parseReportFromMarkdown(comment.body, comment.created_at, {
-                  trustWorkerMetadata: trustWorkerMetadataFor(comment),
-                });
-                if (parsed) {
-                  reports.push(parsed);
-                }
-              }
-
-              reports.sort((left, right) => String(right.date || "").localeCompare(String(left.date || "")));
-              if (reports.length === 0) {
-                core.info(`Skipping issue #${issue.number}: no valid reports`);
-                continue;
-              }
-
-              const latestReport = helpers.getLatestReport(reports);
-              const titleId = titleInfo.titleId;
-              const carry = carryForward.get(titleId) || { tags: [], screenshots: [] };
-              const rawGame = {
-                slug: helpers.slugify(titleInfo.gameName),
-                title: titleInfo.gameName,
-                titleId,
-                status: latestReport.status,
-                perf: latestReport.perf || "n/a",
-                tags: carry.tags,
-                platforms: [...new Set(reports.map((report) => report.platform))],
-                lastReport: {
-                  device: latestReport.device,
-                  platform: latestReport.platform,
-                  osVersion: latestReport.osVersion,
-                  arch: latestReport.arch,
-                  gpuBackend: latestReport.gpuBackend,
-                },
-                updatedAt: latestReport.date,
-                notes: latestReport.notes,
-                reports,
-                screenshots: carry.screenshots,
-                issueNumber: issue.number,
-                issueUrl: issue.html_url,
-              };
-
-              games.push(helpers.decorateGame(rawGame, releaseBuilds));
+            const comments = new Map();
+            for (const issue of issues) {
+              if (issue.pull_request || !issue.comments || holdIssue(issue.number) || !identity(issue)) continue;
+              comments.set(issue.number, await github.paginate(github.rest.issues.listComments, {
+                ...context.repo, issue_number: issue.number, per_page: 100,
+              }));
             }
-
-            games.sort((left, right) => left.title.localeCompare(right.title));
+            const games = rebuild(issues, comments, existingGames, releaseBuilds);
             fs.writeFileSync("data/compatibility.json", JSON.stringify(games, null, 2) + "\n");
 
       - name: Rebuild discussions snapshot

@@ -28,6 +28,7 @@ jobs:
           script: |
             const fs = require("fs");
             const helpers = require("./scripts/compat-data.cjs");
+            if (require("./scripts/rebuild.cjs").holdIssue(context.payload.issue.number)) return;
             const issue = context.payload.issue;
             const sentinel = "<!-- xenios-auto -->";
             core.setOutput("processed", "false");

@@ -135,5 +135,16 @@
   "Mac14,9": "MacBook Pro (M2 Pro)",
   "Mac14,10": "MacBook Pro (M2 Max)",
   "Mac14,3": "Mac mini (M2)",
-  "Mac14,12": "Mac mini (M2 Pro)"
+  "Mac14,12": "Mac mini (M2 Pro)",
+  "iPhone11,2": "iPhone XS",
+  "iPhone11,6": "iPhone XS Max",
+  "iPhone12,1": "iPhone 11",
+  "iPhone18,5": "iPhone 17e",
+  "iPhone19,2": "iPhone 18 Pro",
+  "iPhone19,3": "iPhone 18 Pro Max",
+  "iPhone19,4": "iPhone Duo",
+  "iPhone19,7": "iPhone 18 Pro Max",
+  "iPad16,8": "iPad Air 11-inch (M4)",
+  "iPad16,9": "iPad Air 11-inch (M4)",
+  "iPad19,1": "iPad mini (A20 Pro)"
 }
