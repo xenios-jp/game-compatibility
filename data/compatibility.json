@@ -33805,6 +33805,23 @@
         }
       },
       {
+        "device": "iPhone 17 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-21",
+        "notes": "I loaded up. It took me right through the shaders. It did not take long to for them to build up, so it didn’t bug a lot. Once I got in, it was like 10 seconds just for the shaders to build up, and then it was perfectly fine",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.5",
+          "buildNumber": "12570",
+          "commitShort": "ab7a8608f"
+        }
+      },
+      {
         "device": "iPad Pro 11-inch (M2)",
         "platform": "ios",
         "osVersion": "26.5",
@@ -33831,7 +33848,7 @@
         "perf": "great",
         "notes": "I loaded up. It took me right through the shaders. It did not take long to for them to build up, so it didn’t bug a lot. Once I got in, it was like 10 seconds just for the shaders to build up, and then it was perfectly fine",
         "updatedAt": "2026-12-21",
-        "reportCount": 2,
+        "reportCount": 3,
         "latestReport": {
           "device": "iPhone 17 Pro Max",
           "platform": "ios",
