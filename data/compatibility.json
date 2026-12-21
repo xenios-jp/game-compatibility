@@ -11098,21 +11098,38 @@
     "title": "DB: Raging Blast 2",
     "titleId": "4E4D0826",
     "status": "playable",
-    "perf": "poor",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPad Pro (M2)",
+      "device": "iPhone 13",
       "platform": "ios",
-      "osVersion": "18.3.1",
+      "osVersion": "27.0",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-03",
-    "notes": "Had to boot the game a few times in order for it to work. Other than that the game is playable but the performance is quite poor (around 25 fps without screen recording and 22-23 with screen recording)",
+    "updatedAt": "2026-12-21",
+    "notes": "Runs at a solid 54-60 fps and doesn’t lag all that much for me.",
     "reports": [
+      {
+        "device": "iPhone 13",
+        "platform": "ios",
+        "osVersion": "27.0",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-21",
+        "notes": "Runs at a solid 54-60 fps and doesn’t lag all that much for me.",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.6",
+          "buildNumber": "12579",
+          "commitShort": "8f03ffc5c"
+        }
+      },
       {
         "device": "iPad Pro (M2)",
         "platform": "ios",
@@ -11132,39 +11149,54 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "poor",
-        "notes": "Had to boot the game a few times in order for it to work. Other than that the game is playable but the performance is quite poor (around 25 fps without screen recording and 22-23 with screen recording)",
-        "updatedAt": "2026-03-03",
-        "reportCount": 1,
+        "perf": "great",
+        "notes": "Runs at a solid 54-60 fps and doesn’t lag all that much for me.",
+        "updatedAt": "2026-12-21",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPad Pro (M2)",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "18.3.1",
+          "osVersion": "27.0",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "poor",
-          "date": "2026-03-03",
-          "notes": "Had to boot the game a few times in order for it to work. Other than that the game is playable but the performance is quite poor (around 25 fps without screen recording and 22-23 with screen recording)",
-          "source": "app"
+          "perf": "great",
+          "date": "2026-12-21",
+          "notes": "Runs at a solid 54-60 fps and doesn’t lag all that much for me.",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "8f03ffc5c"
+          }
         },
         "bestReport": {
-          "device": "iPad Pro (M2)",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "18.3.1",
+          "osVersion": "27.0",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "poor",
-          "date": "2026-03-03",
-          "notes": "Had to boot the game a few times in order for it to work. Other than that the game is playable but the performance is quite poor (around 25 fps without screen recording and 22-23 with screen recording)",
-          "source": "app"
+          "perf": "great",
+          "date": "2026-12-21",
+          "notes": "Runs at a solid 54-60 fps and doesn’t lag all that much for me.",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "8f03ffc5c"
+          }
         },
-        "device": "iPad Pro (M2)",
+        "device": "iPhone 13",
         "platform": "ios",
-        "osVersion": "18.3.1",
+        "osVersion": "27.0",
         "arch": "arm64",
-        "gpuBackend": "msl"
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.6",
+          "buildNumber": "12579",
+          "commitShort": "8f03ffc5c"
+        }
       }
     }
   },
