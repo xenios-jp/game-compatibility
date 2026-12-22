@@ -27754,22 +27754,39 @@
     "slug": "left-4-dead",
     "title": "Left 4 Dead",
     "titleId": "45410830",
-    "status": "nothing",
-    "perf": "n/a",
+    "status": "playable",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Plus",
+      "device": "iPhone19,3",
       "platform": "ios",
-      "osVersion": "26.5.2",
+      "osVersion": "27.2.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-07-30",
-    "notes": "Crashes",
+    "updatedAt": "2026-12-22",
+    "notes": "I mean the performance is medium but it’s mostly stuck at 29 fps",
     "reports": [
+      {
+        "device": "iPhone19,3",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-22",
+        "notes": "I mean the performance is medium but it’s mostly stuck at 29 fps",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.6",
+          "buildNumber": "12579",
+          "commitShort": "8f03ffc5c"
+        }
+      },
       {
         "device": "iPhone 16 Plus",
         "platform": "ios",
@@ -27839,54 +27856,54 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/565",
     "summaries": {
       "all": {
-        "status": "intro",
-        "perf": "poor",
-        "notes": "Crashes",
-        "updatedAt": "2026-07-30",
-        "reportCount": 4,
+        "status": "playable",
+        "perf": "ok",
+        "notes": "I mean the performance is medium but it’s mostly stuck at 29 fps",
+        "updatedAt": "2026-12-22",
+        "reportCount": 5,
         "latestReport": {
-          "device": "iPhone 16 Plus",
+          "device": "iPhone19,3",
           "platform": "ios",
-          "osVersion": "26.5.2",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "nothing",
-          "perf": "n/a",
-          "date": "2026-07-30",
-          "notes": "Crashes",
+          "status": "playable",
+          "perf": "ok",
+          "date": "2026-12-22",
+          "notes": "I mean the performance is medium but it’s mostly stuck at 29 fps",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "8f03ffc5c"
           }
         },
         "bestReport": {
-          "device": "iPhone 14 Pro Max",
+          "device": "iPhone19,3",
           "platform": "ios",
-          "osVersion": "26.5",
+          "osVersion": "27.2.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "intro",
-          "perf": "poor",
-          "date": "2026-06-27",
-          "notes": "at first loads fine, after the cutscene the actual game starts to load and it just crashes",
+          "status": "playable",
+          "perf": "ok",
+          "date": "2026-12-22",
+          "notes": "I mean the performance is medium but it’s mostly stuck at 29 fps",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "8f03ffc5c"
           }
         },
-        "device": "iPhone 14 Pro Max",
+        "device": "iPhone19,3",
         "platform": "ios",
-        "osVersion": "26.5",
+        "osVersion": "27.2.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.4.6",
+          "buildNumber": "12579",
+          "commitShort": "8f03ffc5c"
         }
       }
     }
