@@ -32882,22 +32882,39 @@
     "slug": "modern-warfare-2",
     "title": "Modern Warfare® 2",
     "titleId": "41560817",
-    "status": "ingame",
-    "perf": "ok",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 13 Pro Max",
+      "device": "arm64",
       "platform": "ios",
-      "osVersion": "27.2.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-29",
-    "notes": "When in Serious thermal states. Sometimes the frames go from 15-45 fps",
+    "updatedAt": "2026-12-22",
+    "notes": "A few minor texture glitches here and there, but 100% playable on MacBook M1 Pro",
     "reports": [
+      {
+        "device": "arm64",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-22",
+        "notes": "A few minor texture glitches here and there, but 100% playable on MacBook M1 Pro",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.5",
+          "buildNumber": "12570",
+          "commitShort": "ab7a8608f"
+        }
+      },
       {
         "device": "iPhone 13 Pro Max",
         "platform": "ios",
@@ -33092,52 +33109,52 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "When in Serious thermal states. Sometimes the frames go from 15-45 fps",
-        "updatedAt": "2026-11-29",
-        "reportCount": 11,
+        "notes": "A few minor texture glitches here and there, but 100% playable on MacBook M1 Pro",
+        "updatedAt": "2026-12-22",
+        "reportCount": 12,
         "latestReport": {
-          "device": "iPhone 13 Pro Max",
+          "device": "arm64",
           "platform": "ios",
-          "osVersion": "27.2.1",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "ok",
-          "date": "2026-11-29",
-          "notes": "When in Serious thermal states. Sometimes the frames go from 15-45 fps",
-          "source": "app",
-          "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
-          }
-        },
-        "bestReport": {
-          "device": "iPhone 16 Pro",
-          "platform": "ios",
-          "osVersion": "26.5",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-06-27",
-          "notes": "Plays so fine 💯. Just some minor graphics glitches i.e scope all reddish. 9/10",
+          "date": "2026-12-22",
+          "notes": "A few minor texture glitches here and there, but 100% playable on MacBook M1 Pro",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.4.5",
+            "buildNumber": "12570",
+            "commitShort": "ab7a8608f"
           }
         },
-        "device": "iPhone 16 Pro",
+        "bestReport": {
+          "device": "arm64",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-22",
+          "notes": "A few minor texture glitches here and there, but 100% playable on MacBook M1 Pro",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.5",
+            "buildNumber": "12570",
+            "commitShort": "ab7a8608f"
+          }
+        },
+        "device": "arm64",
         "platform": "ios",
-        "osVersion": "26.5",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.4.5",
+          "buildNumber": "12570",
+          "commitShort": "ab7a8608f"
         }
       }
     }
