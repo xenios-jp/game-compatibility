@@ -4320,8 +4320,25 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-22",
-    "notes": "20-30 fps",
+    "notes": "Title: Battlefield 3 Performance and Thermal Issues on iPhone 15 Pro\n\nDevice: iPhone 15 Pro\niOS: 27.3.1\nXeniOS: 2.4.7\nGame: Battlefield 3\nGPU Backend: Metal\nJIT: Enabled\n\nCompatibility Status: In-Game\n\nActual Performance:\n\n* Approximately 20–30 FPS during gameplay.\n* Significant FPS drops during firefights, explosions, and scenes with many enemies.\n* Performance becomes worse after 5–10 minutes of gameplay.\n* iOS displays a temperature warning during gameplay.\n\nTroubleshooting Already Tested:\n\n* Disabled Async Shader Compilation.\n* Disabled Async Shader Skip Draws.\n* Disabled MetalFX.\n* Tested 640×480 and 1280×720 internal resolutions.\n* Tested anisotropic override set to 0 and Auto (-1).\n* Tested CPU thread User Initiated QoS.\n* Updated XeniOS to version 2.4.7.\n* Retained shader cache.\n\nExpected Result:\n\nImprove CPU and GPU performance, reduce frame-time spikes during combat, and prevent excessive thermal buildup.\n\nA stable 30 FPS would be a good initial target, with 60 FPS as a long-term goal.\n\nRequest:\n\nPlease investigate CPU emulation overhead, Metal GPU rendering performance, shader compilation stuttering, and thermal performance on iPhone 15 Pro.",
     "reports": [
+      {
+        "device": "iPhone 15 Pro",
+        "platform": "ios",
+        "osVersion": "27.3.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "poor",
+        "date": "2026-12-22",
+        "notes": "Title: Battlefield 3 Performance and Thermal Issues on iPhone 15 Pro\n\nDevice: iPhone 15 Pro\niOS: 27.3.1\nXeniOS: 2.4.7\nGame: Battlefield 3\nGPU Backend: Metal\nJIT: Enabled\n\nCompatibility Status: In-Game\n\nActual Performance:\n\n* Approximately 20–30 FPS during gameplay.\n* Significant FPS drops during firefights, explosions, and scenes with many enemies.\n* Performance becomes worse after 5–10 minutes of gameplay.\n* iOS displays a temperature warning during gameplay.\n\nTroubleshooting Already Tested:\n\n* Disabled Async Shader Compilation.\n* Disabled Async Shader Skip Draws.\n* Disabled MetalFX.\n* Tested 640×480 and 1280×720 internal resolutions.\n* Tested anisotropic override set to 0 and Auto (-1).\n* Tested CPU thread User Initiated QoS.\n* Updated XeniOS to version 2.4.7.\n* Retained shader cache.\n\nExpected Result:\n\nImprove CPU and GPU performance, reduce frame-time spikes during combat, and prevent excessive thermal buildup.\n\nA stable 30 FPS would be a good initial target, with 60 FPS as a long-term goal.\n\nRequest:\n\nPlease investigate CPU emulation overhead, Metal GPU rendering performance, shader compilation stuttering, and thermal performance on iPhone 15 Pro.",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
       {
         "device": "iPhone 15 Pro",
         "platform": "ios",
@@ -4366,9 +4383,9 @@
       "all": {
         "status": "ingame",
         "perf": "poor",
-        "notes": "20-30 fps",
+        "notes": "Title: Battlefield 3 Performance and Thermal Issues on iPhone 15 Pro\n\nDevice: iPhone 15 Pro\niOS: 27.3.1\nXeniOS: 2.4.7\nGame: Battlefield 3\nGPU Backend: Metal\nJIT: Enabled\n\nCompatibility Status: In-Game\n\nActual Performance:\n\n* Approximately 20–30 FPS during gameplay.\n* Significant FPS drops during firefights, explosions, and scenes with many enemies.\n* Performance becomes worse after 5–10 minutes of gameplay.\n* iOS displays a temperature warning during gameplay.\n\nTroubleshooting Already Tested:\n\n* Disabled Async Shader Compilation.\n* Disabled Async Shader Skip Draws.\n* Disabled MetalFX.\n* Tested 640×480 and 1280×720 internal resolutions.\n* Tested anisotropic override set to 0 and Auto (-1).\n* Tested CPU thread User Initiated QoS.\n* Updated XeniOS to version 2.4.7.\n* Retained shader cache.\n\nExpected Result:\n\nImprove CPU and GPU performance, reduce frame-time spikes during combat, and prevent excessive thermal buildup.\n\nA stable 30 FPS would be a good initial target, with 60 FPS as a long-term goal.\n\nRequest:\n\nPlease investigate CPU emulation overhead, Metal GPU rendering performance, shader compilation stuttering, and thermal performance on iPhone 15 Pro.",
         "updatedAt": "2026-12-22",
-        "reportCount": 2,
+        "reportCount": 3,
         "latestReport": {
           "device": "iPhone 15 Pro",
           "platform": "ios",
@@ -4378,7 +4395,7 @@
           "status": "ingame",
           "perf": "poor",
           "date": "2026-12-22",
-          "notes": "20-30 fps",
+          "notes": "Title: Battlefield 3 Performance and Thermal Issues on iPhone 15 Pro\n\nDevice: iPhone 15 Pro\niOS: 27.3.1\nXeniOS: 2.4.7\nGame: Battlefield 3\nGPU Backend: Metal\nJIT: Enabled\n\nCompatibility Status: In-Game\n\nActual Performance:\n\n* Approximately 20–30 FPS during gameplay.\n* Significant FPS drops during firefights, explosions, and scenes with many enemies.\n* Performance becomes worse after 5–10 minutes of gameplay.\n* iOS displays a temperature warning during gameplay.\n\nTroubleshooting Already Tested:\n\n* Disabled Async Shader Compilation.\n* Disabled Async Shader Skip Draws.\n* Disabled MetalFX.\n* Tested 640×480 and 1280×720 internal resolutions.\n* Tested anisotropic override set to 0 and Auto (-1).\n* Tested CPU thread User Initiated QoS.\n* Updated XeniOS to version 2.4.7.\n* Retained shader cache.\n\nExpected Result:\n\nImprove CPU and GPU performance, reduce frame-time spikes during combat, and prevent excessive thermal buildup.\n\nA stable 30 FPS would be a good initial target, with 60 FPS as a long-term goal.\n\nRequest:\n\nPlease investigate CPU emulation overhead, Metal GPU rendering performance, shader compilation stuttering, and thermal performance on iPhone 15 Pro.",
           "source": "app",
           "build": {
             "appVersion": "2.4.7",
@@ -4395,7 +4412,7 @@
           "status": "ingame",
           "perf": "poor",
           "date": "2026-12-22",
-          "notes": "20-30 fps",
+          "notes": "Title: Battlefield 3 Performance and Thermal Issues on iPhone 15 Pro\n\nDevice: iPhone 15 Pro\niOS: 27.3.1\nXeniOS: 2.4.7\nGame: Battlefield 3\nGPU Backend: Metal\nJIT: Enabled\n\nCompatibility Status: In-Game\n\nActual Performance:\n\n* Approximately 20–30 FPS during gameplay.\n* Significant FPS drops during firefights, explosions, and scenes with many enemies.\n* Performance becomes worse after 5–10 minutes of gameplay.\n* iOS displays a temperature warning during gameplay.\n\nTroubleshooting Already Tested:\n\n* Disabled Async Shader Compilation.\n* Disabled Async Shader Skip Draws.\n* Disabled MetalFX.\n* Tested 640×480 and 1280×720 internal resolutions.\n* Tested anisotropic override set to 0 and Auto (-1).\n* Tested CPU thread User Initiated QoS.\n* Updated XeniOS to version 2.4.7.\n* Retained shader cache.\n\nExpected Result:\n\nImprove CPU and GPU performance, reduce frame-time spikes during combat, and prevent excessive thermal buildup.\n\nA stable 30 FPS would be a good initial target, with 60 FPS as a long-term goal.\n\nRequest:\n\nPlease investigate CPU emulation overhead, Metal GPU rendering performance, shader compilation stuttering, and thermal performance on iPhone 15 Pro.",
           "source": "app",
           "build": {
             "appVersion": "2.4.7",
