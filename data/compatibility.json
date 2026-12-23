@@ -32482,15 +32482,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "iPad Pro 11-inch (M4)",
+      "device": "iPad (A16)",
       "platform": "ios",
-      "osVersion": "27.0",
+      "osVersion": "27.4",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-01",
-    "notes": "Minecraft XBLA (584111F7) TU75 on iPad Pro M4 (iPadOS 27.0) works great after the latest update (2.3.5).",
+    "updatedAt": "2026-12-23",
+    "notes": "With no jit fps runs around 60 on the spawn but when go to the castle it drops to 25 with fill and original res\n\nWith jit it runs 60 fps with some minor lag spikes that I can notice but only last for a second.\n\nI only used jit with no memory extender thing.  (With no title update)",
     "reports": [
+      {
+        "device": "iPad (A16)",
+        "platform": "ios",
+        "osVersion": "27.4",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-23",
+        "notes": "With no jit fps runs around 60 on the spawn but when go to the castle it drops to 25 with fill and original res\n\nWith jit it runs 60 fps with some minor lag spikes that I can notice but only last for a second.\n\nI only used jit with no memory extender thing.  (With no title update)",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
       {
         "device": "iPad Pro 11-inch (M4)",
         "platform": "ios",
@@ -32640,52 +32657,52 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Minecraft XBLA (584111F7) TU75 on iPad Pro M4 (iPadOS 27.0) works great after the latest update (2.3.5).",
-        "updatedAt": "2026-12-01",
-        "reportCount": 8,
+        "notes": "With no jit fps runs around 60 on the spawn but when go to the castle it drops to 25 with fill and original res\n\nWith jit it runs 60 fps with some minor lag spikes that I can notice but only last for a second.\n\nI only used jit with no memory extender thing.  (With no title update)",
+        "updatedAt": "2026-12-23",
+        "reportCount": 9,
         "latestReport": {
-          "device": "iPad Pro 11-inch (M4)",
+          "device": "iPad (A16)",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.4",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-01",
-          "notes": "Minecraft XBLA (584111F7) TU75 on iPad Pro M4 (iPadOS 27.0) works great after the latest update (2.3.5).",
+          "date": "2026-12-23",
+          "notes": "With no jit fps runs around 60 on the spawn but when go to the castle it drops to 25 with fill and original res\n\nWith jit it runs 60 fps with some minor lag spikes that I can notice but only last for a second.\n\nI only used jit with no memory extender thing.  (With no title update)",
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
         "bestReport": {
-          "device": "iPad Pro 11-inch (M4)",
+          "device": "iPad (A16)",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.4",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-01",
-          "notes": "Minecraft XBLA (584111F7) TU75 on iPad Pro M4 (iPadOS 27.0) works great after the latest update (2.3.5).",
+          "date": "2026-12-23",
+          "notes": "With no jit fps runs around 60 on the spawn but when go to the castle it drops to 25 with fill and original res\n\nWith jit it runs 60 fps with some minor lag spikes that I can notice but only last for a second.\n\nI only used jit with no memory extender thing.  (With no title update)",
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
-        "device": "iPad Pro 11-inch (M4)",
+        "device": "iPad (A16)",
         "platform": "ios",
-        "osVersion": "27.0",
+        "osVersion": "27.4",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
         }
       }
     }
