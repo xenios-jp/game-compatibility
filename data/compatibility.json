@@ -49224,22 +49224,39 @@
     "slug": "spider-man-eot",
     "title": "Spider-Man™: EoT",
     "titleId": "415608B2",
-    "status": "loads",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 15 Pro Max",
+      "device": "iPhone 17 Pro Max",
       "platform": "ios",
-      "osVersion": "26.3",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-03-09",
-    "notes": "Game loads up, intros are still not really working.\n\nUpon moving past the intro, it will usually appear as a black screen, with the time vortex being the only thing showing, however on some instances, it attempts to render geometry, but it’s all blue. \n\nGame technically functions and can start, move and fight, but there are no visuals aside from text and the pause menu.\n\nLoading screen seems to be fine.",
+    "updatedAt": "2026-12-23",
+    "notes": "It works great the intro is fixed",
     "reports": [
+      {
+        "device": "iPhone 17 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-23",
+        "notes": "It works great the intro is fixed",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
       {
         "device": "iPhone 15 Pro Max",
         "platform": "ios",
@@ -49269,54 +49286,54 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/138",
     "summaries": {
       "all": {
-        "status": "loads",
-        "perf": "poor",
-        "notes": "Game loads up, intros are still not really working.\n\nUpon moving past the intro, it will usually appear as a black screen, with the time vortex being the only thing showing, however on some instances, it attempts to render geometry, but it’s all blue. \n\nGame technically functions and can start, move and fight, but there are no visuals aside from text and the pause menu.\n\nLoading screen seems to be fine.",
-        "updatedAt": "2026-03-09",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "It works great the intro is fixed",
+        "updatedAt": "2026-12-23",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 15 Pro Max",
+          "device": "iPhone 17 Pro Max",
           "platform": "ios",
-          "osVersion": "26.3",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "poor",
-          "date": "2026-03-09",
-          "notes": "Game loads up, intros are still not really working.\n\nUpon moving past the intro, it will usually appear as a black screen, with the time vortex being the only thing showing, however on some instances, it attempts to render geometry, but it’s all blue. \n\nGame technically functions and can start, move and fight, but there are no visuals aside from text and the pause menu.\n\nLoading screen seems to be fine.",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-23",
+          "notes": "It works great the intro is fixed",
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "commitShort": "2633e8177"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
         "bestReport": {
-          "device": "iPhone 15 Pro Max",
+          "device": "iPhone 17 Pro Max",
           "platform": "ios",
-          "osVersion": "26.3",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "loads",
-          "perf": "poor",
-          "date": "2026-03-09",
-          "notes": "Game loads up, intros are still not really working.\n\nUpon moving past the intro, it will usually appear as a black screen, with the time vortex being the only thing showing, however on some instances, it attempts to render geometry, but it’s all blue. \n\nGame technically functions and can start, move and fight, but there are no visuals aside from text and the pause menu.\n\nLoading screen seems to be fine.",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-23",
+          "notes": "It works great the intro is fixed",
           "source": "app",
           "build": {
-            "appVersion": "1.0.0",
-            "buildNumber": "9280",
-            "commitShort": "2633e8177"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
-        "device": "iPhone 15 Pro Max",
+        "device": "iPhone 17 Pro Max",
         "platform": "ios",
-        "osVersion": "26.3",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "1.0.0",
-          "buildNumber": "9280",
-          "commitShort": "2633e8177"
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
         }
       }
     }
