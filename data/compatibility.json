@@ -59552,5 +59552,98 @@
         }
       }
     }
+  },
+  {
+    "slug": "sniper-ghost-warrior",
+    "title": "Sniper Ghost Warrior",
+    "titleId": "435907D1",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 14 Pro Max",
+      "platform": "ios",
+      "osVersion": "27.2",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-23",
+    "notes": "As always 60 FPS then drop to 30 fps",
+    "reports": [
+      {
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-23",
+        "notes": "As always 60 FPS then drop to 30 fps",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.6",
+          "buildNumber": "12579",
+          "commitShort": "8f03ffc5c"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "playable",
+        "perf": "great",
+        "notes": "As always 60 FPS then drop to 30 fps",
+        "updatedAt": "2026-12-23",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 14 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-23",
+          "notes": "As always 60 FPS then drop to 30 fps",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "8f03ffc5c"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 14 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-23",
+          "notes": "As always 60 FPS then drop to 30 fps",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "8f03ffc5c"
+          }
+        },
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.6",
+          "buildNumber": "12579",
+          "commitShort": "8f03ffc5c"
+        }
+      }
+    }
   }
 ]
