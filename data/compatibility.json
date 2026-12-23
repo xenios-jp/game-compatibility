@@ -59459,5 +59459,98 @@
         }
       }
     }
+  },
+  {
+    "slug": "sniper-elite-3",
+    "title": "Sniper Elite 3",
+    "titleId": "464F0803",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 14 Pro Max",
+      "platform": "ios",
+      "osVersion": "27.2",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-23",
+    "notes": "In the beginning it’s 60 fps but it’s dropped to 30 I think the app need update because all the games like that fps drops",
+    "reports": [
+      {
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-23",
+        "notes": "In the beginning it’s 60 fps but it’s dropped to 30 I think the app need update because all the games like that fps drops",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.6",
+          "buildNumber": "12579",
+          "commitShort": "8f03ffc5c"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "playable",
+        "perf": "great",
+        "notes": "In the beginning it’s 60 fps but it’s dropped to 30 I think the app need update because all the games like that fps drops",
+        "updatedAt": "2026-12-23",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 14 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-23",
+          "notes": "In the beginning it’s 60 fps but it’s dropped to 30 I think the app need update because all the games like that fps drops",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "8f03ffc5c"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 14 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-23",
+          "notes": "In the beginning it’s 60 fps but it’s dropped to 30 I think the app need update because all the games like that fps drops",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.6",
+            "buildNumber": "12579",
+            "commitShort": "8f03ffc5c"
+          }
+        },
+        "device": "iPhone 14 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.6",
+          "buildNumber": "12579",
+          "commitShort": "8f03ffc5c"
+        }
+      }
+    }
   }
 ]
