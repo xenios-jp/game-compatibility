@@ -9430,22 +9430,39 @@
     "slug": "cod-world-at-war",
     "title": "CoD: World at War",
     "titleId": "4156081C",
-    "status": "playable",
-    "perf": "great",
+    "status": "ingame",
+    "perf": "poor",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone Duo",
+      "device": "iPhone 15 Pro",
       "platform": "ios",
-      "osVersion": "27.3",
+      "osVersion": "27.3.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-18",
-    "notes": "60fps on duo",
+    "updatedAt": "2026-12-25",
+    "notes": "Crash",
     "reports": [
+      {
+        "device": "iPhone 15 Pro",
+        "platform": "ios",
+        "osVersion": "27.3.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "poor",
+        "date": "2026-12-25",
+        "notes": "Crash",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
       {
         "device": "iPhone Duo",
         "platform": "ios",
@@ -9550,6 +9567,7 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4156081C/1798174178209-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4156081C/1773396303623-1.jpg"
     ],
     "issueNumber": 910,
@@ -9558,24 +9576,24 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "60fps on duo",
-        "updatedAt": "2026-12-18",
-        "reportCount": 6,
+        "notes": "Crash",
+        "updatedAt": "2026-12-25",
+        "reportCount": 7,
         "latestReport": {
-          "device": "iPhone Duo",
+          "device": "iPhone 15 Pro",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.3.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "playable",
-          "perf": "great",
-          "date": "2026-12-18",
-          "notes": "60fps on duo",
+          "status": "ingame",
+          "perf": "poor",
+          "date": "2026-12-25",
+          "notes": "Crash",
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
         "bestReport": {
