@@ -2895,8 +2895,8 @@
     "slug": "assassins-creed-brotherhood",
     "title": "Assassins Creed Brotherhood",
     "titleId": "5553085D",
-    "status": "ingame",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
@@ -2908,9 +2908,26 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-17",
-    "notes": "glitch",
+    "updatedAt": "2026-12-25",
+    "notes": "Good",
     "reports": [
+      {
+        "device": "iPhone 13 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-25",
+        "notes": "Good",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
       {
         "device": "iPhone 13 Pro Max",
         "platform": "ios",
@@ -2934,26 +2951,26 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/921",
     "summaries": {
       "all": {
-        "status": "ingame",
-        "perf": "poor",
-        "notes": "glitch",
-        "updatedAt": "2026-12-17",
-        "reportCount": 1,
+        "status": "playable",
+        "perf": "great",
+        "notes": "Good",
+        "updatedAt": "2026-12-25",
+        "reportCount": 2,
         "latestReport": {
           "device": "iPhone 13 Pro Max",
           "platform": "ios",
           "osVersion": "27.2",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-12-17",
-          "notes": "glitch",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-25",
+          "notes": "Good",
           "source": "app",
           "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12433",
-            "commitShort": "a32da28d9"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
         "bestReport": {
@@ -2962,15 +2979,15 @@
           "osVersion": "27.2",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-12-17",
-          "notes": "glitch",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-25",
+          "notes": "Good",
           "source": "app",
           "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12433",
-            "commitShort": "a32da28d9"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
         "device": "iPhone 13 Pro Max",
@@ -2979,9 +2996,9 @@
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.0",
-          "buildNumber": "12433",
-          "commitShort": "a32da28d9"
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
         }
       }
     }
