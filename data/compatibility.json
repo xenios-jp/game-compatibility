@@ -6584,9 +6584,26 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-20",
-    "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
+    "updatedAt": "2026-12-26",
+    "notes": "The ingame textures are still broken in the 2.4.8 update they appear and disappear several times a second its hard to play with it but if you can look past it then it runs good, but the texture flashing is pretty bad.",
     "reports": [
+      {
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "26.4.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-26",
+        "notes": "The ingame textures are still broken in the 2.4.8 update they appear and disappear several times a second its hard to play with it but if you can look past it then it runs good, but the texture flashing is pretty bad.",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.8",
+          "buildNumber": "12689",
+          "commitShort": "c2f705923"
+        }
+      },
       {
         "device": "iPhone 17 Pro",
         "platform": "ios",
@@ -6646,9 +6663,9 @@
       "all": {
         "status": "playable",
         "perf": "ok",
-        "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
-        "updatedAt": "2026-12-20",
-        "reportCount": 3,
+        "notes": "The ingame textures are still broken in the 2.4.8 update they appear and disappear several times a second its hard to play with it but if you can look past it then it runs good, but the texture flashing is pretty bad.",
+        "updatedAt": "2026-12-26",
+        "reportCount": 4,
         "latestReport": {
           "device": "iPhone 17 Pro",
           "platform": "ios",
@@ -6657,13 +6674,13 @@
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "ok",
-          "date": "2026-12-20",
-          "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
+          "date": "2026-12-26",
+          "notes": "The ingame textures are still broken in the 2.4.8 update they appear and disappear several times a second its hard to play with it but if you can look past it then it runs good, but the texture flashing is pretty bad.",
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "c2f705923"
           }
         },
         "bestReport": {
@@ -6674,13 +6691,13 @@
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "ok",
-          "date": "2026-12-20",
-          "notes": "Everything runs well but the textures break and flash every second and sometimes the audio freezes for a second",
+          "date": "2026-12-26",
+          "notes": "The ingame textures are still broken in the 2.4.8 update they appear and disappear several times a second its hard to play with it but if you can look past it then it runs good, but the texture flashing is pretty bad.",
           "source": "app",
           "build": {
-            "appVersion": "2.4.1",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "c2f705923"
           }
         },
         "device": "iPhone 17 Pro",
@@ -6689,9 +6706,9 @@
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.1",
-          "buildNumber": "12502",
-          "commitShort": "c60adae7b"
+          "appVersion": "2.4.8",
+          "buildNumber": "12689",
+          "commitShort": "c2f705923"
         }
       }
     }
