@@ -18642,22 +18642,39 @@
     "slug": "fifa-19",
     "title": "FIFA 19",
     "titleId": "454109F9",
-    "status": "ingame",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPad Air (M2)",
+      "device": "arm64",
       "platform": "ios",
-      "osVersion": "27 beta 3",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-07-19",
-    "notes": "https://github.com/user-attachments/assets/f8180a37-38b2-4bdd-87fe-e44905a889cb .",
+    "updatedAt": "2026-12-26",
+    "notes": "Very good quality",
     "reports": [
+      {
+        "device": "arm64",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-26",
+        "notes": "Very good quality",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
       {
         "device": "iPad Air (M2)",
         "platform": "ios",
@@ -18697,51 +18714,54 @@
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/450",
     "summaries": {
       "all": {
-        "status": "ingame",
-        "perf": "poor",
-        "notes": "https://github.com/user-attachments/assets/f8180a37-38b2-4bdd-87fe-e44905a889cb .",
-        "updatedAt": "2026-07-19",
-        "reportCount": 2,
+        "status": "playable",
+        "perf": "great",
+        "notes": "Very good quality",
+        "updatedAt": "2026-12-26",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPad Air (M2)",
+          "device": "arm64",
           "platform": "ios",
-          "osVersion": "27 beta 3",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-07-19",
-          "notes": "https://github.com/user-attachments/assets/f8180a37-38b2-4bdd-87fe-e44905a889cb .",
-          "source": "github",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-26",
+          "notes": "Very good quality",
+          "source": "app",
           "build": {
-            "appVersion": "2.1",
-            "buildNumber": "9857"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
         "bestReport": {
-          "device": "iPad Air (M2)",
+          "device": "arm64",
           "platform": "ios",
-          "osVersion": "27 beta 3",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-07-19",
-          "notes": "https://github.com/user-attachments/assets/f8180a37-38b2-4bdd-87fe-e44905a889cb .",
-          "source": "github",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-26",
+          "notes": "Very good quality",
+          "source": "app",
           "build": {
-            "appVersion": "2.1",
-            "buildNumber": "9857"
+            "appVersion": "2.4.7",
+            "buildNumber": "12582",
+            "commitShort": "a743863e5"
           }
         },
-        "device": "iPad Air (M2)",
+        "device": "arm64",
         "platform": "ios",
-        "osVersion": "27 beta 3",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.1",
-          "buildNumber": "9857"
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
         }
       }
     }
