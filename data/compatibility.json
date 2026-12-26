@@ -18656,8 +18656,25 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-26",
-    "notes": "Very good quality",
+    "notes": "The graphics are crazy",
     "reports": [
+      {
+        "device": "arm64",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-26",
+        "notes": "The graphics are crazy",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.7",
+          "buildNumber": "12582",
+          "commitShort": "a743863e5"
+        }
+      },
       {
         "device": "arm64",
         "platform": "ios",
@@ -18716,9 +18733,9 @@
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "Very good quality",
+        "notes": "The graphics are crazy",
         "updatedAt": "2026-12-26",
-        "reportCount": 3,
+        "reportCount": 4,
         "latestReport": {
           "device": "arm64",
           "platform": "ios",
@@ -18728,7 +18745,7 @@
           "status": "playable",
           "perf": "great",
           "date": "2026-12-26",
-          "notes": "Very good quality",
+          "notes": "The graphics are crazy",
           "source": "app",
           "build": {
             "appVersion": "2.4.7",
@@ -18745,7 +18762,7 @@
           "status": "playable",
           "perf": "great",
           "date": "2026-12-26",
-          "notes": "Very good quality",
+          "notes": "The graphics are crazy",
           "source": "app",
           "build": {
             "appVersion": "2.4.7",
