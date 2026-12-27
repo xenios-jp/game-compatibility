@@ -7,18 +7,36 @@
     "perf": "ok",
     "tags": [],
     "platforms": [
-      "ios"
+      "ios",
+      "macos"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro Max",
-      "platform": "ios",
-      "osVersion": "26.2",
+      "device": "MacBook Air (M2)",
+      "platform": "macos",
+      "osVersion": "26.7.4",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-16",
-    "notes": "The game is running it glitches when there’s massive amounts of destruction \n\nThen after sometime it just freezes on a random frame",
+    "updatedAt": "2026-12-27",
+    "notes": "The Audio cuts out a lot/ stutters",
     "reports": [
+      {
+        "device": "MacBook Air (M2)",
+        "platform": "macos",
+        "osVersion": "26.7.4",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "ok",
+        "date": "2026-12-27",
+        "notes": "The Audio cuts out a lot/ stutters",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      },
       {
         "device": "iPhone 16 Pro Max",
         "platform": "ios",
@@ -141,24 +159,24 @@
       "all": {
         "status": "playable",
         "perf": "poor",
-        "notes": "The game is running it glitches when there’s massive amounts of destruction \n\nThen after sometime it just freezes on a random frame",
-        "updatedAt": "2026-11-16",
-        "reportCount": 7,
+        "notes": "The Audio cuts out a lot/ stutters",
+        "updatedAt": "2026-12-27",
+        "reportCount": 8,
         "latestReport": {
-          "device": "iPhone 16 Pro Max",
-          "platform": "ios",
-          "osVersion": "26.2",
+          "device": "MacBook Air (M2)",
+          "platform": "macos",
+          "osVersion": "26.7.4",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "ok",
-          "date": "2026-11-16",
-          "notes": "The game is running it glitches when there’s massive amounts of destruction \n\nThen after sometime it just freezes on a random frame",
+          "date": "2026-12-27",
+          "notes": "The Audio cuts out a lot/ stutters",
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "bestReport": {
