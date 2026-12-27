@@ -8188,7 +8188,7 @@
     "title": "Call of Duty Black Ops II",
     "titleId": "415608C3",
     "status": "playable",
-    "perf": "great",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
@@ -8200,9 +8200,26 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-20",
-    "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
+    "updatedAt": "2026-12-27",
+    "notes": "Crash black ops 2",
     "reports": [
+      {
+        "device": "iPhone 13",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-27",
+        "notes": "Crash black ops 2",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      },
       {
         "device": "iPhone 13",
         "platform": "ios",
@@ -8474,16 +8491,19 @@
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608C3/1798394828648-1.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608C3/1798394828648-2.jpg"
+    ],
     "issueNumber": 66,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/66",
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "great",
-        "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
-        "updatedAt": "2026-12-20",
-        "reportCount": 16,
+        "perf": "ok",
+        "notes": "Crash black ops 2",
+        "updatedAt": "2026-12-27",
+        "reportCount": 17,
         "latestReport": {
           "device": "iPhone 13",
           "platform": "ios",
@@ -8491,14 +8511,14 @@
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-20",
-          "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
-          "source": "github",
+          "perf": "ok",
+          "date": "2026-12-27",
+          "notes": "Crash black ops 2",
+          "source": "app",
           "build": {
-            "appVersion": "2.4.4",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "bestReport": {
@@ -8508,14 +8528,14 @@
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-20",
-          "notes": "Plays great but the shaders makes it slow and has FPS drops bit it works great",
-          "source": "github",
+          "perf": "ok",
+          "date": "2026-12-27",
+          "notes": "Crash black ops 2",
+          "source": "app",
           "build": {
-            "appVersion": "2.4.4",
-            "buildNumber": "12502",
-            "commitShort": "c60adae7b"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "device": "iPhone 13",
@@ -8524,9 +8544,9 @@
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.4",
-          "buildNumber": "12502",
-          "commitShort": "c60adae7b"
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
         }
       }
     }
