@@ -60598,5 +60598,98 @@
         }
       }
     }
+  },
+  {
+    "slug": "cars",
+    "title": "Cars",
+    "titleId": "545107EA",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "macos"
+    ],
+    "lastReport": {
+      "device": "MacBook Air (M3)",
+      "platform": "macos",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-27",
+    "notes": "Runs great",
+    "reports": [
+      {
+        "device": "MacBook Air (M3)",
+        "platform": "macos",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-27",
+        "notes": "Runs great",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "playable",
+        "perf": "great",
+        "notes": "Runs great",
+        "updatedAt": "2026-12-27",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "MacBook Air (M3)",
+          "platform": "macos",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-27",
+          "notes": "Runs great",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
+          }
+        },
+        "bestReport": {
+          "device": "MacBook Air (M3)",
+          "platform": "macos",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-27",
+          "notes": "Runs great",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
+          }
+        },
+        "device": "MacBook Air (M3)",
+        "platform": "macos",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      }
+    }
   }
 ]
