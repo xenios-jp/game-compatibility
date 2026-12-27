@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:44:57.454Z",
+  "generatedAt": "2026-12-27T18:10:07.280Z",
   "source": {
     "owner": "xenios-jp",
     "repo": "game-compatibility",
@@ -5512,6 +5512,66 @@
         }
       ]
     },
+    "545107EA": {
+      "titleId": "545107EA",
+      "issueNumber": 1012,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1012",
+      "updatedAt": "2026-12-27",
+      "entries": [
+        {
+          "id": "issue-1012",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/1012",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-27",
+          "createdAtMs": 1798393779000,
+          "issueNumber": 1012,
+          "excerpt": "Runs great",
+          "images": [],
+          "meta": {
+            "status": "playable",
+            "perf": "great",
+            "device": "MacBook Air (M3)",
+            "platform": "macOS",
+            "osVersion": "macOS 27.3",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "`c746871b7`"
+          }
+        }
+      ]
+    },
+    "415607DD": {
+      "titleId": "415607DD",
+      "issueNumber": 1011,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1011",
+      "updatedAt": "2026-12-27",
+      "entries": [
+        {
+          "id": "issue-1011",
+          "type": "issue",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/1011",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-27",
+          "createdAtMs": 1798350070000,
+          "issueNumber": 1011,
+          "excerpt": "Overheats and doesn’t get past the first loading screen after selecting skater",
+          "images": [],
+          "meta": {
+            "status": "intro",
+            "perf": "poor",
+            "device": "iPhone 17",
+            "platform": "iOS",
+            "osVersion": "iOS 27.3",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "`c746871b7`"
+          }
+        }
+      ]
+    },
     "454109F9": {
       "titleId": "454109F9",
       "issueNumber": 1010,
@@ -7724,10 +7784,35 @@
     },
     "415608C3": {
       "titleId": "415608C3",
-      "issueNumber": 66,
-      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/66",
-      "updatedAt": "2026-12-20",
+      "issueNumber": 960,
+      "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/960",
+      "updatedAt": "2026-12-27",
       "entries": [
+        {
+          "id": "comment-8126996413",
+          "type": "comment",
+          "url": "https://github.com/xenios-jp/game-compatibility/issues/960#issuecomment-8126996413",
+          "author": "xenios-jp",
+          "createdAt": "2026-12-27",
+          "createdAtMs": 1798394837000,
+          "issueNumber": 960,
+          "excerpt": "Crash black ops 2",
+          "images": [
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608C3/1798394828648-1.jpg",
+            "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608C3/1798394828648-2.jpg"
+          ],
+          "meta": {
+            "status": "playable",
+            "perf": "ok",
+            "device": "iPhone 13",
+            "platform": "iOS",
+            "osVersion": "iOS 27.2.1",
+            "gpuBackend": "MSL",
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "`c746871b7`"
+          }
+        },
         {
           "id": "comment-7875637491",
           "type": "comment",
@@ -7823,28 +7908,6 @@
           "author": "xenios-jp",
           "createdAt": "2026-11-24",
           "createdAtMs": 1795548623000,
-          "issueNumber": 838,
-          "excerpt": "Plays good when once launched needs to be launched several times though still good and playable",
-          "images": [],
-          "meta": {
-            "status": "playable",
-            "perf": "great",
-            "device": "iPhone 16 Pro Max",
-            "platform": "iOS",
-            "osVersion": "iOS 27.2.1",
-            "gpuBackend": "MSL",
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "`77cc1358b`"
-          }
-        },
-        {
-          "id": "issue-838",
-          "type": "issue",
-          "url": "https://github.com/xenios-jp/game-compatibility/issues/838",
-          "author": "xenios-jp",
-          "createdAt": "2026-11-24",
-          "createdAtMs": 1795548611000,
           "issueNumber": 838,
           "excerpt": "Plays good when once launched needs to be launched several times though still good and playable",
           "images": [],
