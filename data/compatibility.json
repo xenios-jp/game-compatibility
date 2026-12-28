@@ -40987,22 +40987,39 @@
     "slug": "pes-2017",
     "title": "PES 2017",
     "titleId": "4A3007D1",
-    "status": "playable",
+    "status": "loads",
     "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 14 Plus",
+      "device": "iPhone 16 Pro",
       "platform": "ios",
-      "osVersion": "27.0",
+      "osVersion": "27.3.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-11-20",
-    "notes": "tbh it works so good",
+    "updatedAt": "2026-12-28",
+    "notes": "60fps achievement",
     "reports": [
+      {
+        "device": "iPhone 16 Pro",
+        "platform": "ios",
+        "osVersion": "27.3.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "loads",
+        "perf": "great",
+        "date": "2026-12-28",
+        "notes": "60fps achievement",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.8",
+          "buildNumber": "12689",
+          "commitShort": "c2f705923"
+        }
+      },
       {
         "device": "iPhone 14 Plus",
         "platform": "ios",
@@ -41038,31 +41055,34 @@
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4A3007D1/1798469529459-1.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4A3007D1/1798469529459-2.jpg"
+    ],
     "issueNumber": 802,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/802",
     "summaries": {
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "tbh it works so good",
-        "updatedAt": "2026-11-20",
-        "reportCount": 2,
+        "notes": "60fps achievement",
+        "updatedAt": "2026-12-28",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 14 Plus",
+          "device": "iPhone 16 Pro",
           "platform": "ios",
-          "osVersion": "27.0",
+          "osVersion": "27.3.1",
           "arch": "arm64",
           "gpuBackend": "msl",
-          "status": "playable",
+          "status": "loads",
           "perf": "great",
-          "date": "2026-11-20",
-          "notes": "tbh it works so good",
+          "date": "2026-12-28",
+          "notes": "60fps achievement",
           "source": "app",
           "build": {
-            "appVersion": "2.3.3",
-            "buildNumber": "11940",
-            "commitShort": "77cc1358b"
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "c2f705923"
           }
         },
         "bestReport": {
