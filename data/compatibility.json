@@ -23054,22 +23054,39 @@
     "title": "Grand Theft Auto V",
     "titleId": "545408A7",
     "status": "playable",
-    "perf": "ok",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios",
       "macos"
     ],
     "lastReport": {
-      "device": "iPhone 17e",
+      "device": "iPad Air 13-inch (M3)",
       "platform": "ios",
-      "osVersion": "27.3",
+      "osVersion": "27.4",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-26",
-    "notes": "Works on 17e and up just uh the settings is bipolar making my game from a nice 45 fps to 26/27 fps in stutters real quick just fix audio so it can run better",
+    "updatedAt": "2026-12-28",
+    "notes": "Runs Fantastic, 30-40 FPS while driving, and sometimes 60 FPS while on cutscenes or walking around the city. Back then, I had major problems. The screen went black whenever the loading screen was finished. But now, GTA V ran perfectly on my M3 Chip and I’m glad it worked.",
     "reports": [
+      {
+        "device": "iPad Air 13-inch (M3)",
+        "platform": "ios",
+        "osVersion": "27.4",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-28",
+        "notes": "Runs Fantastic, 30-40 FPS while driving, and sometimes 60 FPS while on cutscenes or walking around the city. Back then, I had major problems. The screen went black whenever the loading screen was finished. But now, GTA V ran perfectly on my M3 Chip and I’m glad it worked.",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.8",
+          "buildNumber": "12689",
+          "commitShort": "c2f705923"
+        }
+      },
       {
         "device": "iPhone 17e",
         "platform": "ios",
@@ -23730,6 +23747,7 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1798428398728-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1797791513414-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1797515126431-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1796928418162-1.jpg",
@@ -23748,61 +23766,60 @@
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1776600642715-3.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1776600642715-4.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1775270340275-1.jpg",
-      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-1.jpg",
-      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-2.jpg"
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/545408A7/1774665519540-1.jpg"
     ],
     "issueNumber": 967,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/967",
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "ok",
-        "notes": "Works on 17e and up just uh the settings is bipolar making my game from a nice 45 fps to 26/27 fps in stutters real quick just fix audio so it can run better",
-        "updatedAt": "2026-12-26",
-        "reportCount": 39,
+        "perf": "great",
+        "notes": "Runs Fantastic, 30-40 FPS while driving, and sometimes 60 FPS while on cutscenes or walking around the city. Back then, I had major problems. The screen went black whenever the loading screen was finished. But now, GTA V ran perfectly on my M3 Chip and I’m glad it worked.",
+        "updatedAt": "2026-12-28",
+        "reportCount": 40,
         "latestReport": {
-          "device": "iPhone 17e",
+          "device": "iPad Air 13-inch (M3)",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.4",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-12-26",
-          "notes": "Works on 17e and up just uh the settings is bipolar making my game from a nice 45 fps to 26/27 fps in stutters real quick just fix audio so it can run better",
+          "perf": "great",
+          "date": "2026-12-28",
+          "notes": "Runs Fantastic, 30-40 FPS while driving, and sometimes 60 FPS while on cutscenes or walking around the city. Back then, I had major problems. The screen went black whenever the loading screen was finished. But now, GTA V ran perfectly on my M3 Chip and I’m glad it worked.",
           "source": "app",
           "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12434",
-            "commitShort": "4c75deaf7"
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "c2f705923"
           }
         },
         "bestReport": {
-          "device": "iPhone 17e",
+          "device": "iPad Air 13-inch (M3)",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.4",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-12-26",
-          "notes": "Works on 17e and up just uh the settings is bipolar making my game from a nice 45 fps to 26/27 fps in stutters real quick just fix audio so it can run better",
+          "perf": "great",
+          "date": "2026-12-28",
+          "notes": "Runs Fantastic, 30-40 FPS while driving, and sometimes 60 FPS while on cutscenes or walking around the city. Back then, I had major problems. The screen went black whenever the loading screen was finished. But now, GTA V ran perfectly on my M3 Chip and I’m glad it worked.",
           "source": "app",
           "build": {
-            "appVersion": "2.4.0",
-            "buildNumber": "12434",
-            "commitShort": "4c75deaf7"
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "c2f705923"
           }
         },
-        "device": "iPhone 17e",
+        "device": "iPad Air 13-inch (M3)",
         "platform": "ios",
-        "osVersion": "27.3",
+        "osVersion": "27.4",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.0",
-          "buildNumber": "12434",
-          "commitShort": "4c75deaf7"
+          "appVersion": "2.4.8",
+          "buildNumber": "12689",
+          "commitShort": "c2f705923"
         }
       }
     }
