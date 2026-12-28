@@ -18946,15 +18946,32 @@
       "ios"
     ],
     "lastReport": {
-      "device": "Unknown model",
+      "device": "iPhone 16 Pro",
       "platform": "ios",
-      "osVersion": "27.3",
+      "osVersion": "27.3.1",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-26",
-    "notes": "The graphics are crazy",
+    "updatedAt": "2026-12-28",
+    "notes": "Played smooth and 60fps stable\nA18 16 Pro Built in JIT when signed with Development certification, LocalDevVPN. Full setup",
     "reports": [
+      {
+        "device": "iPhone 16 Pro",
+        "platform": "ios",
+        "osVersion": "27.3.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-28",
+        "notes": "Played smooth and 60fps stable\nA18 16 Pro Built in JIT when signed with Development certification, LocalDevVPN. Full setup",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
+        }
+      },
       {
         "device": "Unknown model",
         "platform": "ios",
@@ -19023,59 +19040,61 @@
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/454109F9/1798472700841-1.jpg"
+    ],
     "issueNumber": 1010,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1010",
     "summaries": {
       "all": {
         "status": "playable",
         "perf": "great",
-        "notes": "The graphics are crazy",
-        "updatedAt": "2026-12-26",
-        "reportCount": 4,
+        "notes": "Played smooth and 60fps stable\nA18 16 Pro Built in JIT when signed with Development certification, LocalDevVPN. Full setup",
+        "updatedAt": "2026-12-28",
+        "reportCount": 5,
         "latestReport": {
-          "device": "Unknown model",
+          "device": "iPhone 16 Pro",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.3.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-26",
-          "notes": "The graphics are crazy",
+          "date": "2026-12-28",
+          "notes": "Played smooth and 60fps stable\nA18 16 Pro Built in JIT when signed with Development certification, LocalDevVPN. Full setup",
           "source": "app",
           "build": {
-            "appVersion": "2.4.7",
-            "buildNumber": "12582",
-            "commitShort": "a743863e5"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
         "bestReport": {
-          "device": "Unknown model",
+          "device": "iPhone 16 Pro",
           "platform": "ios",
-          "osVersion": "27.3",
+          "osVersion": "27.3.1",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
           "perf": "great",
-          "date": "2026-12-26",
-          "notes": "The graphics are crazy",
+          "date": "2026-12-28",
+          "notes": "Played smooth and 60fps stable\nA18 16 Pro Built in JIT when signed with Development certification, LocalDevVPN. Full setup",
           "source": "app",
           "build": {
-            "appVersion": "2.4.7",
-            "buildNumber": "12582",
-            "commitShort": "a743863e5"
+            "appVersion": "2.4.9",
+            "buildNumber": "12718",
+            "commitShort": "c746871b7"
           }
         },
-        "device": "Unknown model",
+        "device": "iPhone 16 Pro",
         "platform": "ios",
-        "osVersion": "27.3",
+        "osVersion": "27.3.1",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.7",
-          "buildNumber": "12582",
-          "commitShort": "a743863e5"
+          "appVersion": "2.4.9",
+          "buildNumber": "12718",
+          "commitShort": "c746871b7"
         }
       }
     }
