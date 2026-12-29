@@ -16510,8 +16510,25 @@
       "gpuBackend": "msl"
     },
     "updatedAt": "2026-12-29",
-    "notes": "Low FPS, unable to main consistent 30fps.",
+    "notes": "Game performs worse after update 2.4.11, can’t get above 20 fps with player movement. Standing still hovers anywhere from 20-30fps",
     "reports": [
+      {
+        "device": "iPhone 16 Pro",
+        "platform": "ios",
+        "osVersion": "26.5.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "poor",
+        "date": "2026-12-29",
+        "notes": "Game performs worse after update 2.4.11, can’t get above 20 fps with player movement. Standing still hovers anywhere from 20-30fps",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.11",
+          "buildNumber": "12759",
+          "commitShort": "3542f0304"
+        }
+      },
       {
         "device": "iPhone 16 Pro",
         "platform": "ios",
@@ -16548,6 +16565,7 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530A87/1798571317855-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530A87/1798532433650-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4D530A87/1798532433650-2.jpg"
     ],
@@ -16557,9 +16575,9 @@
       "all": {
         "status": "ingame",
         "perf": "poor",
-        "notes": "Low FPS, unable to main consistent 30fps.",
+        "notes": "Game performs worse after update 2.4.11, can’t get above 20 fps with player movement. Standing still hovers anywhere from 20-30fps",
         "updatedAt": "2026-12-29",
-        "reportCount": 2,
+        "reportCount": 3,
         "latestReport": {
           "device": "iPhone 16 Pro",
           "platform": "ios",
@@ -16569,12 +16587,12 @@
           "status": "ingame",
           "perf": "poor",
           "date": "2026-12-29",
-          "notes": "Low FPS, unable to main consistent 30fps.",
+          "notes": "Game performs worse after update 2.4.11, can’t get above 20 fps with player movement. Standing still hovers anywhere from 20-30fps",
           "source": "app",
           "build": {
-            "appVersion": "2.4.10",
-            "buildNumber": "12751",
-            "commitShort": "3f27e51c4"
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "3542f0304"
           }
         },
         "bestReport": {
@@ -16586,12 +16604,12 @@
           "status": "ingame",
           "perf": "poor",
           "date": "2026-12-29",
-          "notes": "Low FPS, unable to main consistent 30fps.",
+          "notes": "Game performs worse after update 2.4.11, can’t get above 20 fps with player movement. Standing still hovers anywhere from 20-30fps",
           "source": "app",
           "build": {
-            "appVersion": "2.4.10",
-            "buildNumber": "12751",
-            "commitShort": "3f27e51c4"
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "3542f0304"
           }
         },
         "device": "iPhone 16 Pro",
@@ -16600,9 +16618,9 @@
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.10",
-          "buildNumber": "12751",
-          "commitShort": "3f27e51c4"
+          "appVersion": "2.4.11",
+          "buildNumber": "12759",
+          "commitShort": "3542f0304"
         }
       }
     }
