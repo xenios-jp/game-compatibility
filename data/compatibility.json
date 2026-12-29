@@ -34576,22 +34576,39 @@
     "slug": "modern-warfare-3",
     "title": "Modern Warfare® 3",
     "titleId": "415608CB",
-    "status": "ingame",
-    "perf": "poor",
+    "status": "playable",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 14 Plus",
+      "device": "iPhone 17",
       "platform": "ios",
-      "osVersion": "26.5",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-07-07",
-    "notes": "Played on an older hardware than recommended (A15 chip).Had to use vulkan to get ingame but poor performance (5-10 fps) decreasing resolution and other settings of the xenia config slightly helped but still unplayable.",
+    "updatedAt": "2026-12-29",
+    "notes": "Plays really well. Starts to overheat after about 10 minutes of play.",
     "reports": [
+      {
+        "device": "iPhone 17",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-29",
+        "notes": "Plays really well. Starts to overheat after about 10 minutes of play.",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.10",
+          "buildNumber": "12751",
+          "commitShort": "3f27e51c4"
+        }
+      },
       {
         "device": "iPhone 14 Plus",
         "platform": "ios",
@@ -34662,6 +34679,7 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608CB/1798535575764-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/415608CB/1781801091761-1.jpg"
     ],
     "issueNumber": 494,
@@ -34669,53 +34687,53 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "ok",
-        "notes": "Played on an older hardware than recommended (A15 chip).Had to use vulkan to get ingame but poor performance (5-10 fps) decreasing resolution and other settings of the xenia config slightly helped but still unplayable.",
-        "updatedAt": "2026-07-07",
-        "reportCount": 4,
+        "perf": "great",
+        "notes": "Plays really well. Starts to overheat after about 10 minutes of play.",
+        "updatedAt": "2026-12-29",
+        "reportCount": 5,
         "latestReport": {
-          "device": "iPhone 14 Plus",
+          "device": "iPhone 17",
           "platform": "ios",
-          "osVersion": "26.5",
-          "arch": "arm64",
-          "gpuBackend": "msl",
-          "status": "ingame",
-          "perf": "poor",
-          "date": "2026-07-07",
-          "notes": "Played on an older hardware than recommended (A15 chip).Had to use vulkan to get ingame but poor performance (5-10 fps) decreasing resolution and other settings of the xenia config slightly helped but still unplayable.",
-          "source": "app",
-          "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
-          }
-        },
-        "bestReport": {
-          "device": "iPhone 16",
-          "platform": "ios",
-          "osVersion": "26.5",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-06-22",
-          "notes": "Weird colorful graphical artifacts only tested special ops mode besides from that ran ok.",
+          "perf": "great",
+          "date": "2026-12-29",
+          "notes": "Plays really well. Starts to overheat after about 10 minutes of play.",
           "source": "app",
           "build": {
-            "appVersion": "2.0.1",
-            "buildNumber": "9730",
-            "commitShort": "57c3ca140"
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "3f27e51c4"
           }
         },
-        "device": "iPhone 16",
+        "bestReport": {
+          "device": "iPhone 17",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-29",
+          "notes": "Plays really well. Starts to overheat after about 10 minutes of play.",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "3f27e51c4"
+          }
+        },
+        "device": "iPhone 17",
         "platform": "ios",
-        "osVersion": "26.5",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.0.1",
-          "buildNumber": "9730",
-          "commitShort": "57c3ca140"
+          "appVersion": "2.4.10",
+          "buildNumber": "12751",
+          "commitShort": "3f27e51c4"
         }
       }
     }
