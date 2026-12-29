@@ -31958,9 +31958,26 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-27",
-    "notes": "Frequent frame drops and visual glitches.",
+    "updatedAt": "2026-12-29",
+    "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
     "reports": [
+      {
+        "device": "iPhone 16 Pro",
+        "platform": "ios",
+        "osVersion": "26.5.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "poor",
+        "date": "2026-12-29",
+        "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.10",
+          "buildNumber": "12751",
+          "commitShort": "3f27e51c4"
+        }
+      },
       {
         "device": "iPhone 16 Pro",
         "platform": "ios",
@@ -31997,6 +32014,9 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798525155174-1.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798525155174-2.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798525155174-3.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798397889266-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798397889266-2.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798397889266-3.jpg",
@@ -32010,9 +32030,9 @@
       "all": {
         "status": "ingame",
         "perf": "poor",
-        "notes": "Frequent frame drops and visual glitches.",
-        "updatedAt": "2026-12-27",
-        "reportCount": 2,
+        "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
+        "updatedAt": "2026-12-29",
+        "reportCount": 3,
         "latestReport": {
           "device": "iPhone 16 Pro",
           "platform": "ios",
@@ -32021,13 +32041,13 @@
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "poor",
-          "date": "2026-12-27",
-          "notes": "Frequent frame drops and visual glitches.",
+          "date": "2026-12-29",
+          "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
           "source": "app",
           "build": {
-            "appVersion": "2.4.9",
-            "buildNumber": "12718",
-            "commitShort": "c746871b7"
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "3f27e51c4"
           }
         },
         "bestReport": {
@@ -32038,13 +32058,13 @@
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "poor",
-          "date": "2026-12-27",
-          "notes": "Frequent frame drops and visual glitches.",
+          "date": "2026-12-29",
+          "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
           "source": "app",
           "build": {
-            "appVersion": "2.4.9",
-            "buildNumber": "12718",
-            "commitShort": "c746871b7"
+            "appVersion": "2.4.10",
+            "buildNumber": "12751",
+            "commitShort": "3f27e51c4"
           }
         },
         "device": "iPhone 16 Pro",
@@ -32053,9 +32073,9 @@
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.9",
-          "buildNumber": "12718",
-          "commitShort": "c746871b7"
+          "appVersion": "2.4.10",
+          "buildNumber": "12751",
+          "commitShort": "3f27e51c4"
         }
       }
     }
