@@ -61763,6 +61763,23 @@
           "buildNumber": "12759",
           "commitShort": "3542f0304"
         }
+      },
+      {
+        "device": "iPad Pro 12.9-inch 5",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-30",
+        "notes": "Playable with few staters with metalfx upscaling and texture glitches average fps around 25-30",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.11",
+          "buildNumber": "12759",
+          "commitShort": "3542f0304"
+        }
       }
     ],
     "screenshots": [],
@@ -61772,7 +61789,7 @@
         "perf": "ok",
         "notes": "Playable with few staters with metalfx upscaling and texture glitches average fps around 25-30",
         "updatedAt": "2026-12-30",
-        "reportCount": 1,
+        "reportCount": 2,
         "latestReport": {
           "device": "iPad Pro 12.9-inch 5",
           "platform": "ios",
