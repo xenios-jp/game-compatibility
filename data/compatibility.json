@@ -61612,5 +61612,98 @@
         }
       }
     }
+  },
+  {
+    "slug": "ben-10-omniverse-2",
+    "title": "Ben 10 Omniverse 2",
+    "titleId": "44500808",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 17",
+      "platform": "ios",
+      "osVersion": "27.2.1",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2026-12-30",
+    "notes": "In “the core of the problem” there is one section right before the running segment the textures didn’t load for like a second when about to go into the fight segment.Only happed once",
+    "reports": [
+      {
+        "device": "iPhone 17",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2026-12-30",
+        "notes": "In “the core of the problem” there is one section right before the running segment the textures didn’t load for like a second when about to go into the fight segment.Only happed once",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.11",
+          "buildNumber": "12759",
+          "commitShort": "3542f0304"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "playable",
+        "perf": "great",
+        "notes": "In “the core of the problem” there is one section right before the running segment the textures didn’t load for like a second when about to go into the fight segment.Only happed once",
+        "updatedAt": "2026-12-30",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 17",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-30",
+          "notes": "In “the core of the problem” there is one section right before the running segment the textures didn’t load for like a second when about to go into the fight segment.Only happed once",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "3542f0304"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 17",
+          "platform": "ios",
+          "osVersion": "27.2.1",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2026-12-30",
+          "notes": "In “the core of the problem” there is one section right before the running segment the textures didn’t load for like a second when about to go into the fight segment.Only happed once",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "3542f0304"
+          }
+        },
+        "device": "iPhone 17",
+        "platform": "ios",
+        "osVersion": "27.2.1",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.11",
+          "buildNumber": "12759",
+          "commitShort": "3542f0304"
+        }
+      }
+    }
   }
 ]
