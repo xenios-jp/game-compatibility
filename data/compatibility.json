@@ -41594,21 +41594,38 @@
     "title": "PES 2018",
     "titleId": "4A3007D3",
     "status": "playable",
-    "perf": "great",
+    "perf": "ok",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 16 Pro",
+      "device": "iPhone 13",
       "platform": "ios",
-      "osVersion": "27.3.1",
+      "osVersion": "27.0",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-28",
-    "notes": "Played smooth and stable 60fps\nXeniOS with LocalDevVPN Built-in JIT",
+    "updatedAt": "2026-12-30",
+    "notes": "Ok",
     "reports": [
+      {
+        "device": "iPhone 13",
+        "platform": "ios",
+        "osVersion": "27.0",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "ok",
+        "date": "2026-12-30",
+        "notes": "Ok",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.8",
+          "buildNumber": "12689",
+          "commitShort": "c2f705923"
+        }
+      },
       {
         "device": "iPhone 16 Pro",
         "platform": "ios",
@@ -41644,59 +41661,61 @@
         }
       }
     ],
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/4A3007D3/1798659605015-1.jpg"
+    ],
     "issueNumber": 1022,
     "issueUrl": "https://github.com/xenios-jp/game-compatibility/issues/1022",
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "great",
-        "notes": "Played smooth and stable 60fps\nXeniOS with LocalDevVPN Built-in JIT",
-        "updatedAt": "2026-12-28",
-        "reportCount": 2,
+        "perf": "ok",
+        "notes": "Ok",
+        "updatedAt": "2026-12-30",
+        "reportCount": 3,
         "latestReport": {
-          "device": "iPhone 16 Pro",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "27.3.1",
+          "osVersion": "27.0",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-28",
-          "notes": "Played smooth and stable 60fps\nXeniOS with LocalDevVPN Built-in JIT",
+          "perf": "ok",
+          "date": "2026-12-30",
+          "notes": "Ok",
           "source": "app",
           "build": {
-            "appVersion": "2.4.9",
-            "buildNumber": "12718",
-            "commitShort": "c746871b7"
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "c2f705923"
           }
         },
         "bestReport": {
-          "device": "iPhone 16 Pro",
+          "device": "iPhone 13",
           "platform": "ios",
-          "osVersion": "27.3.1",
+          "osVersion": "27.0",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "great",
-          "date": "2026-12-28",
-          "notes": "Played smooth and stable 60fps\nXeniOS with LocalDevVPN Built-in JIT",
+          "perf": "ok",
+          "date": "2026-12-30",
+          "notes": "Ok",
           "source": "app",
           "build": {
-            "appVersion": "2.4.9",
-            "buildNumber": "12718",
-            "commitShort": "c746871b7"
+            "appVersion": "2.4.8",
+            "buildNumber": "12689",
+            "commitShort": "c2f705923"
           }
         },
-        "device": "iPhone 16 Pro",
+        "device": "iPhone 13",
         "platform": "ios",
-        "osVersion": "27.3.1",
+        "osVersion": "27.0",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.9",
-          "buildNumber": "12718",
-          "commitShort": "c746871b7"
+          "appVersion": "2.4.8",
+          "buildNumber": "12689",
+          "commitShort": "c2f705923"
         }
       }
     }
