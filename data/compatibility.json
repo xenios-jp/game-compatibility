@@ -32091,9 +32091,26 @@
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-29",
-    "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
+    "updatedAt": "2026-12-30",
+    "notes": "Safe house had better performance in recent update 2.4.11, Still has inconsistent frames ranging from 20-30 sometimes reach 40 depending if device is running hot.",
     "reports": [
+      {
+        "device": "iPhone 16 Pro",
+        "platform": "ios",
+        "osVersion": "26.5.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "ingame",
+        "perf": "poor",
+        "date": "2026-12-30",
+        "notes": "Safe house had better performance in recent update 2.4.11, Still has inconsistent frames ranging from 20-30 sometimes reach 40 depending if device is running hot.",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.11",
+          "buildNumber": "12759",
+          "commitShort": "3542f0304"
+        }
+      },
       {
         "device": "iPhone 16 Pro",
         "platform": "ios",
@@ -32147,6 +32164,9 @@
       }
     ],
     "screenshots": [
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798613744037-1.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798613744037-2.jpg",
+      "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798613744037-3.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798525155174-1.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798525155174-2.jpg",
       "https://raw.githubusercontent.com/xenios-jp/game-compatibility/main/public/compatibility/screenshots/45410828/1798525155174-3.jpg",
@@ -32163,9 +32183,9 @@
       "all": {
         "status": "ingame",
         "perf": "poor",
-        "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
-        "updatedAt": "2026-12-29",
-        "reportCount": 3,
+        "notes": "Safe house had better performance in recent update 2.4.11, Still has inconsistent frames ranging from 20-30 sometimes reach 40 depending if device is running hot.",
+        "updatedAt": "2026-12-30",
+        "reportCount": 4,
         "latestReport": {
           "device": "iPhone 16 Pro",
           "platform": "ios",
@@ -32174,13 +32194,13 @@
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "poor",
-          "date": "2026-12-29",
-          "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
+          "date": "2026-12-30",
+          "notes": "Safe house had better performance in recent update 2.4.11, Still has inconsistent frames ranging from 20-30 sometimes reach 40 depending if device is running hot.",
           "source": "app",
           "build": {
-            "appVersion": "2.4.10",
-            "buildNumber": "12751",
-            "commitShort": "3f27e51c4"
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "3542f0304"
           }
         },
         "bestReport": {
@@ -32191,13 +32211,13 @@
           "gpuBackend": "msl",
           "status": "ingame",
           "perf": "poor",
-          "date": "2026-12-29",
-          "notes": "Frequent frame drops in game, cannot maintain solid 30fps. Sometimes drops into the single digits, hovers around 23-28 occasionally reaching 30-38 for a few seconds.",
+          "date": "2026-12-30",
+          "notes": "Safe house had better performance in recent update 2.4.11, Still has inconsistent frames ranging from 20-30 sometimes reach 40 depending if device is running hot.",
           "source": "app",
           "build": {
-            "appVersion": "2.4.10",
-            "buildNumber": "12751",
-            "commitShort": "3f27e51c4"
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "3542f0304"
           }
         },
         "device": "iPhone 16 Pro",
@@ -32206,9 +32226,9 @@
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.4.10",
-          "buildNumber": "12751",
-          "commitShort": "3f27e51c4"
+          "appVersion": "2.4.11",
+          "buildNumber": "12759",
+          "commitShort": "3542f0304"
         }
       }
     }
