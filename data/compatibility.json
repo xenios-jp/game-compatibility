@@ -61987,5 +61987,98 @@
         }
       }
     }
+  },
+  {
+    "slug": "call-of-duty-advanced-warfare",
+    "title": "Call of Duty Advanced Warfare",
+    "titleId": "41560914",
+    "status": "playable",
+    "perf": "great",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 17 Pro",
+      "platform": "ios",
+      "osVersion": "26.4.2",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2027-01-02",
+    "notes": "Runs mostly at 60 fps and does drop to 45 fps sometimes but it runs great and I have no issues. But sometimes the graphics glitch and for a second some parts of the map loses textures then it comes back.",
+    "reports": [
+      {
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "26.4.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2027-01-02",
+        "notes": "Runs mostly at 60 fps and does drop to 45 fps sometimes but it runs great and I have no issues. But sometimes the graphics glitch and for a second some parts of the map loses textures then it comes back.",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.12",
+          "buildNumber": "12763",
+          "commitShort": "d2bf2ab13"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "playable",
+        "perf": "great",
+        "notes": "Runs mostly at 60 fps and does drop to 45 fps sometimes but it runs great and I have no issues. But sometimes the graphics glitch and for a second some parts of the map loses textures then it comes back.",
+        "updatedAt": "2027-01-02",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 17 Pro",
+          "platform": "ios",
+          "osVersion": "26.4.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2027-01-02",
+          "notes": "Runs mostly at 60 fps and does drop to 45 fps sometimes but it runs great and I have no issues. But sometimes the graphics glitch and for a second some parts of the map loses textures then it comes back.",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.12",
+            "buildNumber": "12763",
+            "commitShort": "d2bf2ab13"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 17 Pro",
+          "platform": "ios",
+          "osVersion": "26.4.2",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "playable",
+          "perf": "great",
+          "date": "2027-01-02",
+          "notes": "Runs mostly at 60 fps and does drop to 45 fps sometimes but it runs great and I have no issues. But sometimes the graphics glitch and for a second some parts of the map loses textures then it comes back.",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.12",
+            "buildNumber": "12763",
+            "commitShort": "d2bf2ab13"
+          }
+        },
+        "device": "iPhone 17 Pro",
+        "platform": "ios",
+        "osVersion": "26.4.2",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.12",
+          "buildNumber": "12763",
+          "commitShort": "d2bf2ab13"
+        }
+      }
+    }
   }
 ]
