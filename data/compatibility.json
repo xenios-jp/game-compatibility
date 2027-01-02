@@ -61894,5 +61894,98 @@
         }
       }
     }
+  },
+  {
+    "slug": "nba-2k18",
+    "title": "NBA 2K18",
+    "titleId": "545408C0",
+    "status": "intro",
+    "perf": "ok",
+    "tags": [],
+    "platforms": [
+      "ios"
+    ],
+    "lastReport": {
+      "device": "iPhone 16 Pro Max",
+      "platform": "ios",
+      "osVersion": "27.3",
+      "arch": "arm64",
+      "gpuBackend": "msl"
+    },
+    "updatedAt": "2027-01-02",
+    "notes": "Experience some graphical flickering in game and stutters",
+    "reports": [
+      {
+        "device": "iPhone 16 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "intro",
+        "perf": "ok",
+        "date": "2027-01-02",
+        "notes": "Experience some graphical flickering in game and stutters",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.11",
+          "buildNumber": "12759",
+          "commitShort": "3542f0304"
+        }
+      }
+    ],
+    "screenshots": [],
+    "summaries": {
+      "all": {
+        "status": "intro",
+        "perf": "ok",
+        "notes": "Experience some graphical flickering in game and stutters",
+        "updatedAt": "2027-01-02",
+        "reportCount": 1,
+        "latestReport": {
+          "device": "iPhone 16 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "intro",
+          "perf": "ok",
+          "date": "2027-01-02",
+          "notes": "Experience some graphical flickering in game and stutters",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "3542f0304"
+          }
+        },
+        "bestReport": {
+          "device": "iPhone 16 Pro Max",
+          "platform": "ios",
+          "osVersion": "27.3",
+          "arch": "arm64",
+          "gpuBackend": "msl",
+          "status": "intro",
+          "perf": "ok",
+          "date": "2027-01-02",
+          "notes": "Experience some graphical flickering in game and stutters",
+          "source": "app",
+          "build": {
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "3542f0304"
+          }
+        },
+        "device": "iPhone 16 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "build": {
+          "appVersion": "2.4.11",
+          "buildNumber": "12759",
+          "commitShort": "3542f0304"
+        }
+      }
+    }
   }
 ]
