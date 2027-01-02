@@ -59629,21 +59629,38 @@
     "title": "UFC® Undisputed™ 3",
     "titleId": "5451087D",
     "status": "playable",
-    "perf": "ok",
+    "perf": "great",
     "tags": [],
     "platforms": [
       "ios"
     ],
     "lastReport": {
-      "device": "iPhone 17 Pro",
+      "device": "iPhone 17 Pro Max",
       "platform": "ios",
-      "osVersion": "27.0.1",
+      "osVersion": "27.3",
       "arch": "arm64",
       "gpuBackend": "msl"
     },
-    "updatedAt": "2026-12-03",
-    "notes": "Runs in slowmo at 30fps. 45fps seems ideal. Some gamemodes may not work but exhibition is great",
+    "updatedAt": "2027-01-02",
+    "notes": "Game runs fine after tweaking some settings. Phone will run hot at points, which causes slowdown temporarily but overall smooth otherwise",
     "reports": [
+      {
+        "device": "iPhone 17 Pro Max",
+        "platform": "ios",
+        "osVersion": "27.3",
+        "arch": "arm64",
+        "gpuBackend": "msl",
+        "status": "playable",
+        "perf": "great",
+        "date": "2027-01-02",
+        "notes": "Game runs fine after tweaking some settings. Phone will run hot at points, which causes slowdown temporarily but overall smooth otherwise",
+        "source": "app",
+        "build": {
+          "appVersion": "2.4.11",
+          "buildNumber": "12759",
+          "commitShort": "3542f0304"
+        }
+      },
       {
         "device": "iPhone 17 Pro",
         "platform": "ios",
@@ -59668,53 +59685,53 @@
     "summaries": {
       "all": {
         "status": "playable",
-        "perf": "ok",
-        "notes": "Runs in slowmo at 30fps. 45fps seems ideal. Some gamemodes may not work but exhibition is great",
-        "updatedAt": "2026-12-03",
-        "reportCount": 1,
+        "perf": "great",
+        "notes": "Game runs fine after tweaking some settings. Phone will run hot at points, which causes slowdown temporarily but overall smooth otherwise",
+        "updatedAt": "2027-01-02",
+        "reportCount": 2,
         "latestReport": {
-          "device": "iPhone 17 Pro",
+          "device": "iPhone 17 Pro Max",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-12-03",
-          "notes": "Runs in slowmo at 30fps. 45fps seems ideal. Some gamemodes may not work but exhibition is great",
+          "perf": "great",
+          "date": "2027-01-02",
+          "notes": "Game runs fine after tweaking some settings. Phone will run hot at points, which causes slowdown temporarily but overall smooth otherwise",
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "3542f0304"
           }
         },
         "bestReport": {
-          "device": "iPhone 17 Pro",
+          "device": "iPhone 17 Pro Max",
           "platform": "ios",
-          "osVersion": "27.0.1",
+          "osVersion": "27.3",
           "arch": "arm64",
           "gpuBackend": "msl",
           "status": "playable",
-          "perf": "ok",
-          "date": "2026-12-03",
-          "notes": "Runs in slowmo at 30fps. 45fps seems ideal. Some gamemodes may not work but exhibition is great",
+          "perf": "great",
+          "date": "2027-01-02",
+          "notes": "Game runs fine after tweaking some settings. Phone will run hot at points, which causes slowdown temporarily but overall smooth otherwise",
           "source": "app",
           "build": {
-            "appVersion": "2.3.5",
-            "buildNumber": "12326",
-            "commitShort": "0761cac73"
+            "appVersion": "2.4.11",
+            "buildNumber": "12759",
+            "commitShort": "3542f0304"
           }
         },
-        "device": "iPhone 17 Pro",
+        "device": "iPhone 17 Pro Max",
         "platform": "ios",
-        "osVersion": "27.0.1",
+        "osVersion": "27.3",
         "arch": "arm64",
         "gpuBackend": "msl",
         "build": {
-          "appVersion": "2.3.5",
-          "buildNumber": "12326",
-          "commitShort": "0761cac73"
+          "appVersion": "2.4.11",
+          "buildNumber": "12759",
+          "commitShort": "3542f0304"
         }
       }
     }
